@@ -57,7 +57,8 @@ Ordinary code compares prices, quantities, sums, bank accounts and earlier invoi
 4. Explain the problem and suggest what to do ([example](docs/images/decision.png)).
 
 It cannot approve an invoice, and it cannot remove a finding about amounts, bank accounts or duplicates. The numbers it reads
-from a PDF are looked up again in the text of the file. A scan has no such text, so a person looks at it.
+from a PDF are looked up again in the text of the file. A scan has no such text, so a person looks at it
+unless the company's settings accept readable scans.
 
 ## How well it works
 
