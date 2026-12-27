@@ -12,7 +12,9 @@
       {% if invoice %}{{ 'Credit note' if invoice.doc_type == 'credit_note' else 'Invoice' }} {{ invoice.invoice_number or 'without a number' }}{% if invoice.invoice_date %}, {{ invoice.invoice_date|day }}{% endif %}{% if r.payment_due %}, due {{ r.payment_due|day }}{% endif %}{% if invoice.po_numbers %}, order {{ invoice.po_numbers|join(', ') }}{% endif %}{% else %}{{ item.filename }}{% endif %}
     </p>
   </div>
-  {% if invoice and invoice.gross_total is not none %}<p class="total">{{ invoice|signed }} <small>{{ invoice.currency or '' }}</small></p>{% endif %}
+  {% if invoice and invoice.gross_total is not none %}<div class="total">{{ invoice|signed }} <small>{{ invoice.currency or '' }}</small>
+    {% if r.saving %}<p class="small muted">{{ r.saving.percent|qty }}% less ({{ r.saving.amount|money }}) if paid {{ 'by' if r.saving.until >= today else 'before' }} {{ r.saving.until|day }}</p>{% endif %}
+  </div>{% endif %}
 </div>
 
 <div class="columns">
@@ -98,20 +100,28 @@
 
 <aside>
   <section class="decision">
-    {% if item.status in ('open', 'on_hold') %}
+    {% if item.status in ('open', 'on_hold') and not may_act %}
+    <h2>{{ 'Waiting for a decision' if item.status == 'open' else 'On hold' }}</h2>
+    <p>{% if item.status == 'on_hold' %}{{ waiting_for }} {% endif %}Approval needs: {{ approver }}.</p>
+    {% elif item.status in ('open', 'on_hold') %}
     <h2>Your decision</h2>
     {% if item.status == 'on_hold' %}<p class="notice">On hold: {{ waiting_for }}</p>{% endif %}
     {% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
     <form method="post">
+      {% if user %}
+      <p>{{ user.name }}, {{ user.roles[company]|role }}</p>
+      {% else %}
       <label for="actor">Your name</label>
       <input id="actor" name="actor" value="{{ form.actor or '' }}" autocomplete="name">
       <label for="role">Your role</label>
       <select id="role" name="role">{% for role in profile.approval.roles %}<option value="{{ role }}" {{ 'selected' if role == (form.role or needed) }}>{{ role|role }}</option>{% endfor %}</select>
+      {% endif %}
       <p class="muted small">Approval needs: {{ approver }}.</p>
+      {% if r.coding %}<p class="muted small">Usually booked to account {{ r.coding.account }}{% if r.coding.cost_center %}, cost centre {{ r.coding.cost_center }}{% endif %} ({{ r.coding.used }} of the last {{ r.coding.of }}).</p>{% endif %}
       <label for="comment">Comment</label>
       <textarea id="comment" name="comment" rows="3">{{ form.comment or '' }}</textarea>
       <div class="buttons">
-        <button name="action" value="approve" class="{{ 'primary' if outcome == 'approve' }}">Approve</button>
+        <button name="action" value="approve" class="{{ 'primary' if outcome == 'approve' }}" {{ 'disabled' if not may_approve }}>Approve</button>
         <button name="action" value="hold">Put on hold</button>
         <button name="action" value="return">Return to vendor</button>
         <button name="action" value="reject" class="{{ 'danger' if outcome == 'reject' }}">Reject</button>

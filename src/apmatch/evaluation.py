@@ -52,7 +52,7 @@ def _reading_errors(expected: dict[str, Any], result: Result) -> tuple[int, list
     for wanted, line in zip(lines, invoice.lines, strict=True):
         for name in LINE_FIELDS:
             left, right = wanted.get(name), getattr(line, name)
-            if name == "unit" and result.document.method == "ubl":
+            if name == "unit" and result.document.method in ("ubl", "cii", "hybrid"):
                 continue  # e-invoices carry UN/ECE codes instead of the printed unit
             if not _same(left, right):
                 errors.append(f"line {line.line_no} {name}: expected {left!r}, read {str(right)!r}")

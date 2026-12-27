@@ -4,21 +4,26 @@ import csv
 import io
 import re
 import sqlite3
+from datetime import timedelta
 from decimal import Decimal
 
 import pytest
 from fastapi.testclient import TestClient
+from render import cii
 
+from apmatch.config import Prices
+from apmatch.figures import figures
 from apmatch.store import Store
 from apmatch.web import app as web
 from conftest import COMPANIES, TODAY
+from test_rules import gold
 
 
 @pytest.fixture
 def client(tmp_path, monkeypatch):
     real = web.Pipeline
     monkeypatch.setattr(web, "Pipeline", lambda profile, llm=None: real(profile, llm, TODAY))
-    return TestClient(web.create_app(COMPANIES, tmp_path, use_llm=False), follow_redirects=False)
+    return TestClient(web.create_app(COMPANIES, tmp_path, use_llm=False), "http://localhost", follow_redirects=False)
 
 
 @pytest.fixture
@@ -223,3 +228,105 @@ def test_audit_trail_shows_tampering(client, send, tmp_path):
     db.commit()
     db.close()
     assert store.verify_audit_trail() == 2
+
+
+def test_figures(client, send):
+    assert "once invoices were added" in client.get("/c/nordwerk/figures").text
+    clean, price, bank = (send("nordwerk", name) for name in ("clean", "price_too_high", "bank_account_changed"))
+    decide(client, clean, "return", comment="Wrong department")  # no check had found anything
+    decide(client, price, comment="Agreed on the phone")  # paid although a check found something
+    decide(client, bank, "reject", comment="Fraud")
+    send("nordwerk", "factur_x")
+    text = re.sub(r"<[^>]+>|\s+", " ", client.get("/c/nordwerk/figures").text)
+    text = " ".join(text.split())
+    assert "4 invoices checked, 3 decided, 1 waiting" in text
+    assert "Decided as recommended 1 of 3" in text
+    assert "Approved although the program stopped it 1" in text
+    assert "Stopped although the program recommended approval 1" in text
+    assert re.search(r"line\.price 1 1 1 100%", text) and re.search(r"vendor\.bank_mismatch 1 1 0 0%", text), text
+    held = Decimal(bank["result"]["decision"]["amount_base_currency"])
+    assert f"Held back {held:,.2f} EUR" in text
+    assert "all invoices were checked by fixed rules" in text
+
+
+def test_figures_show_what_the_model_costs(client, send, tmp_path):
+    item = send("nordwerk", "clean")
+    store, profile = Store(tmp_path), web.load_profile(COMPANIES / "nordwerk")
+    known = store.get("nordwerk", item["id"])
+    for tokens in (4000, 6000):  # checked a second time: both runs were paid
+        result = known.result.model_copy(update={"usage": {"requests": 1, "input_tokens": tokens, "output_tokens": 500}})
+        known = store.update_result(known, result)
+    assert known.result.usage == {"requests": 2, "input_tokens": 10000, "output_tokens": 1000}
+    assert figures(store, profile).cost is None
+    profile.llm.prices = Prices(input=Decimal(4), output=Decimal(20))
+    seen = figures(store, profile)
+    assert (seen.with_ai, seen.tokens, seen.cost_each) == (1, 11000, Decimal("0.06"))
+
+
+def test_discount_and_booking_reach_the_screen_and_the_export(client, send):
+    item = send("nordwerk", "e_invoice_cii")
+    page = client.get(f"/c/nordwerk/invoices/{item['id']}").text
+    assert "2% less" in page
+    decide(client, item)
+    power = send("brightdesk", "electricity_without_order")
+    assert "Usually booked to account 7200, cost centre 2100 (4 of the last 4)" in client.get(f"/c/brightdesk/invoices/{power['id']}").text
+    row = next(csv.DictReader(io.StringIO(client.get("/api/nordwerk/approved.csv").text)))
+    gross = Decimal(row["gross"])
+    assert (row["discount_percent"], row["discount_amount"]) == ("2", str((gross * 2 / 100).quantize(Decimal("0.01"))))
+    assert row["suggested_account"] == ""
+
+
+def test_credit_note_makes_room_only_after_approval(client):
+    """Ordered 50, invoiced 40. Goods for the last 10 are invoiced, returned, credited and delivered again."""
+
+    def upload(number, doc_type="invoice", **changes):
+        inv = gold("nordwerk", "replacement_after_credit").model_copy(update={"invoice_number": number, "doc_type": doc_type, **changes})
+        return client.post("/api/nordwerk/invoices", files={"file": ("x.xml", cii(inv, []))}).json()
+
+    def again(item):
+        return codes(client.post(f"/api/nordwerk/invoices/{item['id']}/check").json())
+
+    decide(client, upload("A-1"))
+    credit = upload("C-1", "credit_note", referenced_invoice="A-1", due_date=None)
+    assert codes(credit) == []
+    second = upload("A-2", invoice_date=TODAY - timedelta(days=2), due_date=None)
+    assert "line.over_ordered" in codes(second)
+    assert "line.over_ordered" in again(second)
+    decide(client, credit)
+    assert "line.over_ordered" not in again(second)
+
+
+def test_negative_invoice_makes_no_room_before_approval(client):
+    def upload(number, sign=1, **changes):
+        inv = gold("nordwerk", "clean").model_copy(update={"invoice_number": number, "due_date": None, **changes})
+        inv.lines[0].quantity *= sign
+        for name in ("net_total", "tax_total", "gross_total"):
+            setattr(inv, name, getattr(inv, name) * sign)
+        inv.lines[0].line_total *= sign
+        return client.post("/api/nordwerk/invoices", files={"file": ("x.xml", cii(inv, []))}).json()
+
+    decide(client, upload("A-1"))
+    back = upload("A-2", -1, referenced_invoice="A-1")
+    assert back["result"]["document"]["invoice"]["doc_type"] == "credit_note"
+    again = upload("A-3", invoice_date=TODAY - timedelta(days=1))
+    assert "line.over_ordered" in codes(again)
+    decide(client, back)
+    assert "line.over_ordered" not in codes(client.post(f"/api/nordwerk/invoices/{again['id']}/check").json())
+
+
+def test_unreadable_but_approved_is_in_the_export(client):
+    item = client.post("/api/nordwerk/invoices", files={"file": ("=broken.xml", b"<Invoice><broken>")}).json()
+    assert decide(client, item, comment="Typed in by hand").status_code == 200
+    row = next(csv.DictReader(io.StringIO(client.post("/api/nordwerk/export").text)))
+    assert row["file"] == "'=broken.xml" and row["gross"] == "" and None not in row
+
+
+def test_the_same_invoice_under_two_vendor_numbers_is_approved_once(client, send, tmp_path):
+    first = send("brightdesk", "electricity_without_order")
+    store = Store(tmp_path)
+    known = store.get("brightdesk", first["id"])
+    copy = known.result.model_copy(update={"vendor_id": "SUP-041", "same_vendor": ["SUP-104"], "sha256": "0" * 64})
+    second = store.add(b"copy", copy)
+    assert decide(client, first, company="brightdesk", comment="ok").status_code == 200
+    refused = client.post(f"/api/brightdesk/invoices/{second.id}/decision", data={"action": "approve", "actor": "B", "role": "cfo", "comment": "ok"})
+    assert refused.status_code == 403 and "already approved" in refused.json()["detail"]

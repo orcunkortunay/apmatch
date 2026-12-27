@@ -101,7 +101,7 @@ def extra_line(inv, rng):
 
 
 def same_line_twice(inv, rng):
-    inv.lines += [x.model_copy() for x in inv.lines for _ in range(5)]
+    inv.lines += [x.model_copy() for x in inv.lines for _ in range(9)]  # more than any order has, even for a small part of it
     return total(inv)
 
 

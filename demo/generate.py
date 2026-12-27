@@ -21,7 +21,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 
 from render import LAYOUTS  # noqa: E402
 
-from apmatch.models import Charge, Invoice, InvoiceLine  # noqa: E402
+from apmatch.models import CashDiscount, Charge, Invoice, InvoiceLine  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 TODAY = date(2026, 12, 15)
@@ -136,11 +136,15 @@ class Builder:
                 })  # fmt: skip
         return number
 
-    def book(self, vendor: Vendor, number: str, gross: Decimal, po: str = "", line: int = 1, qty: object = 0, days_ago: int = 30) -> None:
+    def book(
+        self, vendor: Vendor, number: str, gross: Decimal, po: str = "", line: int = 1, qty: object = 0, days_ago: int = 30,
+        amount: object = "", credits: str = "", account: str = "", cost_center: str = "",
+    ) -> None:  # fmt: skip
         self.c.posted.append({
             "vendor_id": vendor.id, "invoice_number": number, "invoice_date": TODAY - timedelta(days=days_ago),
             "gross_total": gross, "currency": self.c.currency, "po_number": po, "po_line": line * 10 if po else "",
-            "quantity": d(qty) if po else "",
+            "quantity": d(qty) if po else "", "line_total": d(amount) if amount else "", "credits_invoice": credits,
+            "account": account, "cost_center": cost_center,
         })  # fmt: skip
 
     def invoice(self, vendor: Vendor, po: str | list[str] | None, billed: list[tuple[Item, object]]) -> Invoice:
@@ -160,7 +164,7 @@ class Builder:
 
     def case(
         self, name: str, invoice: Invoice, outcome: str, findings: list[str] | None = None, info: list[str] | None = None,
-        layout: str | None = None, notes: list[str] | None = None, about: str = "",
+        layout: str | None = None, notes: list[str] | None = None, about: str = "", page: Invoice | None = None,
     ) -> None:  # fmt: skip
         layout = layout or ("classic", "modern", "compact")[len(self.c.cases) % 3]
         if invoice.lines[0].tax_rate == 0 and not notes:
@@ -174,8 +178,9 @@ class Builder:
             "delivery_note": f"DN-{83000 + len(self.c.cases) * 13}" if goods else "",
             "supply_date": (TODAY - timedelta(days=13)) if goods else None,
         }  # fmt: skip
-        filename = f"{len(self.c.cases) + 1:02d}_{name}.{'xml' if layout == 'ubl' else 'pdf'}"
-        (self.folder / filename).write_bytes(LAYOUTS[layout](invoice, notes or [], details))
+        filename = f"{len(self.c.cases) + 1:02d}_{name}.{'xml' if layout in ('ubl', 'cii') else 'pdf'}"
+        more = {"page": page} if page else {}
+        (self.folder / filename).write_bytes(LAYOUTS[layout](invoice, notes or [], details, **more))
         self.c.cases.append({
             "file": filename, "about": about, "layout": layout, "outcome": outcome,
             "findings": sorted(findings or []), "info": sorted(info or []),
@@ -410,6 +415,31 @@ def nordwerk_cases(b: Builder) -> None:
     inv.lines[0].unit_price = bolt.price
     b.case("similar_part", total(inv), "review", ["line.uncertain_match"], about="M8x50 invoiced, M8x40 ordered.")
 
+    # The other e-invoice formats
+    inv = b.invoice(v, b.order(v, [(coupling, 14), (bearing, 30)]), [(coupling, 14), (bearing, 30)])
+    inv.charges, inv.cash_discount = [Charge(description="Freight", amount=d("18.00"))], CashDiscount(percent=2, days=14)
+    b.case("e_invoice_cii", total(inv), "approve", layout="cii", about="CII XML with freight and 2% cash discount.")
+    b.case("factur_x", b.invoice(v, b.order(v, [(coupling, 16)]), [(coupling, 16)]), "approve", layout="hybrid", about="PDF with the data inside, as in ZUGFeRD and Factur-X.")
+    po = b.order(v, [(coupling, 40)])
+    page = b.invoice(v, po, [(coupling, 30)])
+    b.case("factur_x_two_versions", b.invoice(v, po, [(coupling, 40)]), "review", ["document.two_versions"], layout="hybrid", page=page, about="The page shows 30 pieces, the data inside asks for 40.")
+
+    # Several documents for one order
+    po = b.order(v, [(coupling, 80)])
+    b.book(v, "P-1003", d("3044.02"), po, 1, 40, amount="2536.00")  # 63.40 each, EUR 40 more than agreed
+    inv = b.invoice(v, po, [(coupling, 40)])
+    inv.lines[0].unit_price = d("63.40")
+    b.case("small_rises_add_up", total(inv), "review", ["line.price"], about="EUR 40 too much is accepted once. Here it is the second time.")
+    po = b.order(v, [(coupling, 50)])
+    b.book(v, "P-1004", d("3712.80"), po, 1, 50, amount="3120.00")
+    b.book(v, "C-1004", d("742.56"), po, 1, 10, days_ago=20, amount="624.00", credits="P-1004")
+    b.case("replacement_after_credit", b.invoice(v, po, [(coupling, 10)]), "approve", about="10 of 50 were returned and credited, and are delivered again.")
+    b.book(v, "INV-7002", d("1000.00"), days_ago=40)
+    b.book(v, "C-7002", d("900.00"), days_ago=20, credits="INV-7002")
+    inv = b.invoice(v, None, [(coupling, 4)])
+    inv.doc_type, inv.referenced_invoice, inv.due_date = "credit_note", "INV-7002", None
+    b.case("second_credit_too_much", inv, "review", ["credit.exceeds_invoice"], about="900 of 1,000 were credited before.")
+
 
 def brightdesk() -> Company:
     vendors = [
@@ -417,6 +447,7 @@ def brightdesk() -> Company:
         Vendor("SUP-102", "Cloudharbor Software Ltd", "IE9741328KH", iban("IE", "AIBK93115212345678"), "software", address="5 Harbour Square, Dublin D02 XY18, Ireland"),
         Vendor("SUP-103", "Pixel & Partners Studio", "GB987654321", iban("GB", "LOYD30963401234567"), "design", blocked=True, address="Studio 4, Printworks Lane, Bristol BS1 6QA"),
         Vendor("SUP-104", "Thames Power & Water plc", "GB246813579", iban("GB", "HBUK40127612345678"), "utilities", 14, address="PO Box 210, Reading RG1 8DB"),
+        Vendor("SUP-041", "Thames Power and Water (old number)", "GB246813579", iban("GB", "HBUK40127612345678"), "utilities", 14),
     ]
     items = {
         "SUP-101": [
@@ -442,7 +473,7 @@ def brightdesk() -> Company:
 
 
 def brightdesk_cases(b: Builder) -> None:
-    v, software, _, power = b.c.vendors
+    v, software, _, power, old = b.c.vendors
     senior = b.c.items[v.id][0]
     licence, electricity = b.c.items[software.id][0], b.c.items[power.id][0]
     inv = b.invoice(v, b.order(v, [(senior, 80)]), [(senior, 10)])
@@ -459,6 +490,11 @@ def brightdesk_cases(b: Builder) -> None:
     inv = b.invoice(v, b.order(v, [(senior, 16)]), [(senior, 16)])
     inv.vendor_name, inv.vendor_tax_id = "Northgate", None
     b.case("trading_name", inv, "approve", about="Found through the trading name in the vendor list.")
+    for n in range(1, 5):
+        b.book(power, f"TPW-{n:02d}", d(900 + n * 11), days_ago=30 * n, account="7200", cost_center="2100")
+    inv = b.invoice(power, None, [(electricity, 2750)])
+    b.book(old, inv.invoice_number, inv.gross_total, days_ago=3)
+    b.case("vendor_entered_twice", inv, "reject", ["duplicate.exact"], about="Already booked under the vendor's old number, which has the same tax ID.")
 
 
 def harborline() -> Company:
@@ -522,7 +558,7 @@ def write_csv(path: Path, rows: list[dict], columns: dict[str, str], delimiter: 
     with path.open("w", encoding="utf-8", newline="") as handle:
         writer = csv.writer(handle, delimiter=delimiter)
         writer.writerow(columns.values())
-        writer.writerows([[convert(row[key]) for key in columns] for row in rows])
+        writer.writerows([[convert(row.get(key, "")) for key in columns] for row in rows])
 
 
 def vendor_rows(c: Company) -> list[dict]:
@@ -546,7 +582,7 @@ def export_nordwerk(c: Company, folder: Path) -> None:
     write_csv(folder / "EKKO.csv", orders, {"po_number": "EBELN", "vendor_id": "LIFNR", "currency": "WAERS", "status": "STATU", "order_date": "BEDAT", "requester": "ERNAM"}, ";", german)
     write_csv(folder / "EKPO.csv", c.lines, {"po_number": "EBELN", "line_no": "EBELP", "sku": "MATNR", "vendor_sku": "IDNLF", "description": "TXZ01", "quantity": "MENGE", "unit": "MEINS", "unit_price": "NETPR"}, ";", german)
     write_csv(folder / "MSEG.csv", c.goods, {"receipt_no": "MBLNR", "po_number": "EBELN", "po_line": "EBELP", "quantity": "MENGE", "received_on": "BUDAT"}, ";", german)
-    write_csv(folder / "RSEG.csv", c.posted, {"vendor_id": "LIFNR", "invoice_number": "XBLNR", "invoice_date": "BLDAT", "gross_total": "RMWWR", "currency": "WAERS", "po_number": "EBELN", "po_line": "EBELP", "quantity": "MENGE"}, ";", german)
+    write_csv(folder / "RSEG.csv", c.posted, {"vendor_id": "LIFNR", "invoice_number": "XBLNR", "invoice_date": "BLDAT", "gross_total": "RMWWR", "currency": "WAERS", "po_number": "EBELN", "po_line": "EBELP", "quantity": "MENGE", "line_total": "WRBTR", "credits_invoice": "REBZG"}, ";", german)
 
 
 def export_brightdesk(c: Company, folder: Path) -> None:
@@ -556,7 +592,7 @@ def export_brightdesk(c: Company, folder: Path) -> None:
     write_csv(folder / "suppliers.csv", vendors, {"vendor_id": "SupplierRef", "name": "SupplierName", "aliases": "TradingNames", "tax_id": "VATNumber", "ibans": "BankAccount", "blocked": "Status", "category": "Category", "terms": "TermsDays", "email": "Email"})
     write_csv(folder / "purchase_orders.csv", orders, {"po_number": "PurchaseOrder", "vendor_id": "SupplierRef", "currency": "Currency", "status": "State", "order_date": "Raised", "requester": "RaisedBy", "cost_center": "Department"})
     write_csv(folder / "purchase_order_lines.csv", c.lines, {"po_number": "PurchaseOrder", "line_no": "Line", "sku": "ItemCode", "vendor_sku": "SupplierCode", "description": "Details", "quantity": "Qty", "unit": "Per", "unit_price": "UnitCost"})
-    write_csv(folder / "bills.csv", c.posted, {"vendor_id": "SupplierRef", "invoice_number": "BillNumber", "invoice_date": "BillDate", "gross_total": "Total", "currency": "Currency", "po_number": "PurchaseOrder", "po_line": "Line", "quantity": "Qty"})
+    write_csv(folder / "bills.csv", c.posted, {"vendor_id": "SupplierRef", "invoice_number": "BillNumber", "invoice_date": "BillDate", "gross_total": "Total", "currency": "Currency", "po_number": "PurchaseOrder", "po_line": "Line", "quantity": "Qty", "account": "Account", "cost_center": "Department"})
 
 
 def export_harborline(c: Company, folder: Path) -> None:

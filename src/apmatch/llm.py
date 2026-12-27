@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import json
+import threading
+from collections import Counter
 from collections.abc import Callable
 from typing import Any, TypeVar
 
@@ -18,6 +20,11 @@ T = TypeVar("T", bound=BaseModel)
 FALLBACK = {"betas": ["server-side-fallback-2026-07-01"], "fallbacks": "default"}
 
 
+def fallback(model: str) -> dict[str, Any]:
+    """Haiku has no fallback model. A declined invoice then goes to a person."""
+    return {} if model.startswith("claude-haiku") else FALLBACK
+
+
 class LLMError(Exception):
     pass
 
@@ -26,6 +33,16 @@ class LLM:
     def __init__(self, config: LLMConfig, client: anthropic.Anthropic | None = None) -> None:
         self.config = config
         self.client = client or anthropic.Anthropic(timeout=180)
+        self._local = threading.local()  # one invoice is processed in one thread
+
+    def _count(self, usage: Any) -> None:
+        cached = (usage.cache_creation_input_tokens or 0) + (usage.cache_read_input_tokens or 0)
+        counter = self._local.__dict__.setdefault("used", Counter())
+        counter.update(requests=1, input_tokens=usage.input_tokens + cached, output_tokens=usage.output_tokens)
+
+    def take_usage(self) -> dict[str, int]:
+        """What was used in this thread since the last call."""
+        return dict(self._local.__dict__.pop("used", {}))
 
     @classmethod
     def available(cls, config: LLMConfig) -> LLM | None:
@@ -56,8 +73,9 @@ class LLM:
                 messages=[{"role": "user", "content": content}],
                 output_format=schema,
                 output_config={"effort": effort},
-                **FALLBACK,
+                **fallback(self.config.model),
             )
+            self._count(response.usage)
             return self._result(response)
 
         return self._guard(call)
@@ -78,10 +96,11 @@ class LLM:
                 output_format=schema,
                 output_config={"effort": effort},
                 thread=False,  # keep no conversation on the server, and let fallbacks apply
-                **FALLBACK,
+                **fallback(self.config.model),
             )
             calls, usage, last = [], {"input_tokens": 0, "output_tokens": 0}, None
             for last in runner:
+                self._count(last.usage)
                 usage["input_tokens"] += last.usage.input_tokens
                 usage["output_tokens"] += last.usage.output_tokens
                 calls += [{"tool": b.name, "input": b.input} for b in last.content if b.type == "tool_use"]

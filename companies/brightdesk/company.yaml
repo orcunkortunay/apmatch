@@ -26,7 +26,7 @@ data:
       columns: {po_number: PurchaseOrder, line_no: Line, sku: ItemCode, vendor_sku: SupplierCode, description: Details, quantity: Qty, unit: Per, unit_price: UnitCost}
     posted_invoices:
       source: bills.csv
-      columns: {vendor_id: SupplierRef, invoice_number: BillNumber, invoice_date: BillDate, gross_total: Total, currency: Currency, po_number: PurchaseOrder, po_line: Line, quantity: Qty}
+      columns: {vendor_id: SupplierRef, invoice_number: BillNumber, invoice_date: BillDate, gross_total: Total, currency: Currency, po_number: PurchaseOrder, po_line: Line, quantity: Qty, account: Account, cost_center: Department}
 
 matching:
   mode: two_way

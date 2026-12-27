@@ -6,6 +6,7 @@ from __future__ import annotations
 import base64
 import json
 import sys
+import zipfile
 from types import SimpleNamespace
 
 import anthropic
@@ -96,7 +97,7 @@ def test_program_takes_the_exam(exam):
     def answer(request):
         if "Transcribe" in request["messages"][0]["content"][1]["text"]:
             return say(reading(by_pdf[request["messages"][0]["content"][0]["source"]["data"]]))
-        return say({"answer": "pay", "reason": "ok", "policy": None, "team": "accounts_payable"})
+        return say({"answer": "pay", "reason": "ok", "policy": None, "team": "accounts_payable", "only_sums": False})
 
     rows, requests = take("apmatch", answer)
     assert len(requests) == 9  # six readings, and a second check of the three that the rules pass
@@ -112,6 +113,39 @@ def test_failures_are_not_counted_and_asked_again(exam):
     assert len(take("plain", lambda r: 500)[0]) == 6
     assert len(take("plain", lambda r: say({"answer": "stop", "reason": "x"}))[0]) == 6
     assert take("plain", lambda r: 500) == ([], [])
+
+
+def test_small_model_and_no_usable_answer(exam):
+    rows, requests = take("plain-haiku", lambda r: ([], "refusal"))
+    assert {r["model"] for r in requests} == {"claude-haiku-5-5"} and all("error" in r for r in rows)
+    assert run.rows("plain-haiku") == []
+    take("plain-haiku", lambda r: ([], "refusal"))
+    assert len(take("plain-haiku", lambda r: ([], "refusal"))[0]) == 6
+    assert [r["answer"] for r in run.rows("plain-haiku")] == ["stop"] * 6  # three times nothing: not cleared for payment
+    assert take("plain-haiku", lambda r: 500) == ([], [])
+    take("plain", lambda r: say({"answer": "pay", "reason": "ok"}))
+    assert "plain | plain-haiku" in run.report()
+
+
+def test_price_depends_on_model_and_length():
+    def cost(model, tokens):
+        meter = run.Meter()
+        meter.start()
+        meter.hook(SimpleNamespace(read=lambda: None, json=lambda: {"model": model, "usage": {"input_tokens": tokens, "output_tokens": 0}}))
+        return round(meter.spent, 6)
+
+    assert cost("claude-opus-5-6", 100_000) == 0.4
+    assert cost("claude-haiku-5-5", 100_000) == 0.01 and cost("claude-haiku-5-5", 200_000) == 0.1
+
+
+@pytest.mark.parametrize("number", [1, 2, 3])
+def test_published_exams_fit_their_seals(number, tmp_path):
+    place = ROOT / "exam" / f"round{number}"
+    sealed = json.loads((place / "SEAL.json").read_text(encoding="utf-8"))
+    with zipfile.ZipFile(place / f"program_v{number}.zip") as archive:
+        archive.extractall(tmp_path)
+    assert run.digest(tmp_path / "src", tmp_path / "companies") == sealed["program"]
+    assert run.digest(place / "built", ROOT / "exam" / "FACTS.md") == sealed["exam"]
 
 
 def test_cost_limit(exam):

@@ -9,6 +9,7 @@ import hashlib
 import json
 import sqlite3
 import threading
+from collections import Counter
 from collections.abc import Iterator
 from contextlib import contextmanager
 from datetime import UTC, datetime
@@ -105,7 +106,7 @@ class Store:
             ).fetchone()
         return self._item(row) if row else None
 
-    def add(self, data: bytes, result: Result) -> Item:
+    def add(self, data: bytes, result: Result, added_by: str | None = None) -> Item:
         (self.files / result.sha256).write_bytes(data)
         with self._open() as db:
             cursor = db.execute(
@@ -117,6 +118,8 @@ class Store:
                 "recommendation": result.decision.outcome.value,
                 "findings": [f.code for f in result.findings],
             }
+            if added_by:
+                detail["added_by"] = added_by
             self._event(db, item_id, "apmatch", "processed", detail)
         return self.get(result.company_id, item_id)
 
@@ -164,15 +167,18 @@ class Store:
             posted = as_posted(item.result)
             if posted is None:
                 continue
-            if item.status in UNDECIDED and item.result.decision.outcome is Outcome.REJECT:
-                # Its number still counts, because a person may override. Its quantities do not: a rejected
-                # copy must not use up the order.
-                posted.quantities = {}
+            if item.status in UNDECIDED:
+                # Its number still counts, because a person may override. Its quantities do not if it is blocked: a rejected
+                # copy must not use up the order. And nothing may make room on the order before it is approved.
+                blocked = item.result.decision.outcome is Outcome.REJECT
+                posted.quantities = {k: v for k, v in posted.quantities.items() if v > 0 and not blocked}
+                posted.amounts = {k: v for k, v in posted.amounts.items() if k in posted.quantities}
             found.append(posted)
         return found
 
     def update_result(self, item: Item, result: Result, actor: str = "apmatch") -> Item:
         """Store the outcome of checking an open invoice again."""
+        result.usage = dict(Counter(item.result.usage) + Counter(result.usage))
         with self._open() as db:
             changed = db.execute(
                 "UPDATE items SET result=? WHERE id=? AND status IN ('open', 'on_hold')", (result.model_dump_json(), item.id)
@@ -188,15 +194,17 @@ class Store:
         return self.get(item.company, item.id)
 
     def _approved_twin(self, item: Item) -> Item | None:
-        """An approved entry with the same vendor and invoice number: paying both would pay twice."""
+        """An approved entry with the same vendor and invoice number: paying both would pay twice. Under another vendor
+        number with the same tax ID, the total must be the same, because companies of a group may share a tax ID."""
         own = as_posted(item.result)
         if own is None:
             return None
         for other in self.list(item.company):
-            if other.status != "approved" or other.id == item.id or other.result.vendor_id != own.vendor_id:
+            posted = as_posted(other.result) if other.status == "approved" and other.id != item.id else None
+            if posted is None or same_number(posted, own) != "yes":
                 continue
-            posted = as_posted(other.result)
-            if posted and same_number(posted, own) == "yes":
+            twin = posted.vendor_id in item.result.same_vendor and posted.gross_total == own.gross_total
+            if posted.vendor_id == own.vendor_id or twin:
                 return other
         return None
 
@@ -219,6 +227,10 @@ class Store:
                 raise NotAllowed(f"This invoice is already {item.status}.")
             if action == "approve":
                 check_authority(profile, item.result, role)
+                added = db.execute("SELECT detail FROM events WHERE item_id=? ORDER BY id LIMIT 1", (item_id,)).fetchone()
+                added_by = json.loads(added["detail"]).get("added_by") or ""
+                if profile.approval.four_eyes and added_by.casefold() == actor.casefold():
+                    raise NotAllowed("You added this invoice, so someone else has to approve it.")
                 if twin := self._approved_twin(item):
                     raise NotAllowed(f"Entry {twin.id} with the same invoice number is already approved.")
                 if item.result.decision.outcome is not Outcome.APPROVE and not comment:
@@ -231,6 +243,16 @@ class Store:
             detail = {"role": role, "comment": comment, "recommendation": item.result.decision.outcome.value}
             self._event(db, item_id, actor, ACTIONS[action], detail)
         return self.get(profile.company.id, item_id)
+
+    def decided_at(self, company: str) -> dict[int, str]:
+        """When each invoice was approved, rejected or returned."""
+        with self._open() as db:
+            rows = db.execute(
+                "SELECT item_id, at FROM events JOIN items ON items.id = item_id"
+                " WHERE company=? AND action IN ('approved', 'rejected', 'returned')",
+                (company,),
+            ).fetchall()
+        return {row["item_id"]: row["at"] for row in rows}
 
     def exported(self, company: str) -> dict[int, str]:
         """When each invoice went to the ERP."""

@@ -132,6 +132,9 @@ class ApprovalConfig(Model):
     override_role: str | None = Field(
         None, description="Who may approve against a 'reject' recommendation. Default: the highest level"
     )
+    four_eyes: bool = Field(
+        False, description="Whoever added an invoice may not approve it. Needs a login, because names must be certain"
+    )
 
     @model_validator(mode="after")
     def _ordered(self) -> ApprovalConfig:
@@ -151,6 +154,13 @@ class ApprovalConfig(Model):
         return [level.role for level in self.levels]
 
 
+class Prices(Model):
+    """USD per million tokens."""
+
+    input: Decimal = Field(ge=0)
+    output: Decimal = Field(ge=0)
+
+
 class LLMConfig(Model):
     mode: Literal["auto", "off", "required"] = Field(
         "auto", description="auto: use the LLM when credentials exist, otherwise work without it"
@@ -167,6 +177,7 @@ class LLMConfig(Model):
     )
     second_check_effort: Literal["low", "medium", "high"] = "medium"
     max_steps: int = Field(8, ge=1, le=20)
+    prices: Prices | None = Field(None, description="Of this model. Only used to show the cost on the Figures page")
     guidance: str = Field("", description="Company-specific notes added to the agent's instructions")
 
 

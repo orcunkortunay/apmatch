@@ -2379,6 +2379,44 @@
     "tax_total": "400.00",
     "gross_total": "2400.00"
    }
+  },
+  {
+   "file": "50_vendor_entered_twice.pdf",
+   "about": "Already booked under the vendor's old number, which has the same tax ID.",
+   "layout": "modern",
+   "outcome": "reject",
+   "findings": [
+    "duplicate.exact"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "104-26444",
+    "invoice_date": "2026-12-09",
+    "due_date": "2026-12-23",
+    "vendor_name": "Thames Power & Water plc",
+    "vendor_tax_id": "GB246813579",
+    "vendor_iban": "GB71HBUK40127612345678",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Electricity supply head office",
+      "sku": "UT-ELEC",
+      "quantity": "2750",
+      "unit": "kWh",
+      "unit_price": "0.27",
+      "line_total": "742.50",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "742.50",
+    "tax_total": "148.50",
+    "gross_total": "891.00"
+   }
   }
  ]
 }

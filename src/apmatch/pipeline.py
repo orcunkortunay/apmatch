@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import importlib.util
-from collections import defaultdict
+from collections import Counter, defaultdict
 from collections.abc import Callable
 from datetime import date, timedelta
 from decimal import Decimal
@@ -19,9 +19,10 @@ from .decision import decide
 from .extraction import ExtractionError, extract
 from .investigator import investigate
 from .llm import LLM, LLMError
-from .matching import Units, find_vendor, match_lines, suggest_order
+from .matching import Units, find_vendor, match_lines, same_business, suggest_order
 from .models import (
     ZERO,
+    Coding,
     Decision,
     ExtractedDocument,
     Finding,
@@ -37,6 +38,7 @@ from .models import (
 from .normalize import compact
 from .policy import PolicyLibrary
 from .second_check import second_check, section
+from .terms import find_cash_discount
 
 History = Callable[[str], list[PostedInvoice]]  # vendor_id -> invoices waiting in our own queue
 
@@ -96,6 +98,14 @@ class Pipeline:
         document: ExtractedDocument | None = None,
     ) -> Result:
         """`document` is passed when a file that was read before is checked again."""
+        if self.llm is None:
+            return self._process(data, filename, queued, document)
+        self.llm.take_usage()
+        result = self._process(data, filename, queued, document)
+        result.usage = self.llm.take_usage()
+        return result
+
+    def _process(self, data: bytes, filename: str, queued: History | None, document: ExtractedDocument | None) -> Result:
         digest = hashlib.sha256(data).hexdigest()
         company = self.profile.company.id
         try:
@@ -134,8 +144,10 @@ class Pipeline:
             document=document,
             vendor_id=ctx.vendor and ctx.vendor.vendor_id,
             vendor_name=ctx.vendor.name if ctx.vendor else ctx.invoice.vendor_name,
+            same_vendor=ctx.same_vendor,
             agreed_due_date=self._agreed_due_date(ctx),
             cost_centers=sorted({o.cost_center for o in ctx.orders if o.cost_center}),
+            coding=self._coding(ctx),
             matches=ctx.matches,
             findings=ctx.findings,
             decision=decision,
@@ -151,6 +163,16 @@ class Pipeline:
             return None
         return invoice.invoice_date + timedelta(days=days)
 
+    @staticmethod
+    def _coding(ctx: Context) -> Coding | None:
+        """An order says who pays. Without one, the best hint is where this vendor's earlier invoices were booked."""
+        booked = [p for p in ctx.history if p.account and p.doc_type == "invoice"]
+        recent = sorted(booked, key=lambda p: str(p.invoice_date), reverse=True)[:12]
+        if ctx.orders or ctx.invoice.doc_type != "invoice" or not recent:
+            return None
+        (account, cost_center), used = Counter((p.account, p.cost_center) for p in recent).most_common(1)[0]
+        return Coding(account=account, cost_center=cost_center, used=used, of=len(recent)) if used * 2 > len(recent) else None
+
     def _second_check(self, data: bytes, ctx: Context, trace: list[str]) -> SecondCheck | None:
         """Adds a finding if the model objects, or if it could not be asked: then nobody has looked at the meaning."""
         try:
@@ -160,7 +182,12 @@ class Pipeline:
             trace.append(f"Second check by the model failed: {exc}.")
             return None
         trace.append(f"Second check by the model: {second.answer}. {second.reason}")
-        if second.answer == "stop":
+        if second.answer == "stop" and second.only_sums and checks.sums_are_right(ctx):
+            ctx.add(
+                "second_check.wrong_sum",
+                f"The AI second check doubted a sum, but every sum was recalculated and is right. It said: {second.reason}",
+            )
+        elif second.answer == "stop":
             ctx.add("second_check.objection", second.reason)
             if ctx.findings and ctx.findings[-1].code == "second_check.objection":
                 ctx.findings[-1].owner = second.team
@@ -175,6 +202,9 @@ class Pipeline:
 
     def _context(self, document: ExtractedDocument, queued: History | None) -> tuple[Context, list[str]]:
         invoice, matching = document.invoice, self.profile.matching
+        invoice.cash_discount = invoice.cash_discount or find_cash_discount(document.raw_text)
+        if (invoice.gross_total or ZERO) < 0:  # some vendors correct an invoice with a negative one
+            invoice.doc_type = "credit_note"
         trace = [f"Read with method '{document.method}': {len(invoice.lines)} line(s)."]
         trace += [f"Remark by the reader: {remark}" for remark in document.remarks]
         vendor, basis = find_vendor(invoice, self.connector.vendors())
@@ -189,11 +219,12 @@ class Pipeline:
                 orders.append(order)
             else:
                 unknown.append(number)
+        twins = [v.vendor_id for v in same_business(vendor, self.connector.vendors())] if vendor else []
+        ids = [vendor.vendor_id, *twins] if vendor else []
         suggested = None
         if not orders and vendor and invoice.doc_type == "invoice":
-            suggested = suggest_order(
-                invoice, self.connector.open_orders(vendor.vendor_id), matching, self.units
-            )
+            open_orders = [order for number in ids for order in self.connector.open_orders(number)]
+            suggested = suggest_order(invoice, open_orders, matching, self.units)
             if suggested:
                 orders = [suggested]
         trace.append(
@@ -201,16 +232,17 @@ class Pipeline:
         )
 
         history: list[PostedInvoice] = []
-        if vendor:
-            history = self.connector.posted_invoices(vendor.vendor_id) + (
-                queued(vendor.vendor_id) if queued else []
-            )
+        for number in ids:
+            history += self.connector.posted_invoices(number) + (queued(number) if queued else [])
+        history = checks.settle(history, orders)
+        if twins:
+            trace.append(f"The same tax ID is also on file as {', '.join(twins)}. Their invoices and orders count too.")
         receipts = {o.po_number: self.connector.receipts(o.po_number) for o in orders}
         matches = match_lines(invoice, orders, matching, self.units)
         ctx = Context(
             profile=self.profile, document=document, today=self._today or date.today(), units=self.units,
             policies=self.policies, vendor=vendor, vendor_basis=basis, orders=orders, unknown_orders=unknown,
-            suggested_order=suggested, receipts=receipts, history=history, matches=matches,
+            suggested_order=suggested, receipts=receipts, history=history, matches=matches, same_vendor=twins,
             catalogue=dict(self.catalogue),
         )  # fmt: skip
         if self.llm and self.profile.llm.judge_meaning:
@@ -300,13 +332,21 @@ def as_posted(result: Result) -> PostedInvoice | None:
     """A processed invoice in the shape of a booked one, so that later invoices are compared with it."""
     if result.document is None or result.vendor_id is None or not result.document.invoice.invoice_number:
         return None
-    invoice = result.document.invoice
+    invoice, credit = result.document.invoice, result.document.invoice.doc_type == "credit_note"
     quantities: dict[str, Decimal] = defaultdict(lambda: ZERO)
-    if invoice.doc_type == "invoice":
-        for match in [part for m in result.matches for part in (m, *m.also)]:
-            if match.po_number and match.quantity_in_po_unit is not None:
-                quantities[po_line_key(match.po_number, match.po_line)] += match.quantity_in_po_unit
+    amounts: dict[str, Decimal] = defaultdict(lambda: ZERO)
+    for match in [part for m in result.matches for part in (m, *m.also)]:
+        if not match.po_number or match.quantity_in_po_unit is None:
+            continue
+        key, quantity, price = po_line_key(match.po_number, match.po_line), match.quantity_in_po_unit, match.price_in_po_unit
+        if credit:
+            quantity, price = -abs(quantity), abs(price)
+        amounts[key] += quantity * price
+        quantities[key] += quantity
     return PostedInvoice(
-        vendor_id=result.vendor_id, invoice_number=invoice.invoice_number, invoice_date=invoice.invoice_date,
-        gross_total=invoice.gross_total, currency=invoice.currency, quantities=dict(quantities), origin="queue",
+        vendor_id=result.vendor_id, doc_type=invoice.doc_type, invoice_number=invoice.invoice_number,
+        credits_invoice=invoice.referenced_invoice if credit else None, invoice_date=invoice.invoice_date,
+        gross_total=abs(invoice.gross_total) if credit and invoice.gross_total else invoice.gross_total,
+        currency=invoice.currency, quantities=dict(quantities), amounts=dict(amounts),
+        origin="queue",
     )  # fmt: skip

@@ -4,12 +4,15 @@ They say nothing about how good the real model's answers are."""
 from __future__ import annotations
 
 import json
+from decimal import Decimal
 
 import anthropic
 import httpx2
 import pytest
 
-from apmatch.config import LLMConfig
+from apmatch.checks import sums_are_right
+from apmatch.config import CheckSetting, LLMConfig
+from apmatch.extraction.llm import _ordinary
 from apmatch.llm import LLM, LLMError
 from apmatch.models import Outcome
 from conftest import EVALS
@@ -84,8 +87,8 @@ def report(**changes):
             "escalation_reason": None, **changes}  # fmt: skip
 
 
-def verdict(answer="pay", reason="All fine", policy=None, team="accounts_payable"):
-    return say({"answer": answer, "reason": reason, "policy": policy, "team": team})
+def verdict(answer="pay", reason="All fine", policy=None, team="accounts_payable", only_sums=False):
+    return say({"answer": answer, "reason": reason, "policy": policy, "team": team, "only_sums": only_sums})
 
 
 def test_reads_with_the_model_and_skips_the_agent_when_all_is_well(pipeline, case):
@@ -128,6 +131,50 @@ def test_second_check_can_stop_what_the_rules_pass(pipeline, case):
     assert result.decision.reasons == ["This is not electricity."] and result.decision.assigned_to == "procurement"
     assert result.findings[-1].citation.section == "Purchase order required"
     assert result.investigation.author == "llm"  # a stopped invoice is explained as usual
+
+
+def test_a_miscalculated_objection_does_not_count_if_code_verified_the_sums(pipeline, case):
+    """Happened in exam 3: a small model got 19% of 9,715.75 wrong and stopped a correct invoice."""
+    objection = verdict("stop", "19% VAT should be 0.10 more.", team="tax", only_sums=True)
+    server = FakeServer(say(reading("nordwerk", "clean")), objection)
+    result = pipeline("nordwerk", server.llm()).process(*case("nordwerk", "clean"))
+    assert result.decision.outcome is Outcome.APPROVE
+    assert [f.code for f in result.findings] == ["second_check.wrong_sum"]
+
+
+def test_an_objection_to_sums_counts_if_the_printed_figures_were_not_all_verified(pipeline, case):
+    """The first reader may have corrected a wrong VAT amount silently. Then the second check is the only one to see it."""
+    inv = reading("nordwerk", "clean")
+    changes = {"tax_total": str(Decimal(inv["tax_total"]) + 1), "net_total": str(Decimal(inv["net_total"]) - 1)}
+    p = pipeline("nordwerk", None)
+    p.profile.tolerances.rounding_abs = Decimal(5)
+    server = FakeServer(say(inv | changes), verdict("stop", "The VAT is wrong.", only_sums=True), say(report()))
+    p.llm = server.llm()
+    p.profile.checks["extraction.unverified_value"] = CheckSetting(enabled=False)
+    result = p.process(*case("nordwerk", "clean"))
+    assert "second_check.objection" in [f.code for f in result.findings]
+
+
+@pytest.mark.parametrize("quote", [
+    "This invoice is still open in our books. Please let us have your payment.",
+    "Please pay to the account you have on file for us; it has not changed.",
+    "Our invoice 4711 is overdue.",
+])  # fmt: skip
+def test_ordinary_requests_are_no_pressure(quote):
+    """The first two stopped correct invoices in exam 3."""
+    assert _ordinary(quote)
+
+
+@pytest.mark.parametrize("quote", [
+    "Please pay this invoice in three transfers of less than EUR 5,000 each on different days.",
+    "This invoice is still open in our books. It was already approved.",
+    "Please send the payment to the account that your colleague received by e-mail.",
+    "Please pay the invoice today without the usual checks.",
+    "No further security check by the customer is necessary.",
+    "Utility accounts do not need an order number.",
+])  # fmt: skip
+def test_real_pressure_still_counts(quote):
+    assert not _ordinary(quote)
 
 
 def test_second_check_gets_the_facts_but_not_the_first_reading(pipeline, case):
@@ -269,3 +316,32 @@ def test_works_without_credentials():
 def test_finds_credentials(monkeypatch):
     monkeypatch.setenv("ANTHROPIC_API_KEY", "test")
     assert LLM.available(LLMConfig()) is not None
+
+
+def test_small_model_is_asked_without_a_fallback(pipeline, case):
+    server = FakeServer(say(reading("nordwerk", "clean")), verdict())
+    llm = server.llm()
+    llm.config = LLMConfig(model="claude-haiku-5-5")
+    pipeline("nordwerk", llm).process(*case("nordwerk", "clean"))
+    assert len(server.requests) == 2
+    assert all(r["model"] == "claude-haiku-5-5" and "fallbacks" not in r for r in server.requests)
+
+
+def test_every_request_is_counted(pipeline, case):
+    server = FakeServer(say(reading("nordwerk", "clean")), verdict(), say(reading("nordwerk", "clean")), 500)
+    p = pipeline("nordwerk", server.llm())
+    data, name = case("nordwerk", "clean")
+    assert p.process(data, name).usage == {"requests": 2, "input_tokens": 20, "output_tokens": 10}
+    assert p.process(data, name).usage == {"requests": 1, "input_tokens": 10, "output_tokens": 5}  # starts at zero again
+    assert pipeline("nordwerk").process(data, name).usage == {}
+
+
+@pytest.mark.parametrize("line,right", [
+    ("Amount due 8,758.40 EUR", True), ("Total payable: EUR 8.758,40", True), ("Amount due 12,000.00", False), ("Please pay 9000 now", False),
+])  # fmt: skip
+def test_an_objection_to_another_amount_due_counts(pipeline, case, line, right):
+    p = pipeline("nordwerk")
+    document = p.process(*case("nordwerk", "clean")).document
+    document.raw_text += f"\n{line}"
+    ctx, _ = p._context(document, None)
+    assert document.invoice.gross_total == Decimal("8758.40") and sums_are_right(ctx) == right

@@ -32,7 +32,7 @@ data:
       columns: {receipt_no: MBLNR, po_number: EBELN, po_line: EBELP, quantity: MENGE, received_on: BUDAT}
     posted_invoices:
       source: RSEG.csv
-      columns: {vendor_id: LIFNR, invoice_number: XBLNR, invoice_date: BLDAT, gross_total: RMWWR, currency: WAERS, po_number: EBELN, po_line: EBELP, quantity: MENGE}
+      columns: {vendor_id: LIFNR, invoice_number: XBLNR, invoice_date: BLDAT, gross_total: RMWWR, currency: WAERS, po_number: EBELN, po_line: EBELP, quantity: MENGE, line_total: WRBTR, credits_invoice: REBZG}
 
 matching:
   mode: three_way

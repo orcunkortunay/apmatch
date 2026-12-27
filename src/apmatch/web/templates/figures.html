@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block title %}Figures{% endblock %}
+{% block nav_figures %}aria-current="page"{% endblock %}
+{% block main %}
+<h1>What the checks have done so far</h1>
+{% if not f.total %}<p class="empty">Figures appear here once invoices were added.</p>{% else %}
+<p class="muted">{{ f.total }} invoice{{ 's' if f.total != 1 }} checked, {{ f.decided }} decided, {{ f.waiting }} waiting.</p>
+<dl class="stats">
+  <div><dt>Recommended for approval</dt><dd>{{ f.recommended.approve }}</dd><dd class="muted small">{{ f.recommended.review }} need a closer look, {{ f.recommended.reject }} must not be paid</dd></div>
+  <div><dt>Held back</dt><dd>{{ f.held_back|money }} <small>{{ profile.company.base_currency }}</small></dd><dd class="muted small">stopped by a check and then rejected or returned by a person</dd></div>
+  <div><dt>Time to decide</dt><dd>{% if f.days_to_decide is none %}-{% elif f.days_to_decide < 1 %}under 1 day{% else %}{{ f.days_to_decide|round(1) }} days{% endif %}</dd><dd class="muted small">half of the invoices are faster</dd></div>
+  <div><dt>AI</dt><dd>{% if f.cost_each is not none %}USD {{ '%.4f'|format(f.cost_each) }}{% elif f.with_ai %}{{ '{:,}'.format(f.tokens // f.with_ai) }} tokens{% else %}not used{% endif %}</dd><dd class="muted small">{% if f.with_ai %}per invoice, for {{ f.with_ai }} invoice{{ 's' if f.with_ai != 1 }}{% if f.cost is not none %}, USD {{ '%.2f'|format(f.cost) }} in total{% endif %}{% else %}all invoices were checked by fixed rules{% endif %}</dd></div>
+</dl>
+
+<h2>Did people agree?</h2>
+{% if f.decided %}
+<table class="agree">
+  <tbody>
+    <tr><td>Decided as recommended</td><td class="num">{{ f.followed }}</td><td class="muted">of {{ f.decided }}</td></tr>
+    <tr><td>Approved although the program stopped it</td><td class="num">{{ f.paid_anyway }}</td><td class="muted">Many of these mean that a check is too strict. The table below shows which one.</td></tr>
+    <tr class="{{ 'flagged' if f.missed }}"><td>Stopped although the program recommended approval</td><td class="num">{{ f.missed }}</td><td class="muted">Something that no check found. Read the comments, and add a rule.</td></tr>
+  </tbody>
+</table>
+{% else %}<p class="muted">Nothing was decided yet.</p>{% endif %}
+
+<h2>What was found</h2>
+{% if f.checks %}
+<div class="scroll">
+<table>
+  <thead><tr><th>Check</th><th class="num">Found</th><th class="num">Decided</th><th class="num">Approved anyway</th><th class="num">Share</th></tr></thead>
+  <tbody>
+  {% for row in f.checks %}<tr><td>{{ row.title }}<span class="muted small"><code>{{ row.code }}</code></span></td><td class="num">{{ row.found }}</td><td class="num">{{ row.decided }}</td><td class="num">{{ row.overruled }}</td><td class="num">{{ '%d%%'|format(100 * row.overruled / row.decided) if row.decided else '-' }}</td></tr>{% endfor %}
+  </tbody>
+</table>
+</div>
+<p class="muted small">An invoice with several findings counts in each of their rows.</p>
+{% else %}<p class="muted">No check has found anything yet.</p>{% endif %}
+{% endif %}
+{% endblock %}

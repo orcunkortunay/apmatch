@@ -1,0 +1,9 @@
+# Nothing gets into the image unless it is named here.
+*
+!pyproject.toml
+!README.md
+!LICENSE
+!src
+!companies
+**/__pycache__
+**/*.egg-info

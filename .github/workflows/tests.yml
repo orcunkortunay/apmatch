@@ -31,3 +31,20 @@ jobs:
       - run: apmatch validate
       - run: pytest
       - run: apmatch eval
+
+  docker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker compose build
+      - name: A stranger gets nothing, a user can check an invoice
+        run: |
+          echo "only for this test" | docker compose run --rm -T apmatch user add test --role nordwerk=clerk --password-stdin
+          docker compose up -d
+          curl -fsS --retry 20 --retry-delay 1 --retry-all-errors -o /dev/null http://localhost:8000/login
+          test "$(curl -s -o /dev/null -w '%{http_code}' http://localhost:8000/api/companies)" = 401
+          curl -fsS -c jar -o /dev/null --data-urlencode "name=test" --data-urlencode "password=only for this test" http://localhost:8000/login
+          curl -fsS -b jar -F file=@evals/nordwerk/01_clean.pdf http://localhost:8000/api/nordwerk/invoices | grep -q '"vendor_id":"V-'
+      - if: failure()
+        run: docker compose logs

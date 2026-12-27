@@ -2,10 +2,10 @@
 
 from __future__ import annotations
 
-from datetime import date
-from decimal import Decimal
+from datetime import date, timedelta
+from decimal import ROUND_HALF_UP, Decimal
 from enum import StrEnum
-from typing import Any, Literal
+from typing import Any, Literal, NamedTuple
 
 from pydantic import BaseModel, ConfigDict, Field
 
@@ -39,12 +39,20 @@ class Charge(Model):
     amount: Decimal
 
 
+class CashDiscount(Model):
+    """Percent of the gross total that may be deducted when paying within so many days after the invoice date."""
+
+    percent: Decimal = Field(gt=0, lt=100)
+    days: int = Field(ge=0, le=365)
+
+
 class Invoice(Model):
     doc_type: Literal["invoice", "credit_note"] = "invoice"
     invoice_number: str | None = None
     invoice_date: date | None = None
     due_date: date | None = None
     payment_terms_days: int | None = None
+    cash_discount: CashDiscount | None = None
     vendor_name: str | None = None
     vendor_tax_id: str | None = None
     vendor_iban: str | None = None
@@ -63,8 +71,9 @@ class ExtractedDocument(Model):
     """An invoice plus how it was read, so later steps can judge how far to trust it."""
 
     invoice: Invoice
-    method: Literal["ubl", "llm", "layout"]
+    method: Literal["ubl", "cii", "hybrid", "llm", "layout"]
     raw_text: str = ""
+    page_text: str | None = None  # hybrid only: what the PDF page says, without the data inside the PDF
     warnings: list[str] = Field(default_factory=list)  # each one sends the invoice to a person
     remarks: list[str] = Field(default_factory=list)  # for information only
     pressure: list[str] = Field(default_factory=list)  # quotes that try to talk the reader out of checking
@@ -116,14 +125,21 @@ class Receipt(Model):
 
 
 class PostedInvoice(Model):
-    """An invoice already in the books. Quantities per PO line drive partial-billing checks."""
+    """An invoice already in the books. Quantities and amounts per PO line drive the checks of partial invoices.
+
+    For a credit note, the total is positive as printed, but quantities and amounts are negative, so that sums are right."""
 
     vendor_id: str
+    doc_type: Literal["invoice", "credit_note"] = "invoice"
     invoice_number: str
+    credits_invoice: str | None = None
     invoice_date: date | None = None
     gross_total: Decimal | None = None
     currency: str | None = None
     quantities: dict[str, Decimal] = Field(default_factory=dict)  # "PO|line" -> quantity in PO unit
+    amounts: dict[str, Decimal] = Field(default_factory=dict)  # "PO|line" -> net amount
+    account: str | None = None  # where it was booked
+    cost_center: str | None = None
     origin: Literal["erp", "queue"] = "erp"
 
 
@@ -172,6 +188,7 @@ class SecondCheck(Model):
     reason: str
     policy: str | None = None
     team: str = "accounts_payable"
+    only_sums: bool = False  # the objection is about arithmetic and nothing else
 
 
 class LineMatch(Model):
@@ -213,6 +230,21 @@ class Decision(Model):
     amount_base_currency: Decimal | None = None
 
 
+class Coding(Model):
+    """Where earlier invoices of this vendor were booked. For invoices without an order, which say nothing about it."""
+
+    account: str
+    cost_center: str | None = None
+    used: int  # by so many of the
+    of: int  # last invoices
+
+
+class Saving(NamedTuple):
+    percent: Decimal
+    until: date
+    amount: Decimal
+
+
 class Result(Model):
     company_id: str
     filename: str
@@ -220,14 +252,27 @@ class Result(Model):
     document: ExtractedDocument | None
     vendor_id: str | None = None
     vendor_name: str | None = None
+    same_vendor: list[str] = Field(default_factory=list)  # other vendor numbers with the same tax ID
     agreed_due_date: date | None = None  # invoice date plus the terms in the vendor record
     cost_centers: list[str] = Field(default_factory=list)  # from the orders
+    coding: Coding | None = None
     matches: list[LineMatch] = Field(default_factory=list)
     findings: list[Finding] = Field(default_factory=list)
     decision: Decision
     second_check: SecondCheck | None = None
     investigation: Investigation | None = None
     trace: list[str] = Field(default_factory=list)
+    usage: dict[str, int] = Field(default_factory=dict)  # requests to the model, and their tokens
+
+    @property
+    def saving(self) -> Saving | None:
+        """What early payment saves. The discount is taken from the total including VAT."""
+        inv = self.document and self.document.invoice
+        if not inv or not inv.cash_discount or inv.doc_type != "invoice" or not inv.invoice_date or not inv.gross_total:
+            return None
+        percent, days = inv.cash_discount.percent, inv.cash_discount.days
+        amount = (inv.gross_total * percent / 100).quantize(Decimal("0.01"), ROUND_HALF_UP)
+        return Saving(percent, inv.invoice_date + timedelta(days=days), amount)
 
     @property
     def payment_due(self) -> date | None:

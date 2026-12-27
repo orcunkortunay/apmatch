@@ -19,7 +19,7 @@ from ..models import POLine, PostedInvoice, PurchaseOrder, Receipt, Vendor
 from ..normalize import compact, parse_date, parse_decimal
 from .base import Connector, DataError
 
-DECIMALS = {"quantity", "unit_price", "gross_total"}
+DECIMALS = {"quantity", "unit_price", "gross_total", "line_total"}
 DATES = {"order_date", "received_on", "invoice_date"}
 INTEGERS = {"line_no", "po_line", "payment_terms_days"}
 LISTS = {"aliases", "ibans"}
@@ -67,13 +67,18 @@ SCHEMA: dict[str, dict[str, bool]] = {
     },
     "posted_invoices": {
         "vendor_id": True,
+        "doc_type": False,
         "invoice_number": True,
+        "credits_invoice": False,
         "invoice_date": False,
         "gross_total": False,
         "currency": False,
         "po_number": False,
         "po_line": False,
         "quantity": False,
+        "line_total": False,
+        "account": False,
+        "cost_center": False,
     },
 }
 OPTIONAL_TABLES = {"receipts", "posted_invoices"}
@@ -191,18 +196,29 @@ class TableConnector(Connector):
 
     @cached_property
     def _posted(self) -> dict[str, list[PostedInvoice]]:
-        """Rows are one per invoice line. Header fields repeat and are taken from the first row."""
-        invoices: dict[tuple[str, str], PostedInvoice] = {}
+        """Rows are one per invoice line. Header fields repeat and are taken from the first row.
+
+        ERPs write credit notes with either sign, so the sign is set here."""
+        invoices: dict[tuple[str, str, str | None], PostedInvoice] = {}
         for record in self._load("posted_invoices"):
             po_number, po_line = record.pop("po_number", None), record.pop("po_line", None)
-            quantity = record.pop("quantity", None)
-            key = (record["vendor_id"], record["invoice_number"])
+            quantity, amount = record.pop("quantity", None), record.pop("line_total", None)
+            if record.get("credits_invoice") or (record.get("gross_total") or 0) < 0:
+                record["doc_type"] = "credit_note"
+            if record.get("doc_type") == "credit_note":
+                quantity = quantity and -abs(quantity)
+                amount = amount and -abs(amount)
+                if "gross_total" in record:
+                    record["gross_total"] = abs(record["gross_total"])
+            key = (record["vendor_id"], record["invoice_number"], record.get("doc_type"))
             invoice = invoices.get(key)
             if invoice is None:
                 invoice = invoices[key] = self._build("posted_invoices", PostedInvoice, record)
-            if po_number and po_line is not None and quantity is not None:
+            if po_number and po_line is not None:
                 ref = po_line_key(po_number, po_line)
-                invoice.quantities[ref] = invoice.quantities.get(ref, Decimal(0)) + quantity
+                for sums, value in ((invoice.quantities, quantity), (invoice.amounts, amount)):
+                    if value is not None:
+                        sums[ref] = sums.get(ref, Decimal(0)) + value
         grouped: dict[str, list[PostedInvoice]] = defaultdict(list)
         for invoice in invoices.values():
             grouped[invoice.vendor_id].append(invoice)

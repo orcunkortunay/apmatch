@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "apmatch"
-version = "0.1.0"
+version = "0.4.0"
 description = "Configurable invoice-to-purchase-order matching agent with human approval"
 readme = "README.md"
 license = "MIT"
@@ -18,6 +18,7 @@ dependencies = [
   "python-multipart>=0.0.9",
   "jinja2>=3.1",
   "pdfplumber>=0.11",
+  "pypdfium2>=4.18",
   "defusedxml>=0.7",
   "rapidfuzz>=3",
   "anthropic>=2",
@@ -42,7 +43,7 @@ addopts = "-q"
 [tool.ruff]
 line-length = 110
 src = ["src", "tests", "."]
-extend-exclude = ["exam/round1/scenarios", "exam/round2/scenarios"]
+extend-exclude = ["exam/round1/scenarios", "exam/round2/scenarios", "exam/round3/scenarios"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP", "SIM"]

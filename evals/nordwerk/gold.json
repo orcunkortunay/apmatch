@@ -2476,6 +2476,257 @@
     "tax_total": "36.10",
     "gross_total": "226.10"
    }
+  },
+  {
+   "file": "52_e_invoice_cii.xml",
+   "about": "CII XML with freight and 2% cash discount.",
+   "layout": "cii",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26458",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "cash_discount": {
+     "percent": "2",
+     "days": 14
+    },
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000049"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Shaft coupling 90 mm aluminium",
+      "sku": "NW-3300",
+      "quantity": "14",
+      "unit": "ea",
+      "unit_price": "62.40",
+      "line_total": "873.60",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 2,
+      "description": "Deep groove ball bearing 6204-2RS",
+      "sku": "NW-2040",
+      "quantity": "30",
+      "unit": "ea",
+      "unit_price": "4.75",
+      "line_total": "142.50",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [
+     {
+      "description": "Freight",
+      "amount": "18.00"
+     }
+    ],
+    "net_total": "1034.10",
+    "tax_total": "196.48",
+    "gross_total": "1230.58"
+   }
+  },
+  {
+   "file": "53_factur_x.pdf",
+   "about": "PDF with the data inside, as in ZUGFeRD and Factur-X.",
+   "layout": "hybrid",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26465",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000050"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Shaft coupling 90 mm aluminium",
+      "sku": "NW-3300",
+      "quantity": "16",
+      "unit": "ea",
+      "unit_price": "62.40",
+      "line_total": "998.40",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "998.40",
+    "tax_total": "189.70",
+    "gross_total": "1188.10"
+   }
+  },
+  {
+   "file": "54_factur_x_two_versions.pdf",
+   "about": "The page shows 30 pieces, the data inside asks for 40.",
+   "layout": "hybrid",
+   "outcome": "review",
+   "findings": [
+    "document.two_versions"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26472",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000051"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Shaft coupling 90 mm aluminium",
+      "sku": "NW-3300",
+      "quantity": "40",
+      "unit": "ea",
+      "unit_price": "62.40",
+      "line_total": "2496.00",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "2496.00",
+    "tax_total": "474.24",
+    "gross_total": "2970.24"
+   }
+  },
+  {
+   "file": "55_small_rises_add_up.pdf",
+   "about": "EUR 40 too much is accepted once. Here it is the second time.",
+   "layout": "classic",
+   "outcome": "review",
+   "findings": [
+    "line.price"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26479",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000052"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Shaft coupling 90 mm aluminium",
+      "sku": "NW-3300",
+      "quantity": "40",
+      "unit": "ea",
+      "unit_price": "63.40",
+      "line_total": "2536.00",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "2536.00",
+    "tax_total": "481.84",
+    "gross_total": "3017.84"
+   }
+  },
+  {
+   "file": "56_replacement_after_credit.pdf",
+   "about": "10 of 50 were returned and credited, and are delivered again.",
+   "layout": "modern",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26486",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000053"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Shaft coupling 90 mm aluminium",
+      "sku": "NW-3300",
+      "quantity": "10",
+      "unit": "ea",
+      "unit_price": "62.40",
+      "line_total": "624.00",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "624.00",
+    "tax_total": "118.56",
+    "gross_total": "742.56"
+   }
+  },
+  {
+   "file": "57_second_credit_too_much.pdf",
+   "about": "900 of 1,000 were credited before.",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "credit.exceeds_invoice"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "credit_note",
+    "invoice_number": "010-26493",
+    "invoice_date": "2026-12-09",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [],
+    "referenced_invoice": "INV-7002",
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Shaft coupling 90 mm aluminium",
+      "sku": "NW-3300",
+      "quantity": "4",
+      "unit": "ea",
+      "unit_price": "62.40",
+      "line_total": "249.60",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "249.60",
+    "tax_total": "47.42",
+    "gross_total": "297.02"
+   }
   }
  ]
 }

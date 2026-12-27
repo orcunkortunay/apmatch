@@ -1,7 +1,7 @@
 """Web screen and JSON API.
 
-There is no login yet, so the server only answers on this computer. Put it behind your single sign-on before
-anyone else can reach it (see docs/ADAPTING.md).
+As soon as a user is entered ('apmatch user add'), everyone has to sign in, and names and roles come from the login.
+Without users, the server only answers on this computer (see docs/ADAPTING.md).
 """
 
 from __future__ import annotations
@@ -16,27 +16,59 @@ from pathlib import Path
 from typing import Annotated
 from urllib.parse import quote, urlparse
 
-from fastapi import FastAPI, File, Form, HTTPException, Request, UploadFile
+from fastapi import Depends, FastAPI, File, Form, HTTPException, Request, UploadFile
+from fastapi.openapi.docs import get_swagger_ui_html
 from fastapi.responses import HTMLResponse, JSONResponse, RedirectResponse, Response
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 
+from .. import __version__
 from ..config import CompanyProfile, ConfigError, list_companies, load_profile
 from ..connectors import DataError
+from ..figures import figures
 from ..llm import LLM, LLMError
 from ..models import Invoice, Outcome, Severity
 from ..normalize import fmt, fmt_qty, role_name
 from ..pipeline import Pipeline
-from ..store import UNDECIDED, Item, NotAllowed, Store, or_higher, required_role
+from ..store import UNDECIDED, Item, NotAllowed, Store, check_authority, or_higher, required_role
+from ..users import SESSION_HOURS, VIEWER, TooManyTries, User, Users
 
 MAX_BYTES = 15 * 1024 * 1024
 HERE = Path(__file__).parent
+COOKIE = "apmatch_session"
+LOCAL_HOSTS = ["localhost", "127.0.0.1"]
 
 
-def create_app(companies: Path, data: Path, use_llm: bool = True, hosts: list[str] | None = None) -> FastAPI:
-    app = FastAPI(title="apmatch", version="0.1.0")
-    app.add_middleware(TrustedHostMiddleware, allowed_hosts=hosts or ["localhost", "127.0.0.1", "testserver"])
+class SignInFirst(Exception):
+    pass
+
+
+def create_app(
+    companies: Path, data: Path, use_llm: bool = True, hosts: list[str] | None = None, login: bool = False
+) -> FastAPI:
+    """`hosts`: names under which other computers reach the server. `login`: required even if there are no users."""
+    users = Users(data)
+
+    def guard(request: Request) -> None:
+        """Runs before every page and API call. `request.state.user` stays None only if there is no login at all."""
+        request.state.user = None
+        if request.url.path == "/login" or not (login or users.exist()):
+            return
+        scheme, _, token = request.headers.get("authorization", "").partition(" ")
+        secret = token.strip() if scheme.lower() == "bearer" else request.cookies.get(COOKIE)
+        user = users.by_secret(secret) if secret else None
+        if user is None:
+            raise SignInFirst
+        company = request.path_params.get("company")
+        if company is not None and company not in user.roles:
+            raise HTTPException(404, "Unknown company")
+        if company is not None and user.roles[company] == VIEWER and request.method not in ("GET", "HEAD"):
+            raise HTTPException(403, "Your role may only look.")
+        request.state.user = user
+
+    app = FastAPI(title="apmatch", version=__version__, dependencies=[Depends(guard)], docs_url=None, redoc_url=None, openapi_url=None)
+    app.add_middleware(TrustedHostMiddleware, allowed_hosts=[*LOCAL_HOSTS, *(hosts or [])])
     app.mount("/static", StaticFiles(directory=HERE / "static"), name="static")
     templates = Jinja2Templates(directory=HERE / "templates")
     templates.env.filters |= {
@@ -62,7 +94,18 @@ def create_app(companies: Path, data: Path, use_llm: bool = True, hosts: list[st
             return JSONResponse({"detail": "Cross-site request refused."}, status_code=403)
         response = await call_next(request)
         response.headers["X-Content-Type-Options"] = "nosniff"
+        response.headers["Referrer-Policy"] = "same-origin"
+        response.headers["Content-Security-Policy"] = "frame-ancestors 'self'; base-uri 'none'; form-action 'self'"
+        if not request.url.path.startswith("/static/"):
+            response.headers["Cache-Control"] = "no-store"  # nothing is left in the browser after signing out
         return response
+
+    @app.exception_handler(SignInFirst)
+    def sign_in_first(request: Request, _: SignInFirst) -> Response:
+        if request.url.path.startswith("/api/"):
+            return JSONResponse({"detail": "Sign in first."}, 401, {"WWW-Authenticate": "Bearer"})
+        wanted = request.url.path + (f"?{request.url.query}" if request.url.query else "")
+        return RedirectResponse(f"/login?next={quote(wanted if request.method == 'GET' else '/')}", 303)
 
     def profile_of(company: str) -> CompanyProfile:
         if company not in list_companies(companies):
@@ -78,7 +121,19 @@ def create_app(companies: Path, data: Path, use_llm: bool = True, hosts: list[st
             raise HTTPException(404, "Invoice not found")
         return item
 
-    def process(company: str, filename: str, content: bytes) -> tuple[Item, bool]:
+    def visible(user: User | None) -> list[str]:
+        return [c for c in list_companies(companies) if user is None or c in user.roles]
+
+    def decide(request: Request, company: str, item_id: int, action: str, actor: str, role: str, comment: str) -> Item:
+        """With a login, the name and role in the form do not count."""
+        profile, user = profile_of(company), request.state.user
+        if user:
+            actor, role = user.name, user.roles[company]
+        elif profile.approval.four_eyes and action == "approve":
+            raise NotAllowed("Two people have to take part here, which needs a login. Add users with: apmatch user add")
+        return store.decide(profile, item_id, action, actor, role, comment)
+
+    def process(request: Request, company: str, filename: str, content: bytes) -> tuple[Item, bool]:
         """Returns the queue entry, and whether it is new."""
         profile = profile_of(company)
         if not content:
@@ -95,7 +150,7 @@ def create_app(companies: Path, data: Path, use_llm: bool = True, hosts: list[st
                 result = pipeline.process(content, filename, lambda vendor: store.queued(company, vendor))
             except (ConfigError, DataError, LLMError) as exc:
                 raise HTTPException(500, str(exc)) from exc
-            return store.add(content, result), True
+            return store.add(content, result, request.state.user and request.state.user.name), True
 
     def check_again(company: str, item_id: int) -> Item:
         """Compare with today's ERP data, e.g. after a missing goods receipt was booked. Reads no file again."""
@@ -118,9 +173,9 @@ def create_app(companies: Path, data: Path, use_llm: bool = True, hosts: list[st
     def page(
         request: Request, name: str, company: str, status_code: int = 200, **context: object
     ) -> HTMLResponse:
-        profile = profile_of(company)
+        profile, user = profile_of(company), request.state.user
         names = []
-        for key in list_companies(companies):
+        for key in visible(user):
             try:
                 names.append((key, load_profile(companies / key).company.name))
             except ConfigError:
@@ -131,16 +186,52 @@ def create_app(companies: Path, data: Path, use_llm: bool = True, hosts: list[st
             "companies": names,
             "Outcome": Outcome,
             "Severity": Severity,
+            "user": user,
+            "may_act": user is None or user.roles[company] != VIEWER,
         }
         return templates.TemplateResponse(request, name, {**base, **context}, status_code=status_code)
+
+    # --- login ---
+
+    def login_page(request: Request, next: str, name: str = "", error: str = "", status_code: int = 200) -> HTMLResponse:
+        return templates.TemplateResponse(request, "login.html", {"next": next, "name": name, "error": error}, status_code)
+
+    @app.get("/login", response_class=HTMLResponse, include_in_schema=False)
+    def login_form(request: Request, next: str = "/") -> HTMLResponse:
+        return login_page(request, next)
+
+    @app.post("/login", include_in_schema=False, response_model=None)
+    def sign_in(
+        request: Request, name: Annotated[str, Form()], password: Annotated[str, Form()], next: Annotated[str, Form()] = "/"
+    ) -> Response:  # fmt: skip
+        try:
+            secret = users.sign_in(name, password)
+        except TooManyTries as exc:
+            return login_page(request, next, name, str(exc), 429)
+        if secret is None:
+            return login_page(request, next, name, "The name or the password is wrong.", 401)
+        inside = next.startswith("/") and next[1:2] not in ("/", "\\") and next.isprintable()  # no other website
+        response = RedirectResponse(next if inside else "/", 303)
+        response.set_cookie(
+            COOKIE, secret, max_age=SESSION_HOURS * 3600, httponly=True, samesite="lax", secure=request.url.scheme == "https"
+        )
+        return response
+
+    @app.post("/logout", include_in_schema=False)
+    def sign_out(request: Request) -> RedirectResponse:
+        if secret := request.cookies.get(COOKIE):
+            users.sign_out(secret)
+        response = RedirectResponse("/login", 303)
+        response.delete_cookie(COOKIE)
+        return response
 
     # --- pages ---
 
     @app.get("/", include_in_schema=False)
-    def home() -> RedirectResponse:
-        known = list_companies(companies)
+    def home(request: Request) -> RedirectResponse:
+        known = visible(request.state.user)
         if not known:
-            raise HTTPException(404, f"No company found in {companies}")
+            raise HTTPException(404, "There is no company here for you to see.")
         return RedirectResponse(f"/c/{known[0]}")
 
     @app.get("/c/{company}", response_class=HTMLResponse, include_in_schema=False)
@@ -161,8 +252,10 @@ def create_app(companies: Path, data: Path, use_llm: bool = True, hosts: list[st
         )  # fmt: skip
 
     @app.post("/c/{company}/upload", include_in_schema=False)
-    def upload_form(company: str, files: Annotated[list[UploadFile], File()]) -> RedirectResponse:
-        results = [process(company, f.filename or "invoice", f.file.read(MAX_BYTES + 1)) for f in files]
+    def upload_form(
+        request: Request, company: str, files: Annotated[list[UploadFile], File()]
+    ) -> RedirectResponse:
+        results = [process(request, company, f.filename or "invoice", f.file.read(MAX_BYTES + 1)) for f in files]
         if len(results) == 1:
             item, new = results[0]
             return RedirectResponse(f"/c/{company}/invoices/{item.id}{'' if new else '?known=1'}", 303)
@@ -180,8 +273,14 @@ def create_app(companies: Path, data: Path, use_llm: bool = True, hosts: list[st
         form: dict | None = None,
         known: bool = False,
     ) -> HTMLResponse:
-        item = item_of(company, item_id)
+        item, user = item_of(company, item_id), request.state.user
         invoice = item.result.document.invoice if item.result.document else None
+        may_approve = True
+        if user:
+            try:
+                check_authority(profile_of(company), item.result, user.roles[company])
+            except NotAllowed:
+                may_approve = False
         lines = list(zip(invoice.lines, item.result.matches, strict=True)) if invoice else []
         needed = required_role(profile_of(company), item.result)
         flagged = {f.line_no for f in item.result.findings if f.line_no and f.severity is not Severity.INFO}
@@ -189,7 +288,7 @@ def create_app(companies: Path, data: Path, use_llm: bool = True, hosts: list[st
             request, "detail.html", company, 400 if error else 200, item=item, r=item.result, invoice=invoice,
             lines=lines, flagged=flagged, events=store.events(item_id), error=error, form=form or {}, known=known,
             needed=needed, approver=or_higher(profile_of(company), needed), waiting_for=store.waiting_for(item_id),
-            exported=store.exported(company).get(item_id),
+            exported=store.exported(company).get(item_id), may_approve=may_approve, today=date.today(),
         )  # fmt: skip
 
     @app.get("/c/{company}/invoices/{item_id}", response_class=HTMLResponse, include_in_schema=False)
@@ -202,7 +301,7 @@ def create_app(companies: Path, data: Path, use_llm: bool = True, hosts: list[st
         role: Annotated[str, Form()] = "", comment: Annotated[str, Form()] = "",
     ) -> Response:  # fmt: skip
         try:
-            store.decide(profile_of(company), item_id, action, actor, role, comment)
+            decide(request, company, item_id, action, actor, role, comment)
         except NotAllowed as exc:
             return detail(
                 request, company, item_id, str(exc), {"actor": actor, "role": role, "comment": comment}
@@ -238,16 +337,30 @@ def create_app(companies: Path, data: Path, use_llm: bool = True, hosts: list[st
             request, "rules.html", company, catalogue=pipeline.catalogue, policies=pipeline.policies.sections
         )
 
+    @app.get("/c/{company}/figures", response_class=HTMLResponse, include_in_schema=False)
+    def figures_page(request: Request, company: str) -> HTMLResponse:
+        return page(request, "figures.html", company, f=figures(store, profile_of(company)))
+
     # --- API ---
 
+    @app.get("/openapi.json", include_in_schema=False)
+    def schema() -> JSONResponse:
+        return JSONResponse(app.openapi())
+
+    @app.get("/docs", include_in_schema=False)
+    def api_docs() -> HTMLResponse:
+        return get_swagger_ui_html(openapi_url="/openapi.json", title="apmatch API")
+
     @app.get("/api/companies")
-    def api_companies() -> list[str]:
-        return list_companies(companies)
+    def api_companies(request: Request) -> list[str]:
+        return visible(request.state.user)
 
     @app.post("/api/{company}/invoices", status_code=201)
-    def api_process(company: str, file: Annotated[UploadFile, File()], response: Response) -> Item:
-        """Process one PDF or UBL file. Returns 200 with the earlier result if the same file is known."""
-        item, new = process(company, file.filename or "invoice", file.file.read(MAX_BYTES + 1))
+    def api_process(
+        request: Request, company: str, file: Annotated[UploadFile, File()], response: Response
+    ) -> Item:
+        """Process one PDF or e-invoice. Returns 200 with the earlier result if the same file is known."""
+        item, new = process(request, company, file.filename or "invoice", file.file.read(MAX_BYTES + 1))
         if not new:
             response.status_code = 200
         return item
@@ -263,12 +376,13 @@ def create_app(companies: Path, data: Path, use_llm: bool = True, hosts: list[st
 
     @app.post("/api/{company}/invoices/{item_id}/decision")
     def api_decide(
-        company: str, item_id: int, action: Annotated[str, Form()], actor: Annotated[str, Form()],
-        role: Annotated[str, Form()], comment: Annotated[str, Form()] = "",
+        request: Request, company: str, item_id: int, action: Annotated[str, Form()], actor: Annotated[str, Form()] = "",
+        role: Annotated[str, Form()] = "", comment: Annotated[str, Form()] = "",
     ) -> Item:  # fmt: skip
+        """`actor` and `role` are only used if there is no login."""
         item_of(company, item_id)
         try:
-            return store.decide(profile_of(company), item_id, action, actor, role, comment)
+            return decide(request, company, item_id, action, actor, role, comment)
         except NotAllowed as exc:
             raise HTTPException(403, str(exc)) from exc
 
@@ -310,18 +424,22 @@ def _csv(items: list[Item], exported: dict[int, str], filename: str) -> Response
     writer = csv.writer(buffer)
     writer.writerow(
         ["document_type", "vendor_id", "vendor", "invoice_number", "credits_invoice", "invoice_date", "due_date",
-         "due_date_on_invoice", "currency", "net", "tax", "gross", "orders", "cost_centers", "exported_at"]
+         "due_date_on_invoice", "currency", "net", "tax", "gross", "orders", "cost_centers", "exported_at",
+         "suggested_account", "suggested_cost_center", "discount_until", "discount_percent", "discount_amount", "file"]
     )  # fmt: skip
     for item in items:
-        if item.result.document is None:
+        if item.result.document is None:  # approved by a person although it could not be read. It must not get lost
+            writer.writerow([*[None] * 14, exported.get(item.id), *[None] * 5, _safe_cell(item.filename)])
             continue
         inv = item.result.document.invoice
         credit = inv.doc_type == "credit_note"
         amounts = [_signed(inv, amount) for amount in (inv.net_total, inv.tax_total, inv.gross_total)]
+        coding, saving = item.result.coding, item.result.saving
         row = [inv.doc_type, item.result.vendor_id, item.result.vendor_name, inv.invoice_number,
                inv.referenced_invoice if credit else None, inv.invoice_date, item.result.payment_due, inv.due_date,
                inv.currency, *amounts, " ".join(inv.po_numbers), " ".join(item.result.cost_centers),
-               exported.get(item.id)]  # fmt: skip
+               exported.get(item.id), coding and coding.account, coding and coding.cost_center,
+               *((saving.until, saving.percent, saving.amount) if saving else (None, None, None)), item.filename]  # fmt: skip
         writer.writerow([_safe_cell(value) for value in row])
     return Response(
         buffer.getvalue(),

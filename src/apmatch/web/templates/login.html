@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in · apmatch</title>
+<link rel="stylesheet" href="/static/style.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<main class="login">
+  <h1>Sign in</h1>
+  <p class="muted">Every decision is recorded under your name.</p>
+  {% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
+  <form method="post" action="/login">
+    <input type="hidden" name="next" value="{{ next }}">
+    <label for="name">Name</label>
+    <input id="name" name="name" value="{{ name }}" autocomplete="username" required {{ 'autofocus' if not name }}>
+    <label for="password">Password</label>
+    <input id="password" name="password" type="password" autocomplete="current-password" required {{ 'autofocus' if name }}>
+    <button class="primary">Sign in</button>
+  </form>
+</main>
+</body>
+</html>

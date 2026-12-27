@@ -67,6 +67,12 @@ def find_vendor(invoice: Invoice, vendors: Iterable[Vendor]) -> tuple[Vendor | N
     return None, "none"
 
 
+def same_business(vendor: Vendor, vendors: Iterable[Vendor]) -> list[Vendor]:
+    """Other vendor numbers with the same tax ID. A shared bank account proves nothing: factoring banks have many clients."""
+    tax_id = compact(vendor.tax_id)
+    return [v for v in vendors if tax_id and v.vendor_id != vendor.vendor_id and compact(v.tax_id) == tax_id]
+
+
 # Common spellings and the UN/ECE codes used in e-invoices. `unit_aliases` in company.yaml adds to these.
 UNIT_ALIASES = {
     "ea": ["each", "pc", "pcs", "piece", "pieces", "unit", "units", "c62", "h87", "stk"],
@@ -121,6 +127,24 @@ def _numbers(text: str) -> Counter[str]:
     return Counter(re.findall(r"\d+(?:[.,]\d+)?", text))
 
 
+def _another_size(ours: str, theirs: str) -> bool:
+    """Each names a number that the other does not, such as "M8x40" and "M8x50"."""
+    a, b = _numbers(ours.replace(",", ".")), _numbers(theirs.replace(",", "."))
+    return bool(a - b and b - a)
+
+
+def _another_item(sku: str | None, po_line: POLine) -> bool:
+    """The item numbers disagree. A vendor's own number that is not on file proves nothing, unless it looks like ours."""
+
+    def shape(value: str) -> str:
+        return re.sub(r"[A-Z]", "A", re.sub(r"\d", "9", value))
+
+    ours, given = compact(po_line.sku), compact(sku)
+    if not given or not ours or given in skus_of(po_line):
+        return False
+    return po_line.vendor_sku is not None or shape(given) == shape(ours)
+
+
 def score_line(line: InvoiceLine, po_line: POLine, po_number: str) -> tuple[float, str]:
     if line.po_line is not None and line.po_line == po_line.line_no:
         same_order = line.po_number is None or compact(line.po_number) == compact(po_number)
@@ -128,13 +152,14 @@ def score_line(line: InvoiceLine, po_line: POLine, po_number: str) -> tuple[floa
             same_order
             and fuzz.token_set_ratio(line.description.casefold(), po_line.description.casefold()) >= 50
         ):
+            if _another_size(line.description, po_line.description) or _another_item(line.sku, po_line):
+                return 80, "order line reference, but the item differs"
             return 100, "order line reference"
     sku = compact(line.sku)
     order_skus = skus_of(po_line)
     a, b = line.description.casefold(), po_line.description.casefold()
     if sku and sku in order_skus:
-        ours, theirs = _numbers(a.replace(",", ".")), _numbers(b.replace(",", "."))
-        if ours - theirs and theirs - ours:
+        if _another_size(a, b):
             return 80, "item number, but the description differs"  # another size under the ordered number
         return 99, "item number"
     score = 0.5 * fuzz.token_sort_ratio(a, b) + 0.5 * fuzz.token_set_ratio(a, b)

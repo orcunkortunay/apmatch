@@ -6,6 +6,7 @@ switch a check off, in `company.yaml`. Arithmetic is done here with Decimal, nev
 
 from __future__ import annotations
 
+import contextlib
 import operator
 import re
 from collections import defaultdict
@@ -42,6 +43,7 @@ from .normalize import (
     ibans_in,
     looks_like_iban,
     normalize_invoice_number,
+    parse_date,
     parse_decimal,
 )
 from .policy import PolicyLibrary
@@ -88,6 +90,9 @@ CATALOGUE: dict[str, Spec] = {
         "accounts_payable",
         "Document could not be read with certainty",
         "manual check unreadable scanned invoice",
+    ),
+    "document.two_versions": Spec(
+        R, "security", "The PDF page and the data inside it differ", "fraud suspicious instructions invoice text"
     ),
     "arithmetic.line": Spec(
         R, "accounts_payable", "Line total is wrong", "calculation errors totals arithmetic"
@@ -167,6 +172,9 @@ CATALOGUE: dict[str, Spec] = {
     "second_check.objection": Spec(
         R, "accounts_payable", "Concern from the AI second check", ""
     ),
+    "second_check.wrong_sum": Spec(
+        N, "accounts_payable", "The AI second check miscalculated", ""
+    ),
     "second_check.unavailable": Spec(
         R, "accounts_payable", "Second check did not run", ""
     ),
@@ -188,6 +196,7 @@ class Context:
     receipts: dict[str, list[Receipt]]
     history: list[PostedInvoice]
     matches: list[LineMatch]
+    same_vendor: list[str] = field(default_factory=list)  # other vendor numbers with the same tax ID
     catalogue: dict[str, Spec] = field(default_factory=lambda: dict(CATALOGUE))
     findings: list[Finding] = field(default_factory=list)
     charge_lines: dict[str, tuple[str, int]] = field(default_factory=dict)  # charge -> order line, by the model
@@ -323,26 +332,79 @@ def _excerpt(text: str, limit: int = 120) -> str:
     return text if len(text) <= limit else text[: limit - 1] + "…"
 
 
-def check_extraction(ctx: Context) -> None:
-    for warning in ctx.document.warnings:
-        ctx.add("extraction.warning", warning)
-    if ctx.document.method != "llm":
-        return
-    text = ctx.document.raw_text
-    if not text.strip():
-        ctx.add(
-            "document.scanned",
-            "This is a scan without a text layer, so the values could not be cross-checked.",
-        )
-        return
-    inv, flat = ctx.invoice, compact(text)
+def _numbers_in(text: str) -> set[Decimal]:
+    """Every number that is printed. "1.190" and "213,400" can be read in two ways, so both count."""
     numbers = set()
+    for grouped in re.findall(r"(?<!\d)(?=(\d{1,3}(?:[ \u00a0\u202f'’]\d{3})+(?:[.,]\d+)?))", text):  # 4 600,00 and 4'600.00
+        with contextlib.suppress(ValueError):
+            numbers.add(parse_decimal(re.sub(r"[ \u00a0\u202f'’]", "", grouped)))
     for token in re.findall(r"\d[\d.,\s]*\d|\d", text):
         for part in {token, *token.split()}:
             try:
                 numbers.add(parse_decimal(part))
+                if re.fullmatch(r"\d{1,3}[.,]\d{3}", part):
+                    numbers |= {parse_decimal(part, "."), parse_decimal(part, ",")}
             except ValueError:
                 continue
+    return numbers
+
+
+_SIGNS = {"EUR": "€|EURO", "GBP": "£", "USD": r"\$", "CHF": "FR", "SEK": "KR", "NOK": "KR", "DKK": "KR", "PLN": "ZŁ", "CZK": "KČ", "HUF": "FT"}
+_CREDIT_HEADING = re.compile(
+    r"(?<!by )(?<!\ba )(?<!our )(?<!your )(?<!the )(?<!or )(?<!per )\bcredit (?:note|memo)\b[ :#]*(?:(?:no|nr|number)\b[ .:]*)?[\w/-]{0,20}[ ]*$",
+    re.I | re.M,
+)
+
+
+def _dates_in(text: str) -> set[date]:
+    """Every date that is printed. 03/04/2026 is ambiguous, so both readings count."""
+    found = set()
+    for a, b, c in re.findall(r"(?<![\d.])(\d{1,4})[./-](\d{1,2})[./-](\d{4}|\d{2})(?!\d)", text):
+        year = int(c) if len(c) == 4 else 2000 + int(c)
+        for y, m, d in ((int(a), int(b), int(c)),) if len(a) == 4 else ((year, int(b), int(a)), (year, int(a), int(b))):
+            with contextlib.suppress(ValueError):
+                found.add(date(y, m, d))
+    for words in re.findall(r"\b(?:\d{1,2}[. -]+[A-Za-z]+[. -]+\d{4}|[A-Za-z]+ \d{1,2}, \d{4})\b", text):
+        with contextlib.suppress(ValueError):
+            found.add(parse_date(re.sub(r"(?<=[\dA-Za-z])[. -]+", " ", words) if "," not in words else words))
+    return found
+
+
+def _not_on_page(inv: Invoice, page: str) -> list[str]:
+    """What people read on the page besides numbers. The wording may differ a little, so half of the words are enough."""
+
+    def words(value: str) -> set[str]:
+        return set(re.findall(r"[^\W_]{2,}", value.casefold()))
+
+    seen, dates, absent = words(page), _dates_in(page), []
+    names = [("vendor", inv.vendor_name), ("buyer", inv.buyer_name), *((f"line {x.line_no}", x.description) for x in inv.lines)]
+    for label, value in names:
+        wanted = words(value or "")
+        if len(wanted & seen) * 2 < len(wanted):
+            absent.append(f'{label} "{_excerpt(value, 60)}"')
+    if inv.currency and not re.search(rf"(?<![A-Z])({inv.currency}|{_SIGNS.get(inv.currency, inv.currency)})(?![A-Z])", page.upper()):
+        absent.append(f"currency {inv.currency}")
+    if inv.invoice_date and dates and inv.invoice_date not in dates:
+        absent.append(f"date {inv.invoice_date}")
+    return absent
+
+
+def check_extraction(ctx: Context) -> None:
+    for warning in ctx.document.warnings:
+        ctx.add("extraction.warning", warning)
+    hybrid = ctx.document.method == "hybrid"
+    if ctx.document.method != "llm" and not hybrid:
+        return
+    text = (ctx.document.page_text or "") if hybrid else ctx.document.raw_text
+    if not text.strip():
+        ctx.add(
+            "document.scanned",
+            "The page is only an image, so it could not be compared with the e-invoice data inside the PDF."
+            if hybrid
+            else "This is a scan without a text layer, so the values could not be cross-checked.",
+        )
+        return
+    inv, flat, numbers = ctx.invoice, compact(text), _numbers_in(text)
     absent = [
         f"{label} {value}"
         for label, value in [
@@ -355,10 +417,21 @@ def check_extraction(ctx: Context) -> None:
     ]
     amounts = [("gross total", inv.gross_total), ("net total", inv.net_total)]
     amounts += [(f"line {line.line_no} total", line.line_total) for line in inv.lines]
+    if hybrid:  # when a person or a model has copied the page, quantities are covered by the check of the sums
+        amounts += [("VAT", inv.tax_total or None)]
+        amounts += [(f"line {line.line_no} quantity", line.quantity) for line in inv.lines]
+        absent += _not_on_page(inv, text)
     absent += [
         f"{label} {value}" for label, value in amounts if value is not None and abs(value) not in numbers
     ]
-    if absent:
+    if hybrid and inv.doc_type == "invoice" and _CREDIT_HEADING.search(text):
+        ctx.add("document.two_versions", "The page is headed as a credit note, but the data inside the PDF is an invoice.")
+    if absent and hybrid:
+        ctx.add(
+            "document.two_versions",
+            f"In the data inside the PDF, but not printed on the page: {'; '.join(absent)}.",
+        )
+    elif absent:
         ctx.add(
             "extraction.unverified_value",
             f"Read by the model but not found in the document text: {'; '.join(absent)}.",
@@ -401,6 +474,29 @@ def check_arithmetic(ctx: Context) -> None:
                 actual=fmt(inv.gross_total),
                 impact=inv.gross_total - expected,
             )
+
+
+_DUE = re.compile(r"\b(?:(?:amount|balance|total)\s+(?:now\s+)?(?:due|payable|outstanding)|(?:please|to)\s+pay)\b[^\d\n]{0,30}(\d[\d.,' ]*)", re.I)
+
+
+def sums_are_right(ctx: Context) -> bool:
+    """Every sum could be recalculated, from figures that are really printed, and is right.
+
+    The second condition matters: a reader that silently corrects a wrong VAT amount would hide the mistake here."""
+    inv, codes = ctx.invoice, ("arithmetic.line", "arithmetic.totals", "tax.amount")
+    totals = [inv.net_total, inv.tax_total, inv.gross_total]
+    if not inv.lines or None in totals or any(line.tax_rate is None for line in inv.lines):
+        return False
+    if any((setting := ctx.profile.checks.get(code)) and not setting.enabled for code in codes):
+        return False
+    if ctx.document.method == "llm":
+        printed = _numbers_in(ctx.document.raw_text)
+        figures = [x for line in inv.lines for x in (line.quantity, line.unit_price, line.line_total)]
+        if any(abs(x) not in printed for x in [*totals, *figures, *(c.amount for c in inv.charges)] if x):
+            return False
+    if any(abs(inv.gross_total) not in _numbers_in(due) for due in _DUE.findall(ctx.document.raw_text)):
+        return False  # another amount is asked for, which no check compares
+    return not any(f.code in codes for f in ctx.findings)
 
 
 def check_tax(ctx: Context) -> None:
@@ -543,25 +639,42 @@ def same_number(left: PostedInvoice | Invoice, right: PostedInvoice | Invoice) -
 def check_duplicates(ctx: Context) -> None:
     inv = ctx.invoice
     window = ctx.param("duplicate.possible", "days", 30)
+
+    def same_total(past: PostedInvoice) -> bool:
+        return past.gross_total is not None and past.gross_total == inv.gross_total and past.currency in (None, inv.currency)
+
+    def other_number(past: PostedInvoice) -> bool:
+        """Booked under another vendor number with the same tax ID: one vendor entered twice, or two companies of a
+        group. The second kind may use the same invoice numbers, so it is only certain if the amount agrees as well."""
+        return past.vendor_id != ctx.vendor.vendor_id
+
     for past in ctx.history:
         where = "in the ERP" if past.origin == "erp" else "in this queue"
-        if same_number(past, inv) == "yes":
+        if same_number(past, inv) == "yes" and (not other_number(past) or same_total(past)):
+            under = f" under vendor number {past.vendor_id}" if other_number(past) else ""
             ctx.add(
                 "duplicate.exact",
-                f"Invoice {past.invoice_number} from this vendor is already {where}.",
+                f"Invoice {past.invoice_number} from this vendor is already {where}{under}.",
                 actual=inv.invoice_number,
                 expected="a new invoice number",
+                impact=inv.gross_total,
+            )
+            return
+    for past in ctx.history:
+        if same_number(past, inv) == "yes" and past.doc_type == inv.doc_type:
+            amount = f"an amount of {fmt(past.gross_total)}" if past.gross_total is not None else "no amount"
+            ctx.add(
+                "duplicate.possible",
+                f"Invoice {past.invoice_number} is booked with {amount} under vendor number {past.vendor_id}, which has the same tax ID.",
+                actual=inv.invoice_number,
+                expected=past.invoice_number,
                 impact=inv.gross_total,
             )
             return
     billed = {po_line_key(m.po_number, m.po_line) for m in ctx.matches if m.po_number}
     printed = {compact(word) for word in re.findall(r"[^\s,;:()\"“”]+", ctx.document.raw_text)}
     for past in ctx.history:
-        same_amount = (
-            past.gross_total is not None
-            and past.gross_total == inv.gross_total
-            and past.currency in (None, inv.currency)
-        )
+        same_amount = same_total(past) and past.doc_type == inv.doc_type  # a credit over the full amount is no copy
         close = (
             past.invoice_date
             and inv.invoice_date
@@ -592,7 +705,7 @@ def check_duplicates(ctx: Context) -> None:
             )
             return
     for past in ctx.history:
-        if same_number(past, inv):
+        if same_number(past, inv) and not other_number(past):
             ctx.add(
                 "duplicate.possible",
                 f"Number {past.invoice_number} was already used on {past.invoice_date}. That is long ago, so the vendor"
@@ -646,7 +759,7 @@ def check_order(ctx: Context) -> None:
         if not (ctx.vendor and ctx.vendor.category in exempt):
             ctx.add("order.missing", f"The invoice names no purchase order.{hint}")
     for order in ctx.orders:
-        if ctx.vendor and order.vendor_id != ctx.vendor.vendor_id:
+        if ctx.vendor and order.vendor_id not in (ctx.vendor.vendor_id, *ctx.same_vendor):
             ctx.add(
                 "order.other_vendor",
                 f"{order.po_number} was placed with vendor {order.vendor_id}, not {ctx.vendor.name}.",
@@ -731,23 +844,27 @@ def _check_price(
     if abs(difference) < Decimal("0.00005"):
         return
     impact = difference * match.quantity_in_po_unit
-    percent = difference / match.po_price * 100 if match.po_price else Decimal("100")
+    percent = abs(difference / match.po_price * 100) if match.po_price else Decimal("100")
+    taken_back = match.quantity_in_po_unit < 0  # then a lower price is the one that costs us money
     details = {
         "line_no": line.line_no,
         "expected": fmt(match.po_price),
         "actual": fmt(match.price_in_po_unit),
         "impact": impact,
     }
-    if difference < 0:
-        if -percent > tolerance.price_pct:
+    if impact <= 0:
+        if percent > tolerance.price_pct:
             ctx.add(
                 "line.price_below",
-                f"Line {line.line_no}: price is {-percent:.1f}% below the order.",
+                f"Line {line.line_no}: price is {percent:.1f}% {'above the order, for goods taken back' if taken_back else 'below the order'}.",
                 **details,
             )
         return
     # Summed per order line, so that splitting a line does not get around the limit.
     key = (match.po_number, match.po_line)
+    earlier = overcharged_earlier(ctx, match)
+    if key not in overcharged:
+        overcharged[key] = earlier
     overcharged[key] += impact
     reasons = []
     if percent > tolerance.price_pct:
@@ -757,10 +874,22 @@ def _check_price(
     if reasons:
         ctx.add(
             "line.price",
-            f"Line {line.line_no}: {fmt(match.price_in_po_unit)} instead of {fmt(match.po_price)}, {percent:.1f}% above the order"
-            f" and {fmt(impact)} in total. The limit is {' and '.join(reasons)}.",
+            f"Line {line.line_no}: {fmt(match.price_in_po_unit)} instead of {fmt(match.po_price)},"
+            f" {percent:.1f}% {'below the order for goods taken back,' if taken_back else 'above the order'}"
+            f" and {fmt(impact)} in total{f', after {fmt(earlier)} on earlier invoices' if earlier else ''}."
+            f" The limit is {' and '.join(reasons)}.",
             **details,
         )
+
+
+def overcharged_earlier(ctx: Context, match: LineMatch) -> Decimal:
+    """What earlier invoices cost more than agreed on this order line. Otherwise many small invoices, each just inside
+    the limit, would get around it. Needs the amounts per line in the data of the ERP."""
+    key, total = po_line_key(match.po_number, match.po_line), ZERO
+    for past in ctx.history:
+        if key in past.amounts and same_number(past, ctx.invoice) != "yes" and past.currency in (None, ctx.invoice.currency):
+            total += past.amounts[key] - past.quantities.get(key, ZERO) * match.po_price
+    return max(total, ZERO)
 
 
 def _ordered_as(ctx: Context, match: LineMatch) -> str:
@@ -881,7 +1010,18 @@ def check_credit_note(ctx: Context) -> None:
         return
     wanted = normalize_invoice_number(inv.referenced_invoice)
     original = next(
-        (p for p in ctx.history if wanted and normalize_invoice_number(p.invoice_number) == wanted), None
+        (p for p in ctx.history if wanted and p.doc_type == "invoice" and normalize_invoice_number(p.invoice_number) == wanted),
+        None,
+    )
+    credited = sum(
+        (
+            p.gross_total or ZERO
+            for p in ctx.history
+            if p.doc_type == "credit_note"
+            and normalize_invoice_number(p.credits_invoice) == wanted
+            and same_number(p, inv) != "yes"
+        ),
+        ZERO,
     )
     if original is None:
         named = (
@@ -893,12 +1033,14 @@ def check_credit_note(ctx: Context) -> None:
     elif (
         original.gross_total is not None
         and inv.gross_total is not None
-        and abs(inv.gross_total) > original.gross_total
+        and abs(inv.gross_total) + credited > original.gross_total + ctx.tolerances.rounding_abs
     ):
         ctx.add(
             "credit.exceeds_invoice",
-            f"The credit is larger than invoice {original.invoice_number}.",
-            expected=fmt(original.gross_total),
+            f"The credit is larger than invoice {original.invoice_number}."
+            if not credited
+            else f"Together with earlier credits of {fmt(credited)}, this is more than invoice {original.invoice_number}.",
+            expected=fmt(original.gross_total - credited),
             actual=fmt(abs(inv.gross_total)),
         )
 
@@ -1025,11 +1167,39 @@ CHECKS: list[Check] = [
 ]
 
 
+def settle(history: list[PostedInvoice], orders: list[PurchaseOrder]) -> list[PostedInvoice]:
+    """What earlier documents really mean for these orders.
+
+    - An invoice that was approved here and then posted is in both places, but was invoiced once.
+    - A credit at the full price is for returned goods, which may be delivered again. One for a part of the price is a
+      correction: the goods stay, and so does the invoiced quantity. Without an amount, nobody can tell, so it stays too.
+    """
+    prices = {po_line_key(o.po_number, x.line_no): x.unit_price for o in orders for x in o.lines}
+    erp, queue = ([p for p in history if p.origin == origin] for origin in ("erp", "queue"))
+
+    def same(a: PostedInvoice, b: PostedInvoice) -> bool:
+        return a.vendor_id == b.vendor_id and a.doc_type == b.doc_type and same_number(a, b) == "yes"
+
+    settled = []
+    for past in [*erp, *(q for q in queue if not any(same(q, p) for p in erp))]:
+        here = next((q for q in queue if past.origin == "erp" and q.quantities and same(q, past)), None)
+        source = here if here and not past.quantities else past
+        kept = {}
+        for key, quantity in source.quantities.items():
+            full = abs(source.amounts.get(key, ZERO)) >= abs(quantity) * prices.get(key, ZERO) * Decimal("0.98")
+            if quantity >= 0 or full:
+                kept[key] = quantity
+        amounts = past.amounts or (here.amounts if here else {})
+        settled.append(past.model_copy(update={"quantities": kept, "amounts": amounts}))
+    return settled
+
+
 def previously_invoiced(
     history: list[PostedInvoice], invoice: Invoice, po_number: str, line_no: int
 ) -> Decimal:
-    """Quantity billed earlier. The same invoice number is left out: that is a duplicate, not a delivery."""
-    return sum(
+    """Quantity billed earlier, less what was credited. The same invoice number is left out: that is a duplicate,
+    not a delivery."""
+    total = sum(
         (
             past.quantities.get(po_line_key(po_number, line_no), ZERO)
             for past in history
@@ -1037,3 +1207,4 @@ def previously_invoiced(
         ),
         ZERO,
     )
+    return max(total, ZERO)  # a credit for an invoice that is too old for the export makes no extra room

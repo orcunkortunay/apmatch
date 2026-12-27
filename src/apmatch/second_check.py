@@ -4,7 +4,8 @@ Rules compare values and do not understand them: that a car charger is not elect
 document number means a second bill. So the model reads the original document on its own, with the company's
 policies and records, before anything is recommended for payment. It is not told what the first reader read.
 
-It can only add an objection. It cannot remove a finding of the rules.
+It can only add an objection. It cannot remove a finding of the rules. One kind of objection does not count: that a sum
+is wrong although code has recalculated it. Models are bad at long multiplication, and code is not.
 """
 
 from __future__ import annotations
@@ -60,6 +61,9 @@ class Verdict(BaseModel):
     team: Literal["accounts_payable", "procurement", "receiving", "security", "tax", "budget_owner"] = Field(
         description="Who has to act. For \"pay\": accounts_payable"
     )
+    only_sums: bool = Field(
+        description="True if a line total, net, tax or gross total that was calculated wrongly is the only reason to stop"
+    )
 
 
 def _facts(ctx: Context) -> str:
@@ -106,7 +110,7 @@ def _records(ctx: Context, connector: Connector) -> dict[str, Any]:
 
 
 def _document(data: bytes, ctx: Context) -> dict[str, Any]:
-    if ctx.document.method == "ubl":  # an e-invoice has no page to look at
+    if ctx.document.method in ("ubl", "cii"):  # an e-invoice has no page to look at
         invoice = json.dumps(ctx.invoice.model_dump(mode="json", exclude_none=True), ensure_ascii=False)
         text = f"{invoice}\n\nText of the file:\n{ctx.document.raw_text[:20000]}"
         source = {"type": "text", "media_type": "text/plain", "data": text}
@@ -131,7 +135,7 @@ def second_check(data: bytes, ctx: Context, connector: Connector, llm: LLM, toda
         {"type": "text", "text": f"The company's records that belong to this invoice:\n{records}\n\nCheck the invoice."},
     ]
     verdict = llm.parse(Verdict, system, content, profile.llm.second_check_effort)
-    return SecondCheck(answer=verdict.answer, reason=verdict.reason, policy=verdict.policy, team=verdict.team)
+    return SecondCheck(**verdict.model_dump())
 
 
 def section(ctx: Context, name: str | None) -> Citation | None:

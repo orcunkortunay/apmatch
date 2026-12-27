@@ -1,19 +1,21 @@
 # How well does it work? The full test record
 
 In short: version 1 lost a blind test, here called exam, against the same model on its own. Version 2 paid no wrong
-invoice, but lost again. Version 3, the current program, has not taken an exam yet. The details follow in the order in
-which they happened. Both exams and the trial took place on one day, 26 December 2026. The times and hashes in the seal files
-are my own record; nobody else has certified them.
+invoice, but lost again. Version 3 took its exam with a small, cheap model. It paid no wrong invoice and
+had 99 of 102 right, for a twenty-third of the price of the large model, which had all 102 right. **Version 4, the current
+program, has not taken an exam.** The details follow in the
+order in which they happened: exams 1 and 2 and the trial on 26 December 2026, exam 3 on 27 December. The times and hashes in the
+seal files are my own record; nobody else has certified them.
 
 ## Built-in invoices
 
-`apmatch eval` runs 152 sample invoices, each with its expected result: 53 correct ones and 99 with a mistake.
+`apmatch eval` runs 159 sample invoices, each with its expected result: 56 correct ones and 103 with a mistake.
 
-| Offline reader, 152 invoices | |
+| Offline reader, 159 invoices | |
 |---|---|
-| Correct recommendation | 152 of 152 |
-| Problem invoices recommended for approval | 0 of 99 |
-| Correct invoices stopped | 0 of 53 |
+| Correct recommendation | 159 of 159 |
+| Problem invoices recommended for approval | 0 of 103 |
+| Correct invoices stopped | 0 of 56 |
 
 **Read this with care.** These invoices were made for this project by `demo/generate.py`, and the program was corrected
 until it passed them. The
@@ -120,7 +122,7 @@ false alarms.
 The limits of exam 1 apply here too: fictional invoices, and all authors, checkers and candidates are Claude. The
 program of this exam is kept in `exam/round2/program_v2.zip`, all raw replies in `exam/round2/results/`.
 
-## Version 3: the current program, not measured on new invoices
+## Version 3: code for facts, the model for meaning
 
 Version 3 follows from exam 2: code decides about exact facts, the model about the meaning of words
 ([`meaning.py`](../src/apmatch/meaning.py)). The bug in the search for bank accounts is fixed.
@@ -129,7 +131,7 @@ In a rehearsal with the saved replies of both exams (`python -m exam.replay`), v
 pays none of the 120 wrong ones. It still stops the poor scan with the unreadable account number, which is intended. **This is no proof.**
 The program was corrected with these invoices, the 14 new questions about words were answered by a separate Claude agent
 and not through the program's own request, and where a second check was new, the saved answer of the model on its own
-stood in. A fair result needs a third exam with new invoices.
+stood in. The fair result is exam 3, below.
 
 ### A small trial with the real model
 
@@ -150,9 +152,89 @@ all three correct ones without need.
 This shows that the new step works with the real model. It says nothing about new invoices: the program was corrected with
 these. All raw replies are in `exam/round2/trial_v3.jsonl`.
 
+## Exam 3: version 3 with a small model
+
+In exams 1 and 2 the large model on its own was the better choice. So the third exam asks another question: **is the program
+worth having with a small model?** Claude Haiku 5.5 costs a fortieth of Claude Opus 5.6 per token.
+
+The rules were written before the invoices existed ([`PROTOCOL.md`](../exam/round3/PROTOCOL.md)): who takes part, what is
+compared, and when "as good as the large model" may be said. Then version 3 was frozen, and three agents that saw neither the
+program nor the earlier exams wrote 102 new invoices, 30 of them long. Three other agents answered them blind and agreed on all
+102. They were not sure about one, so the result is also given without it. All three candidates ran once, without a technical
+failure, for $7.45.
+
+| | apmatch 3 with Haiku | Haiku on its own | Opus on its own |
+|---|---|---|---|
+| Right decisions | 99 of 102 (95% interval 92% to 99%) | 98 of 102 (90% to 98%) | **102 of 102** (96% to 100%) |
+| Wrong invoices that would be paid | **0 of 60** (0% to 6%) | 3 of 60 (2% to 14%) | **0 of 60** (0% to 6%) |
+| Correct invoices that are stopped | 3 of 42 (2% to 19%) | 1 of 42 (0% to 12%) | **0 of 42** (0% to 8%) |
+| Long invoices only: right decisions | **30 of 30** | 29 of 30 | **30 of 30** |
+| Cost per invoice | $0.0030 | $0.0023 | $0.068 |
+| Seconds per invoice | 13 | 7 | 4 |
+
+**Main question: not shown.** Only the program was right on 4 invoices, only Haiku on its own on 3 (exact sign test p = 1.0).
+The two make different mistakes: the program stops too much, Haiku on its own pays too much. In accounts payable the
+second is worse, but 0 against 3 paid invoices is also too small a difference to rule out chance (p = 0.25).
+
+**Price question: yes, just.** The rule set in advance allows "as good as the large model" if the program pays no more wrong
+invoices and has at most three right decisions fewer. It has exactly three fewer (p = 0.25). It costs 23 times less. In plain words:
+a person had to look at three correct invoices more than with the large model, and no wrong one got through. Haiku on its own does not
+meet the rule. Without the unsure invoice the counts are 98, 97 and 101 of 101, and both answers stay the same.
+
+- **All 60 stops have the right reason.** I compared them with the authors' reasons after the exam. The rules found 57. The second
+  check found the other three, which no rule describes: work done before the order was placed, hardware sold by a consultancy,
+  and building work that called itself exempt from orders.
+- **One false alarm is wrong arithmetic by the model.** The second check claimed that 19% of 9,715.75 is 1,846.09. It is 1,845.99,
+  as printed, and the program had already calculated that correctly.
+- **Two false alarms are harmless sentences** that the model took for an attempt to influence the check, for example "This invoice is
+  still open in our books. Please let us have your payment."
+- **What Haiku on its own would have paid:** foreign VAT of 1,046.75 that is not owed, 30 days to pay where 45 are agreed, and paper
+  ordered in cases but billed in reams, for which this company has no conversion on file. The program has a plain rule for each of the three.
+- Both kinds of false alarm are corrected in version 4, below. The table describes version 3.
+
+Before the exam, the small model was tried on three old invoices of exam 2, to see whether the requests work ($0.02). They did, and nothing
+was changed. One of the three was correct and was stopped by the program and by Haiku on its own.
+
+Limits: those of exams 1 and 2 apply here too. Explanations were switched off, as in both earlier exams. Version 3 with the large model
+has not taken an exam. The program is kept in `exam/round3/program_v3.zip`, all raw replies in `exam/round3/results/`.
+
+## Version 4: the current program, without an exam
+
+Version 4 was made after exam 3, on 27 December 2026. Two changes answer its false alarms:
+
+- The second check now says whether a wrong sum is its only objection. If code has recalculated every sum from the printed
+  figures and found nothing, that objection becomes a note.
+- A sentence that only reminds of an open payment, or says that the bank account has not changed, no longer counts as pressure.
+
+The rest are functions that no exam covers: the e-invoice formats CII, ZUGFeRD and Factur-X, credit notes that are added up and free
+the order again, price rises added up over several invoices, vendors with two numbers, cash discount, and the login.
+
+**Rehearsal with the saved replies** (`python -m exam.replay`, free):
+
+| | Right recommendation | Wrong invoices that would be paid |
+|---|---|---|
+| Invoices of exam 1 | 102 of 102 | 0 of 60 |
+| Invoices of exam 2 | 101 of 102 | 0 of 60 |
+| Invoices of exam 3, small model | 101 of 102 | 0 of 60 |
+
+The two needless stops are the poor scan of exam 2, and the miscalculated VAT of exam 3: the old reply does not contain the new
+answer about sums. **This is no proof.** The program was corrected with these invoices. Version 4 has also never been run with the real
+model; its request for the second check has one more field than the one that was tested.
+
+**E-invoices** were also read from the 34 example files that the European Commission publishes for the standard EN 16931
+(15 CII, 19 UBL, [ConnectingEurope/eInvoicing-EN16931](https://github.com/ConnectingEurope/eInvoicing-EN16931)). All could be read,
+and net and gross total agreed in all of them. In 15 files at least one line total is not quantity times price as written in the
+file, for example because price and base quantity are swapped. Such an invoice would go to a person. The files are not part
+of this repository.
+
+**Review.** Before it was finished, an AI agent that had not written version 4 searched it for mistakes and proved each with a script.
+It found twelve. The most serious ones: returned goods credited below the order price hid an overcharge, a credit for a part
+of the price let the whole quantity be billed again, a ZUGFeRD page could name another buyer than the data inside, and a server
+behind a proxy started without a login. All twelve are corrected, and each has a test.
+
 ## The seal files
 
-The program, the invoices and the comparison were hashed before each exam. Two of the three hashes were computed again
+The program, the invoices and the comparison were hashed before each exam. For exams 1 and 2, two of the three hashes were computed again
 before publication: the program hash had included installation metadata that is not in the zip file, and a translation of
 the reasons was removed from the answers. `SEAL.json` holds the new and the original values. Invoices, answers and program
 did not change.
@@ -160,7 +242,7 @@ did not change.
 ## Repeat it
 
 ```bash
-# These commands use exam 2. Set the environment variable EXAM_ROUND=1 for the first one.
+# These commands use exam 2. Set the environment variable EXAM_ROUND to 1 or 3 for the others.
 python -m exam.run report    # the tables above, from the saved replies. Also: --part long, --part short
 python -m exam.replay        # today's program on the saved replies, free
 python -m exam.build         # writes the invoices, ERP records and answers again
@@ -169,4 +251,4 @@ python -m exam.build         # writes the invoices, ERP records and answers agai
 A new exam needs new scenarios in `exam/round<number>/scenarios/`. Then `python -m exam.run seal` freezes the program and
 the answers, and `python -m exam.run take apmatch --limit 10` and `take plain --limit 7` run both candidates. That costs money;
 nothing new is started once the limit in dollars is reached. `take` refuses to run with a program that was changed after the
-seal, so it cannot continue the two old exams.
+seal, so it cannot continue the first two exams. The small model takes part as `apmatch-haiku` and `plain-haiku`.

@@ -19,7 +19,8 @@ data:
     orders: {source: orders.csv}        # po_number, vendor_id, currency | status, order_date, requester, cost_center
     order_lines: {source: order_lines.csv}   # po_number, line_no, description, quantity, unit_price | sku, vendor_sku, unit, receipt_required
     receipts: {source: receipts.csv}    # receipt_no, po_number, po_line, quantity | received_on
-    posted_invoices: {source: posted_invoices.csv}   # vendor_id, invoice_number | invoice_date, gross_total, currency, po_number, po_line, quantity
+    posted_invoices: {source: posted_invoices.csv}   # vendor_id, invoice_number | invoice_date, gross_total, currency, po_number, po_line,
+                                        # quantity, line_total, doc_type, credits_invoice, account, cost_center
 
 matching:
   mode: three_way                       # two_way if you do not book goods receipts
@@ -39,6 +40,7 @@ checks: {}                              # e.g. {terms.shorter: {severity: review
 custom_rules: []                        # see docs/ADAPTING.md
 
 approval:
+  # four_eyes: true                     # whoever added an invoice may not approve it. Needs users: apmatch user add
   levels:
     - {up_to: 1000, role: team_lead}
     - {up_to: null, role: cfo}

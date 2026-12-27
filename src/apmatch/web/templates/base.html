@@ -17,8 +17,10 @@
   </form>
   <nav>
     <a href="/c/{{ company }}" {% block nav_queue %}{% endblock %}>Invoices</a>
+    <a href="/c/{{ company }}/figures" {% block nav_figures %}{% endblock %}>Figures</a>
     <a href="/c/{{ company }}/rules" {% block nav_rules %}{% endblock %}>Rules</a>
-    <form method="post" action="/c/{{ company }}/export"><button>Export approved</button></form>
+    {% if may_act %}<form method="post" action="/c/{{ company }}/export"><button>Export approved</button></form>{% endif %}
+    {% if user %}<form method="post" action="/logout"><button title="Signed in as {{ user.name }}">Sign out</button></form>{% endif %}
   </nav>
 </header>
 <main>{% block main %}{% endblock %}</main>

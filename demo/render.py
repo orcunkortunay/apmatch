@@ -1,12 +1,14 @@
-"""Draw invoices as PDF in three different layouts, or write them as UBL e-invoices."""
+"""Draw invoices as PDF in three different layouts, or write them as e-invoices: UBL, CII, or a PDF with CII inside."""
 
 from __future__ import annotations
 
 import io
+import re
 from decimal import Decimal
 from textwrap import wrap
 from xml.sax.saxutils import escape
 
+import pypdfium2
 from reportlab.lib.pagesizes import A4
 from reportlab.pdfgen.canvas import Canvas
 
@@ -229,7 +231,7 @@ def ubl(inv: Invoice, notes: list[str], details: dict | None = None) -> bytes:
         return f"<cac:{name}>{body}</cac:{name}>" if body else ""
 
     def party(name: str | None, tax_id: str | None = None) -> str:
-        tax = wrapper("PartyTaxScheme", tag("CompanyID", tax_id))
+        tax = wrapper("PartyTaxScheme", tag("CompanyID", tax_id) + wrapper("TaxScheme", tag("ID", "VAT")))
         return wrapper("Party", tax + wrapper("PartyLegalEntity", tag("RegistrationName", name)))
 
     cur = f' currencyID="{inv.currency}"'
@@ -261,4 +263,87 @@ def ubl(inv: Invoice, notes: list[str], details: dict | None = None) -> bytes:
     ).encode()
 
 
-LAYOUTS = {"classic": classic, "modern": modern, "compact": compact, "ubl": ubl}
+def cii(inv: Invoice, notes: list[str], details: dict | None = None) -> bytes:
+    """The other format of EN 16931. Element names and order follow the official examples of the European Commission."""
+
+    def tag(name: str, value: object, attributes: str = "") -> str:
+        return "" if value in (None, "") else f"<ram:{name}{attributes}>{escape(str(value))}</ram:{name}>"
+
+    def wrap_in(name: str, *body: str, space: str = "ram") -> str:
+        inner = "".join(body)
+        return f"<{space}:{name}>{inner}</{space}:{name}>" if inner else ""
+
+    def day(name: str, value: object) -> str:
+        return f'<ram:{name}><udt:DateTimeString format="102">{value:%Y%m%d}</udt:DateTimeString></ram:{name}>' if value else ""
+
+    def vat(percent: Decimal | None) -> str:
+        return wrap_in("ApplicableTradeTax", tag("TypeCode", "VAT"), tag("CategoryCode", "S" if percent else "K"), tag("RateApplicablePercent", percent))
+
+    lines = []
+    for x in inv.lines:
+        code = UNIT_CODES.get((x.unit or "").lower(), x.unit)
+        lines.append(wrap_in(
+            "IncludedSupplyChainTradeLineItem",
+            wrap_in("AssociatedDocumentLineDocument", tag("LineID", x.line_no)),
+            wrap_in("SpecifiedTradeProduct", tag("SellerAssignedID", x.sku), tag("Name", x.description)),
+            wrap_in("SpecifiedLineTradeAgreement", wrap_in("NetPriceProductTradePrice", tag("ChargeAmount", x.unit_price))),
+            wrap_in("SpecifiedLineTradeDelivery", tag("BilledQuantity", x.quantity, f' unitCode="{code}"')),
+            wrap_in("SpecifiedLineTradeSettlement", vat(x.tax_rate),
+                    wrap_in("SpecifiedTradeSettlementLineMonetarySummation", tag("LineTotalAmount", x.line_total))),
+        ))  # fmt: skip
+    charges = "".join(
+        wrap_in("SpecifiedTradeAllowanceCharge",
+                f"<ram:ChargeIndicator><udt:Indicator>{str(c.amount > 0).lower()}</udt:Indicator></ram:ChargeIndicator>",
+                tag("ActualAmount", abs(c.amount)), tag("Reason", c.description))
+        for c in inv.charges
+    )  # fmt: skip
+    discount = inv.cash_discount and wrap_in(
+        "ApplicableTradePaymentDiscountTerms", tag("BasisPeriodMeasure", inv.cash_discount.days, ' unitCode="DAY"'),
+        tag("CalculationPercent", inv.cash_discount.percent),
+    )  # fmt: skip
+    goods = sum((x.line_total for x in inv.lines), Decimal(0))
+    body = wrap_in(
+        "ExchangedDocument", tag("ID", inv.invoice_number), tag("TypeCode", "381" if inv.doc_type == "credit_note" else "380"),
+        day("IssueDateTime", inv.invoice_date), *(wrap_in("IncludedNote", tag("Content", n)) for n in notes), space="rsm",
+    )  # fmt: skip
+    body += wrap_in(
+        "SupplyChainTradeTransaction", *lines,
+        wrap_in("ApplicableHeaderTradeAgreement",
+                wrap_in("SellerTradeParty", tag("Name", inv.vendor_name),
+                        wrap_in("SpecifiedTaxRegistration", tag("ID", inv.vendor_tax_id, ' schemeID="VA"'))),
+                wrap_in("BuyerTradeParty", tag("Name", inv.buyer_name)),
+                wrap_in("BuyerOrderReferencedDocument", tag("IssuerAssignedID", next(iter(inv.po_numbers), None)))),
+        "<ram:ApplicableHeaderTradeDelivery/>",
+        wrap_in("ApplicableHeaderTradeSettlement", tag("InvoiceCurrencyCode", inv.currency),
+                wrap_in("SpecifiedTradeSettlementPaymentMeans", tag("TypeCode", "58"),
+                        wrap_in("PayeePartyCreditorFinancialAccount", tag("IBANID", inv.vendor_iban))),
+                charges,
+                wrap_in("SpecifiedTradePaymentTerms", day("DueDateDateTime", inv.due_date), discount or ""),
+                wrap_in("SpecifiedTradeSettlementHeaderMonetarySummation", tag("LineTotalAmount", goods),
+                        tag("TaxBasisTotalAmount", inv.net_total), tag("TaxTotalAmount", inv.tax_total, f' currencyID="{inv.currency}"'),
+                        tag("GrandTotalAmount", inv.gross_total), tag("DuePayableAmount", inv.gross_total)),
+                wrap_in("InvoiceReferencedDocument", tag("IssuerAssignedID", inv.referenced_invoice))),
+        space="rsm",
+    )  # fmt: skip
+    context = "<ram:GuidelineSpecifiedDocumentContextParameter><ram:ID>urn:cen.eu:en16931:2017</ram:ID></ram:GuidelineSpecifiedDocumentContextParameter>"
+    ns = "urn:un:unece:uncefact:data:standard"
+    return (
+        f'<?xml version="1.0" encoding="UTF-8"?>\n<rsm:CrossIndustryInvoice xmlns:rsm="{ns}:CrossIndustryInvoice:100"'
+        f' xmlns:ram="{ns}:ReusableAggregateBusinessInformationEntity:100" xmlns:udt="{ns}:UnqualifiedDataType:100">'
+        f"<rsm:ExchangedDocumentContext>{context}</rsm:ExchangedDocumentContext>{body}</rsm:CrossIndustryInvoice>\n"
+    ).encode()
+
+
+def hybrid(inv: Invoice, notes: list[str], details: dict | None = None, page: Invoice | None = None) -> bytes:
+    """A PDF with the data inside, as in ZUGFeRD and Factur-X. `page`: what the page shows, if it is not the same."""
+    pdf = pypdfium2.PdfDocument(classic(page or inv, notes, details))
+    pdf.new_attachment("factur-x.xml").set_data(cii(inv, notes))
+    buffer = io.BytesIO()
+    pdf.save(buffer)
+    pdf.close()
+    # The time and the random ID would make every run write other files.
+    fixed = re.sub(rb"/CreationDate\(D:\d{14}\)", b"/CreationDate(D:20261209120000)", buffer.getvalue())
+    return re.sub(rb"/ID\[<\w{32}><\w{32}>\]", b"/ID[<" + b"0" * 32 + b"><" + b"0" * 32 + b">]", fixed)
+
+
+LAYOUTS = {"classic": classic, "modern": modern, "compact": compact, "ubl": ubl, "cii": cii, "hybrid": hybrid}
