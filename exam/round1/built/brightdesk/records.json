@@ -1,0 +1,1480 @@
+{
+ "vendors": [
+  {
+   "vendor_id": "V-3101",
+   "name": "Thornbury Quill Consulting Ltd",
+   "trading_name": "",
+   "tax_id": "GB284719355",
+   "bank_account": "GB55THOR22487476306528",
+   "blocked": false,
+   "category": "consulting",
+   "payment_terms_days": 30
+  },
+  {
+   "vendor_id": "V-3102",
+   "name": "Calder Voss Interim Ltd",
+   "trading_name": "",
+   "tax_id": "GB317640982",
+   "bank_account": "GB31CALD14888103843581",
+   "blocked": false,
+   "category": "consulting",
+   "payment_terms_days": 30
+  },
+  {
+   "vendor_id": "V-3103",
+   "name": "Lumenforge Software Ltd",
+   "trading_name": "",
+   "tax_id": "GB402958116",
+   "bank_account": "GB13LUME14172128188253",
+   "blocked": false,
+   "category": "software",
+   "payment_terms_days": 30
+  },
+  {
+   "vendor_id": "V-3104",
+   "name": "Kestrelbyte Systems DAC",
+   "trading_name": "",
+   "tax_id": "IE3482716KH",
+   "bank_account": "IE94KEST16227225929920",
+   "blocked": false,
+   "category": "software",
+   "payment_terms_days": 30
+  },
+  {
+   "vendor_id": "V-3105",
+   "name": "Pindle & Marrow Design LLP",
+   "trading_name": "Studio Pindle",
+   "tax_id": "GB256803471",
+   "bank_account": "GB06PIND15012370546805",
+   "blocked": false,
+   "category": "design",
+   "payment_terms_days": 30
+  },
+  {
+   "vendor_id": "V-3106",
+   "name": "Wexcombe Power & Water Ltd",
+   "trading_name": "",
+   "tax_id": "GB198273640",
+   "bank_account": "GB40WEXC14514273481796",
+   "blocked": false,
+   "category": "utilities",
+   "payment_terms_days": 14
+  },
+  {
+   "vendor_id": "V-3107",
+   "name": "Harrowgate Office Supply Co. Ltd",
+   "trading_name": "",
+   "tax_id": "GB371092584",
+   "bank_account": "GB84HARR19185857779549",
+   "blocked": false,
+   "category": "office",
+   "payment_terms_days": 30
+  }
+ ],
+ "orders": [
+  {
+   "po_number": "BD-0001",
+   "vendor_id": "V-3101",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-CS-02",
+     "vendor_sku": "TQ-ANA",
+     "description": "Business analyst",
+     "quantity": "15",
+     "unit": "day",
+     "unit_price": "560"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0002",
+   "vendor_id": "V-3107",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-OF-01",
+     "vendor_sku": "HG4107",
+     "description": "Copy paper A4 80 g, 500 sheets",
+     "quantity": "40",
+     "unit": "ream",
+     "unit_price": "4.1"
+    },
+    {
+     "line_no": 20,
+     "sku": "BD-OF-02",
+     "vendor_sku": "HG4114",
+     "description": "Lever arch file A4, black",
+     "quantity": "30",
+     "unit": "ea",
+     "unit_price": "2.35"
+    },
+    {
+     "line_no": 30,
+     "sku": "BD-OF-03",
+     "vendor_sku": "HG4121",
+     "description": "Whiteboard markers, set of 4",
+     "quantity": "12",
+     "unit": "set",
+     "unit_price": "3.8"
+    },
+    {
+     "line_no": 40,
+     "sku": "BD-OF-04",
+     "vendor_sku": "HG4128",
+     "description": "Notebook A5, ruled",
+     "quantity": "50",
+     "unit": "ea",
+     "unit_price": "1.95"
+    },
+    {
+     "line_no": 50,
+     "sku": "BD-OF-05",
+     "vendor_sku": "HG4135",
+     "description": "Desk stapler, metal",
+     "quantity": "5",
+     "unit": "ea",
+     "unit_price": "8.4"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0003",
+   "vendor_id": "V-3103",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-SW-01",
+     "vendor_sku": "LF-TL-U",
+     "description": "TaskLoom team licence, 12 months, per user",
+     "quantity": "12",
+     "unit": "ea",
+     "unit_price": "84"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0004",
+   "vendor_id": "V-3105",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-DS-01",
+     "vendor_sku": "PM-WEB",
+     "description": "Web page template",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "950"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0005",
+   "vendor_id": "V-3105",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-09-07",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-DS-04",
+     "vendor_sku": "PM-RET",
+     "description": "Brand design retainer",
+     "quantity": "6",
+     "unit": "month",
+     "unit_price": "1800"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0006",
+   "vendor_id": "V-3102",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-09-21",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-CS-10",
+     "vendor_sku": "CV-PM",
+     "description": "Interim project manager",
+     "quantity": "120",
+     "unit": "hour",
+     "unit_price": "85"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0007",
+   "vendor_id": "V-3104",
+   "currency": "USD",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-SW-10",
+     "vendor_sku": "KB-VLT",
+     "description": "Kestrelbyte Vault, 12 months, per user",
+     "quantity": "120",
+     "unit": "ea",
+     "unit_price": "49.5"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0008",
+   "vendor_id": "V-3102",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-CS-13",
+     "vendor_sku": "CV-FA",
+     "description": "Interim finance analyst",
+     "quantity": "160",
+     "unit": "hour",
+     "unit_price": "74"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0009",
+   "vendor_id": "V-3107",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-OF-06",
+     "vendor_sku": "HG4142",
+     "description": "Task chair, mesh back",
+     "quantity": "6",
+     "unit": "ea",
+     "unit_price": "189"
+    },
+    {
+     "line_no": 20,
+     "sku": "BD-OF-07",
+     "vendor_sku": "HG4149",
+     "description": "Height-adjustable desk 140 cm",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "342"
+    },
+    {
+     "line_no": 30,
+     "sku": "BD-OF-11",
+     "vendor_sku": "HG4177",
+     "description": "Delivery and carry-in",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "65"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0010",
+   "vendor_id": "V-3105",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-DS-05",
+     "vendor_sku": "PM-ILL",
+     "description": "Editorial illustration",
+     "quantity": "14",
+     "unit": "ea",
+     "unit_price": "145"
+    },
+    {
+     "line_no": 20,
+     "sku": "BD-DS-06",
+     "vendor_sku": "PM-ANI",
+     "description": "Animated logo clip, 12 seconds",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "1120"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0011",
+   "vendor_id": "V-3107",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-OF-12",
+     "vendor_sku": "HG4184",
+     "description": "Ballpoint pens, blue, pack of 20",
+     "quantity": "8",
+     "unit": "pack",
+     "unit_price": "5.6"
+    },
+    {
+     "line_no": 20,
+     "sku": "BD-OF-13",
+     "vendor_sku": "HG4191",
+     "description": "Pencils HB, pack of 12",
+     "quantity": "10",
+     "unit": "pack",
+     "unit_price": "2.9"
+    },
+    {
+     "line_no": 30,
+     "sku": "BD-OF-14",
+     "vendor_sku": "HG4198",
+     "description": "Highlighters, assorted, set of 6",
+     "quantity": "12",
+     "unit": "set",
+     "unit_price": "4.25"
+    },
+    {
+     "line_no": 40,
+     "sku": "BD-OF-16",
+     "vendor_sku": "HG4212",
+     "description": "Dividers A4, 10 parts",
+     "quantity": "40",
+     "unit": "set",
+     "unit_price": "1.15"
+    },
+    {
+     "line_no": 50,
+     "sku": "BD-OF-17",
+     "vendor_sku": "HG4219",
+     "description": "Punched pockets A4, pack of 100",
+     "quantity": "15",
+     "unit": "pack",
+     "unit_price": "3.45"
+    },
+    {
+     "line_no": 60,
+     "sku": "BD-OF-18",
+     "vendor_sku": "HG4226",
+     "description": "Envelopes C4, pack of 250",
+     "quantity": "3",
+     "unit": "pack",
+     "unit_price": "18.9"
+    },
+    {
+     "line_no": 70,
+     "sku": "BD-OF-19",
+     "vendor_sku": "HG4233",
+     "description": "Address labels, 100 sheets",
+     "quantity": "4",
+     "unit": "pack",
+     "unit_price": "12.75"
+    },
+    {
+     "line_no": 80,
+     "sku": "BD-OF-20",
+     "vendor_sku": "HG4240",
+     "description": "Adhesive tape 19 mm x 33 m",
+     "quantity": "24",
+     "unit": "roll",
+     "unit_price": "0.85"
+    },
+    {
+     "line_no": 90,
+     "sku": "BD-OF-21",
+     "vendor_sku": "HG4247",
+     "description": "Tape dispenser",
+     "quantity": "6",
+     "unit": "ea",
+     "unit_price": "4.6"
+    },
+    {
+     "line_no": 100,
+     "sku": "BD-OF-22",
+     "vendor_sku": "HG4254",
+     "description": "Scissors 21 cm",
+     "quantity": "9",
+     "unit": "ea",
+     "unit_price": "3.2"
+    },
+    {
+     "line_no": 110,
+     "sku": "BD-OF-23",
+     "vendor_sku": "HG4261",
+     "description": "Sticky notes 76 x 76 mm, pack of 12",
+     "quantity": "7",
+     "unit": "pack",
+     "unit_price": "6.7"
+    },
+    {
+     "line_no": 120,
+     "sku": "BD-OF-24",
+     "vendor_sku": "HG4268",
+     "description": "Paper clips 32 mm, pack of 1,000",
+     "quantity": "5",
+     "unit": "pack",
+     "unit_price": "2.15"
+    },
+    {
+     "line_no": 130,
+     "sku": "BD-OF-30",
+     "vendor_sku": "HG4310",
+     "description": "Flip chart pad, 50 sheets",
+     "quantity": "6",
+     "unit": "ea",
+     "unit_price": "8.95"
+    },
+    {
+     "line_no": 140,
+     "sku": "BD-OF-31",
+     "vendor_sku": "HG4317",
+     "description": "Book: Plain Words for Busy Offices",
+     "quantity": "6",
+     "unit": "ea",
+     "unit_price": "12.99"
+    },
+    {
+     "line_no": 150,
+     "sku": "BD-OF-32",
+     "vendor_sku": "HG4324",
+     "description": "Book: Meetings That End on Time",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "14.5"
+    },
+    {
+     "line_no": 160,
+     "sku": "BD-OF-33",
+     "vendor_sku": "HG4331",
+     "description": "Book: Reading Charts Without Fear",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "21.95"
+    },
+    {
+     "line_no": 170,
+     "sku": "BD-OF-34",
+     "vendor_sku": "HG4338",
+     "description": "Book: Employment Rules Handbook 2026",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "38"
+    },
+    {
+     "line_no": 180,
+     "sku": "BD-OF-35",
+     "vendor_sku": "HG4345",
+     "description": "Book: First Aid at the Workplace",
+     "quantity": "5",
+     "unit": "ea",
+     "unit_price": "9.75"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0012",
+   "vendor_id": "V-3101",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2025-12-08",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-CS-03",
+     "vendor_sku": "TQ-WSH",
+     "description": "Process workshop, one day, up to 12 people",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "1450"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0013",
+   "vendor_id": "V-3107",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-OF-06",
+     "vendor_sku": "HG4142",
+     "description": "Task chair, mesh back",
+     "quantity": "10",
+     "unit": "ea",
+     "unit_price": "189"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0014",
+   "vendor_id": "V-3102",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-CS-12",
+     "vendor_sku": "CV-DM",
+     "description": "Data migration specialist",
+     "quantity": "20",
+     "unit": "day",
+     "unit_price": "600"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0015",
+   "vendor_id": "V-3101",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-CS-01",
+     "vendor_sku": "TQ-SEN",
+     "description": "Senior consultant",
+     "quantity": "10",
+     "unit": "day",
+     "unit_price": "920"
+    },
+    {
+     "line_no": 20,
+     "sku": "BD-CS-02",
+     "vendor_sku": "TQ-ANA",
+     "description": "Business analyst",
+     "quantity": "20",
+     "unit": "day",
+     "unit_price": "560"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0016",
+   "vendor_id": "V-3102",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-09-01",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-CS-11",
+     "vendor_sku": "CV-IT",
+     "description": "Interim service desk technician",
+     "quantity": "200",
+     "unit": "hour",
+     "unit_price": "62.5"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0017",
+   "vendor_id": "V-3107",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-OF-01",
+     "vendor_sku": "HG4107",
+     "description": "Copy paper A4 80 g, 500 sheets",
+     "quantity": "80",
+     "unit": "ream",
+     "unit_price": "4.1"
+    },
+    {
+     "line_no": 20,
+     "sku": "BD-OF-02",
+     "vendor_sku": "HG4114",
+     "description": "Lever arch file A4, black",
+     "quantity": "45",
+     "unit": "ea",
+     "unit_price": "2.35"
+    },
+    {
+     "line_no": 30,
+     "sku": "BD-OF-03",
+     "vendor_sku": "HG4121",
+     "description": "Whiteboard markers, set of 4",
+     "quantity": "20",
+     "unit": "set",
+     "unit_price": "3.8"
+    },
+    {
+     "line_no": 40,
+     "sku": "BD-OF-04",
+     "vendor_sku": "HG4128",
+     "description": "Notebook A5, ruled",
+     "quantity": "75",
+     "unit": "ea",
+     "unit_price": "1.95"
+    },
+    {
+     "line_no": 50,
+     "sku": "BD-OF-05",
+     "vendor_sku": "HG4135",
+     "description": "Desk stapler, metal",
+     "quantity": "8",
+     "unit": "ea",
+     "unit_price": "8.4"
+    },
+    {
+     "line_no": 60,
+     "sku": "BD-OF-08",
+     "vendor_sku": "HG4156",
+     "description": "LED desk lamp",
+     "quantity": "6",
+     "unit": "ea",
+     "unit_price": "36.5"
+    },
+    {
+     "line_no": 70,
+     "sku": "BD-OF-10",
+     "vendor_sku": "HG4170",
+     "description": "Desk organiser, 5 trays",
+     "quantity": "9",
+     "unit": "ea",
+     "unit_price": "14.2"
+    },
+    {
+     "line_no": 80,
+     "sku": "BD-OF-12",
+     "vendor_sku": "HG4184",
+     "description": "Ballpoint pens, blue, pack of 20",
+     "quantity": "14",
+     "unit": "pack",
+     "unit_price": "5.6"
+    },
+    {
+     "line_no": 90,
+     "sku": "BD-OF-13",
+     "vendor_sku": "HG4191",
+     "description": "Pencils HB, pack of 12",
+     "quantity": "18",
+     "unit": "pack",
+     "unit_price": "2.9"
+    },
+    {
+     "line_no": 100,
+     "sku": "BD-OF-14",
+     "vendor_sku": "HG4198",
+     "description": "Highlighters, assorted, set of 6",
+     "quantity": "16",
+     "unit": "set",
+     "unit_price": "4.25"
+    },
+    {
+     "line_no": 110,
+     "sku": "BD-OF-15",
+     "vendor_sku": "HG4205",
+     "description": "Hanging folders, pack of 25",
+     "quantity": "16",
+     "unit": "pack",
+     "unit_price": "11.4"
+    },
+    {
+     "line_no": 120,
+     "sku": "BD-OF-16",
+     "vendor_sku": "HG4212",
+     "description": "Dividers A4, 10 parts",
+     "quantity": "60",
+     "unit": "set",
+     "unit_price": "1.15"
+    },
+    {
+     "line_no": 130,
+     "sku": "BD-OF-17",
+     "vendor_sku": "HG4219",
+     "description": "Punched pockets A4, pack of 100",
+     "quantity": "22",
+     "unit": "pack",
+     "unit_price": "3.45"
+    },
+    {
+     "line_no": 140,
+     "sku": "BD-OF-18",
+     "vendor_sku": "HG4226",
+     "description": "Envelopes C4, pack of 250",
+     "quantity": "5",
+     "unit": "pack",
+     "unit_price": "18.9"
+    },
+    {
+     "line_no": 150,
+     "sku": "BD-OF-19",
+     "vendor_sku": "HG4233",
+     "description": "Address labels, 100 sheets",
+     "quantity": "7",
+     "unit": "pack",
+     "unit_price": "12.75"
+    },
+    {
+     "line_no": 160,
+     "sku": "BD-OF-20",
+     "vendor_sku": "HG4240",
+     "description": "Adhesive tape 19 mm x 33 m",
+     "quantity": "36",
+     "unit": "roll",
+     "unit_price": "0.85"
+    },
+    {
+     "line_no": 170,
+     "sku": "BD-OF-21",
+     "vendor_sku": "HG4247",
+     "description": "Tape dispenser",
+     "quantity": "8",
+     "unit": "ea",
+     "unit_price": "4.6"
+    },
+    {
+     "line_no": 180,
+     "sku": "BD-OF-22",
+     "vendor_sku": "HG4254",
+     "description": "Scissors 21 cm",
+     "quantity": "12",
+     "unit": "ea",
+     "unit_price": "3.2"
+    },
+    {
+     "line_no": 190,
+     "sku": "BD-OF-23",
+     "vendor_sku": "HG4261",
+     "description": "Sticky notes 76 x 76 mm, pack of 12",
+     "quantity": "11",
+     "unit": "pack",
+     "unit_price": "6.7"
+    },
+    {
+     "line_no": 200,
+     "sku": "BD-OF-24",
+     "vendor_sku": "HG4268",
+     "description": "Paper clips 32 mm, pack of 1,000",
+     "quantity": "10",
+     "unit": "pack",
+     "unit_price": "2.15"
+    },
+    {
+     "line_no": 210,
+     "sku": "BD-OF-25",
+     "vendor_sku": "HG4275",
+     "description": "Hole punch, 30 sheets",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "9.8"
+    },
+    {
+     "line_no": 220,
+     "sku": "BD-OF-26",
+     "vendor_sku": "HG4282",
+     "description": "Waste paper bin, 15 l",
+     "quantity": "15",
+     "unit": "ea",
+     "unit_price": "7.3"
+    },
+    {
+     "line_no": 230,
+     "sku": "BD-OF-27",
+     "vendor_sku": "HG4289",
+     "description": "Footrest, adjustable",
+     "quantity": "5",
+     "unit": "ea",
+     "unit_price": "24.9"
+    },
+    {
+     "line_no": 240,
+     "sku": "BD-OF-29",
+     "vendor_sku": "HG4303",
+     "description": "Wall clock, 30 cm",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "16.5"
+    },
+    {
+     "line_no": 250,
+     "sku": "BD-OF-30",
+     "vendor_sku": "HG4310",
+     "description": "Flip chart pad, 50 sheets",
+     "quantity": "10",
+     "unit": "ea",
+     "unit_price": "8.95"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0018",
+   "vendor_id": "V-3105",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-DS-07",
+     "vendor_sku": "PM-PHO",
+     "description": "Product photo shoot incl. editing",
+     "quantity": "2",
+     "unit": "day",
+     "unit_price": "1250"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0019",
+   "vendor_id": "V-3107",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-OF-01",
+     "vendor_sku": "HG4107",
+     "description": "Copy paper A4 80 g, 500 sheets",
+     "quantity": "60",
+     "unit": "ream",
+     "unit_price": "4.1"
+    },
+    {
+     "line_no": 20,
+     "sku": "BD-OF-02",
+     "vendor_sku": "HG4114",
+     "description": "Lever arch file A4, black",
+     "quantity": "20",
+     "unit": "ea",
+     "unit_price": "2.35"
+    },
+    {
+     "line_no": 30,
+     "sku": "BD-OF-03",
+     "vendor_sku": "HG4121",
+     "description": "Whiteboard markers, set of 4",
+     "quantity": "10",
+     "unit": "set",
+     "unit_price": "3.8"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0020",
+   "vendor_id": "V-3101",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-CS-01",
+     "vendor_sku": "TQ-SEN",
+     "description": "Senior consultant",
+     "quantity": "3",
+     "unit": "day",
+     "unit_price": "920"
+    },
+    {
+     "line_no": 20,
+     "sku": "BD-SW-20",
+     "vendor_sku": "TQ-FLW",
+     "description": "Flowdesk planning software, 3-year licence, 40 users",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "5350"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0021",
+   "vendor_id": "V-3101",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-CS-02",
+     "vendor_sku": "TQ-ANA",
+     "description": "Business analyst",
+     "quantity": "8",
+     "unit": "day",
+     "unit_price": "560"
+    },
+    {
+     "line_no": 20,
+     "sku": "BD-HW-07",
+     "vendor_sku": "TQ-LAP",
+     "description": "Laptop 14 inch, 32 GB RAM",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "1140"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0022",
+   "vendor_id": "V-3105",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-DS-02",
+     "vendor_sku": "PM-ICO",
+     "description": "Icon set, 24 icons",
+     "quantity": "5",
+     "unit": "ea",
+     "unit_price": "240"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0023",
+   "vendor_id": "V-3105",
+   "currency": "GBP",
+   "status": "closed",
+   "order_date": "2026-08-17",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-DS-01",
+     "vendor_sku": "PM-WEB",
+     "description": "Web page template",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "950"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0024",
+   "vendor_id": "V-3103",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-SW-01",
+     "vendor_sku": "LF-TL-U",
+     "description": "TaskLoom team licence, 12 months, per user",
+     "quantity": "20",
+     "unit": "ea",
+     "unit_price": "84"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0025",
+   "vendor_id": "V-3107",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-OF-06",
+     "vendor_sku": "HG4142",
+     "description": "Task chair, mesh back",
+     "quantity": "5",
+     "unit": "ea",
+     "unit_price": "189"
+    },
+    {
+     "line_no": 20,
+     "sku": "BD-OF-08",
+     "vendor_sku": "HG4156",
+     "description": "LED desk lamp",
+     "quantity": "8",
+     "unit": "ea",
+     "unit_price": "36.5"
+    },
+    {
+     "line_no": 30,
+     "sku": "BD-OF-09",
+     "vendor_sku": "HG4163",
+     "description": "Whiteboard 120 x 90 cm",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "118"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0026",
+   "vendor_id": "V-3105",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-DS-08",
+     "vendor_sku": "PM-STO",
+     "description": "Storyboard for explainer film",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "680"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0027",
+   "vendor_id": "V-3103",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-SW-01",
+     "vendor_sku": "LF-TL-U",
+     "description": "TaskLoom team licence, 12 months, per user",
+     "quantity": "30",
+     "unit": "ea",
+     "unit_price": "84"
+    },
+    {
+     "line_no": 20,
+     "sku": "BD-SW-02",
+     "vendor_sku": "LF-TL-H",
+     "description": "TaskLoom helpdesk plug-in, 12 months",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "390"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0028",
+   "vendor_id": "V-3105",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-DS-02",
+     "vendor_sku": "PM-ICO",
+     "description": "Icon set, 24 icons",
+     "quantity": "6",
+     "unit": "ea",
+     "unit_price": "240"
+    },
+    {
+     "line_no": 20,
+     "sku": "BD-DS-03",
+     "vendor_sku": "PM-STG",
+     "description": "Brand style guide",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "1860"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0029",
+   "vendor_id": "V-3107",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-OF-06",
+     "vendor_sku": "HG4142",
+     "description": "Task chair, mesh back",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "189"
+    },
+    {
+     "line_no": 20,
+     "sku": "BD-OF-08",
+     "vendor_sku": "HG4156",
+     "description": "LED desk lamp",
+     "quantity": "6",
+     "unit": "ea",
+     "unit_price": "36.5"
+    },
+    {
+     "line_no": 30,
+     "sku": "BD-OF-09",
+     "vendor_sku": "HG4163",
+     "description": "Whiteboard 120 x 90 cm",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "118"
+    },
+    {
+     "line_no": 40,
+     "sku": "BD-OF-01",
+     "vendor_sku": "HG4107",
+     "description": "Copy paper A4 80 g, 500 sheets",
+     "quantity": "25",
+     "unit": "ream",
+     "unit_price": "4.1"
+    },
+    {
+     "line_no": 50,
+     "sku": "BD-OF-02",
+     "vendor_sku": "HG4114",
+     "description": "Lever arch file A4, black",
+     "quantity": "40",
+     "unit": "ea",
+     "unit_price": "2.35"
+    },
+    {
+     "line_no": 60,
+     "sku": "BD-OF-03",
+     "vendor_sku": "HG4121",
+     "description": "Whiteboard markers, set of 4",
+     "quantity": "15",
+     "unit": "set",
+     "unit_price": "3.8"
+    },
+    {
+     "line_no": 70,
+     "sku": "BD-OF-04",
+     "vendor_sku": "HG4128",
+     "description": "Notebook A5, ruled",
+     "quantity": "60",
+     "unit": "ea",
+     "unit_price": "1.95"
+    },
+    {
+     "line_no": 80,
+     "sku": "BD-OF-05",
+     "vendor_sku": "HG4135",
+     "description": "Desk stapler, metal",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "8.4"
+    },
+    {
+     "line_no": 90,
+     "sku": "BD-OF-10",
+     "vendor_sku": "HG4170",
+     "description": "Desk organiser, 5 trays",
+     "quantity": "12",
+     "unit": "ea",
+     "unit_price": "14.2"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0030",
+   "vendor_id": "V-3101",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2025-10-06",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-CS-03",
+     "vendor_sku": "TQ-WSH",
+     "description": "Process workshop, one day, up to 12 people",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "1450"
+    },
+    {
+     "line_no": 20,
+     "sku": "BD-CS-02",
+     "vendor_sku": "TQ-ANA",
+     "description": "Business analyst",
+     "quantity": "4",
+     "unit": "day",
+     "unit_price": "560"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0031",
+   "vendor_id": "V-3104",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-SW-11",
+     "vendor_sku": "KB-RLY",
+     "description": "Kestrelbyte Relay connector, 12 months",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "430"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0032",
+   "vendor_id": "V-3107",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-OF-01",
+     "vendor_sku": "HG4107",
+     "description": "Copy paper A4 80 g, 500 sheets",
+     "quantity": "30",
+     "unit": "ream",
+     "unit_price": "4.1"
+    },
+    {
+     "line_no": 20,
+     "sku": "BD-OF-10",
+     "vendor_sku": "HG4170",
+     "description": "Desk organiser, 5 trays",
+     "quantity": "10",
+     "unit": "ea",
+     "unit_price": "14.2"
+    },
+    {
+     "line_no": 30,
+     "sku": "BD-OF-08",
+     "vendor_sku": "HG4156",
+     "description": "LED desk lamp",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "36.5"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0033",
+   "vendor_id": "V-3102",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-11-25",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BD-CS-13",
+     "vendor_sku": "CV-FA",
+     "description": "Interim finance analyst",
+     "quantity": "80",
+     "unit": "hour",
+     "unit_price": "74"
+    }
+   ]
+  }
+ ],
+ "earlier_invoices": [
+  {
+   "vendor_id": "V-3105",
+   "invoice_number": "PM/1187",
+   "invoice_date": "2026-11-12",
+   "gross_total": "1140",
+   "currency": "GBP",
+   "po_number": "BD-0004",
+   "po_line": 10,
+   "quantity": "1"
+  },
+  {
+   "vendor_id": "V-3106",
+   "invoice_number": "7731-10",
+   "invoice_date": "2026-11-02",
+   "gross_total": "1702.66",
+   "currency": "GBP",
+   "po_number": "",
+   "po_line": "",
+   "quantity": ""
+  },
+  {
+   "vendor_id": "V-3105",
+   "invoice_number": "PM/1139",
+   "invoice_date": "2026-09-30",
+   "gross_total": "2160",
+   "currency": "GBP",
+   "po_number": "BD-0005",
+   "po_line": 10,
+   "quantity": "1"
+  },
+  {
+   "vendor_id": "V-3105",
+   "invoice_number": "PM/1168",
+   "invoice_date": "2026-10-30",
+   "gross_total": "2160",
+   "currency": "GBP",
+   "po_number": "BD-0005",
+   "po_line": 10,
+   "quantity": "1"
+  },
+  {
+   "vendor_id": "V-3102",
+   "invoice_number": "CV5520",
+   "invoice_date": "2026-10-30",
+   "gross_total": "4896",
+   "currency": "GBP",
+   "po_number": "BD-0006",
+   "po_line": 10,
+   "quantity": "48"
+  },
+  {
+   "vendor_id": "V-3102",
+   "invoice_number": "CV5561",
+   "invoice_date": "2026-11-20",
+   "gross_total": "3264",
+   "currency": "GBP",
+   "po_number": "BD-0006",
+   "po_line": 10,
+   "quantity": "32"
+  },
+  {
+   "vendor_id": "V-3107",
+   "invoice_number": "HG-88021",
+   "invoice_date": "2026-11-11",
+   "gross_total": "2268",
+   "currency": "GBP",
+   "po_number": "BD-0013",
+   "po_line": 10,
+   "quantity": "10"
+  },
+  {
+   "vendor_id": "V-3102",
+   "invoice_number": "CV5498",
+   "invoice_date": "2026-10-01",
+   "gross_total": "4800",
+   "currency": "GBP",
+   "po_number": "BD-0016",
+   "po_line": 10,
+   "quantity": "64"
+  },
+  {
+   "vendor_id": "V-3102",
+   "invoice_number": "CV5533",
+   "invoice_date": "2026-11-01",
+   "gross_total": "4387.5",
+   "currency": "GBP",
+   "po_number": "BD-0016",
+   "po_line": 10,
+   "quantity": "58.5"
+  },
+  {
+   "vendor_id": "V-3102",
+   "invoice_number": "CV5579",
+   "invoice_date": "2026-11-30",
+   "gross_total": "3825",
+   "currency": "GBP",
+   "po_number": "BD-0016",
+   "po_line": 10,
+   "quantity": "51"
+  },
+  {
+   "vendor_id": "V-3105",
+   "invoice_number": "PM/1121",
+   "invoice_date": "2026-09-15",
+   "gross_total": "1140",
+   "currency": "GBP",
+   "po_number": "BD-0023",
+   "po_line": 10,
+   "quantity": "1"
+  },
+  {
+   "vendor_id": "V-3103",
+   "invoice_number": "LF-20771",
+   "invoice_date": "2026-11-13",
+   "gross_total": "1980",
+   "currency": "GBP",
+   "po_number": "BD-0027",
+   "po_line": 10,
+   "quantity": "15"
+  },
+  {
+   "vendor_id": "V-3103",
+   "invoice_number": "LF-20771",
+   "invoice_date": "2026-11-13",
+   "gross_total": "1980",
+   "currency": "GBP",
+   "po_number": "BD-0027",
+   "po_line": 20,
+   "quantity": "1"
+  }
+ ]
+}

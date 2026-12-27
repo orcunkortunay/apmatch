@@ -1,0 +1,2 @@
+vendor_id,name,aliases,tax_id,ibans,status,category,payment_terms_days,email
+V1,Sample Vendor Ltd,,GB123456789,GB33BUKB20201555555555,active,parts,30,billing@vendor.example

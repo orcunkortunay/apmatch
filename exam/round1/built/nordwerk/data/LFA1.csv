@@ -1,0 +1,8 @@
+LIFNR;NAME1;STCEG;IBAN;SPERR;KTOKK;ZTERM;SMTP_ADDR
+V-61010;Hallberg Antriebstechnik GmbH;DE811402937;DE74215533152091971829;-;parts;30;billing@v-61010.example
+V-61020;Donautal Metallhandel GmbH;ATU58214703;AT731694342589226279;-;raw_material;45;billing@v-61020.example
+V-61030;Slevarna Blansko s.r.o.;CZ46981355;CZ3916102601406455198333;-;parts;60;billing@v-61030.example
+V-61040;Dahlmann Industrieservice GmbH;DE294617083;DE78216153639897442075;-;services;14;billing@v-61040.example
+V-61050;Weserland Befestigungstechnik KG;DE176358420;DE13217714652497311727;-;parts;30;billing@v-61050.example
+V-61060;Pennant Seals Ltd;GB318447205;GB66PENN95002883306492;-;parts;30;billing@v-61060.example
+V-61070;Osterkamp Werkzeuge GmbH;DE203985614;DE17183140284878250699;X;parts;30;billing@v-61070.example

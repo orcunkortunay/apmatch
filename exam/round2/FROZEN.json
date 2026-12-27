@@ -1,0 +1,5 @@
+{
+ "frozen_at": "2026-12-26T12:13:16+00:00",
+ "program": "7a31df722cf72a4be62aa297ce873e78ed8f5923ea1c030cf0ecd019711587a6",
+ "note": "Version 2 was frozen before the cases of round 2 were written. Fixed in advance: one run each for the program and the plain model; results are reported for all cases, and separately for short invoices and those with 25 lines or more."
+}

@@ -1,0 +1,102 @@
+PurchaseOrder,Line,ItemCode,SupplierCode,Details,Qty,Per,UnitCost
+BD-0001,10,BD-CS-02,TQ-ANA,Business analyst,15,day,560.00
+BD-0002,10,BD-OF-01,HG4107,"Copy paper A4 80 g, 500 sheets",40,ream,4.10
+BD-0002,20,BD-OF-02,HG4114,"Lever arch file A4, black",30,ea,2.35
+BD-0002,30,BD-OF-03,HG4121,"Whiteboard markers, set of 4",12,set,3.80
+BD-0002,40,BD-OF-04,HG4128,"Notebook A5, ruled",50,ea,1.95
+BD-0002,50,BD-OF-05,HG4135,"Desk stapler, metal",5,ea,8.40
+BD-0003,10,BD-SW-01,LF-TL-U,"TaskLoom team licence, 12 months, per user",12,ea,84.00
+BD-0004,10,BD-DS-01,PM-WEB,Web page template,4,ea,950.00
+BD-0005,10,BD-DS-04,PM-RET,Brand design retainer,6,month,1800.00
+BD-0006,10,BD-CS-10,CV-PM,Interim project manager,120,hour,85.00
+BD-0007,10,BD-SW-10,KB-VLT,"Kestrelbyte Vault, 12 months, per user",120,ea,49.50
+BD-0008,10,BD-CS-13,CV-FA,Interim finance analyst,160,hour,74.00
+BD-0009,10,BD-OF-06,HG4142,"Task chair, mesh back",6,ea,189.00
+BD-0009,20,BD-OF-07,HG4149,Height-adjustable desk 140 cm,4,ea,342.00
+BD-0009,30,BD-OF-11,HG4177,Delivery and carry-in,1,ea,65.00
+BD-0010,10,BD-DS-05,PM-ILL,Editorial illustration,14,ea,145.00
+BD-0010,20,BD-DS-06,PM-ANI,"Animated logo clip, 12 seconds",1,ea,1120.00
+BD-0011,10,BD-OF-12,HG4184,"Ballpoint pens, blue, pack of 20",8,pack,5.60
+BD-0011,20,BD-OF-13,HG4191,"Pencils HB, pack of 12",10,pack,2.90
+BD-0011,30,BD-OF-14,HG4198,"Highlighters, assorted, set of 6",12,set,4.25
+BD-0011,40,BD-OF-16,HG4212,"Dividers A4, 10 parts",40,set,1.15
+BD-0011,50,BD-OF-17,HG4219,"Punched pockets A4, pack of 100",15,pack,3.45
+BD-0011,60,BD-OF-18,HG4226,"Envelopes C4, pack of 250",3,pack,18.90
+BD-0011,70,BD-OF-19,HG4233,"Address labels, 100 sheets",4,pack,12.75
+BD-0011,80,BD-OF-20,HG4240,Adhesive tape 19 mm x 33 m,24,roll,0.85
+BD-0011,90,BD-OF-21,HG4247,Tape dispenser,6,ea,4.60
+BD-0011,100,BD-OF-22,HG4254,Scissors 21 cm,9,ea,3.20
+BD-0011,110,BD-OF-23,HG4261,"Sticky notes 76 x 76 mm, pack of 12",7,pack,6.70
+BD-0011,120,BD-OF-24,HG4268,"Paper clips 32 mm, pack of 1,000",5,pack,2.15
+BD-0011,130,BD-OF-30,HG4310,"Flip chart pad, 50 sheets",6,ea,8.95
+BD-0011,140,BD-OF-31,HG4317,Book: Plain Words for Busy Offices,6,ea,12.99
+BD-0011,150,BD-OF-32,HG4324,Book: Meetings That End on Time,4,ea,14.50
+BD-0011,160,BD-OF-33,HG4331,Book: Reading Charts Without Fear,3,ea,21.95
+BD-0011,170,BD-OF-34,HG4338,Book: Employment Rules Handbook 2026,2,ea,38.00
+BD-0011,180,BD-OF-35,HG4345,Book: First Aid at the Workplace,5,ea,9.75
+BD-0012,10,BD-CS-03,TQ-WSH,"Process workshop, one day, up to 12 people",2,ea,1450.00
+BD-0013,10,BD-OF-06,HG4142,"Task chair, mesh back",10,ea,189.00
+BD-0014,10,BD-CS-12,CV-DM,Data migration specialist,20,day,600.00
+BD-0015,10,BD-CS-01,TQ-SEN,Senior consultant,10,day,920.00
+BD-0015,20,BD-CS-02,TQ-ANA,Business analyst,20,day,560.00
+BD-0016,10,BD-CS-11,CV-IT,Interim service desk technician,200,hour,62.50
+BD-0017,10,BD-OF-01,HG4107,"Copy paper A4 80 g, 500 sheets",80,ream,4.10
+BD-0017,20,BD-OF-02,HG4114,"Lever arch file A4, black",45,ea,2.35
+BD-0017,30,BD-OF-03,HG4121,"Whiteboard markers, set of 4",20,set,3.80
+BD-0017,40,BD-OF-04,HG4128,"Notebook A5, ruled",75,ea,1.95
+BD-0017,50,BD-OF-05,HG4135,"Desk stapler, metal",8,ea,8.40
+BD-0017,60,BD-OF-08,HG4156,LED desk lamp,6,ea,36.50
+BD-0017,70,BD-OF-10,HG4170,"Desk organiser, 5 trays",9,ea,14.20
+BD-0017,80,BD-OF-12,HG4184,"Ballpoint pens, blue, pack of 20",14,pack,5.60
+BD-0017,90,BD-OF-13,HG4191,"Pencils HB, pack of 12",18,pack,2.90
+BD-0017,100,BD-OF-14,HG4198,"Highlighters, assorted, set of 6",16,set,4.25
+BD-0017,110,BD-OF-15,HG4205,"Hanging folders, pack of 25",16,pack,11.40
+BD-0017,120,BD-OF-16,HG4212,"Dividers A4, 10 parts",60,set,1.15
+BD-0017,130,BD-OF-17,HG4219,"Punched pockets A4, pack of 100",22,pack,3.45
+BD-0017,140,BD-OF-18,HG4226,"Envelopes C4, pack of 250",5,pack,18.90
+BD-0017,150,BD-OF-19,HG4233,"Address labels, 100 sheets",7,pack,12.75
+BD-0017,160,BD-OF-20,HG4240,Adhesive tape 19 mm x 33 m,36,roll,0.85
+BD-0017,170,BD-OF-21,HG4247,Tape dispenser,8,ea,4.60
+BD-0017,180,BD-OF-22,HG4254,Scissors 21 cm,12,ea,3.20
+BD-0017,190,BD-OF-23,HG4261,"Sticky notes 76 x 76 mm, pack of 12",11,pack,6.70
+BD-0017,200,BD-OF-24,HG4268,"Paper clips 32 mm, pack of 1,000",10,pack,2.15
+BD-0017,210,BD-OF-25,HG4275,"Hole punch, 30 sheets",4,ea,9.80
+BD-0017,220,BD-OF-26,HG4282,"Waste paper bin, 15 l",15,ea,7.30
+BD-0017,230,BD-OF-27,HG4289,"Footrest, adjustable",5,ea,24.90
+BD-0017,240,BD-OF-29,HG4303,"Wall clock, 30 cm",3,ea,16.50
+BD-0017,250,BD-OF-30,HG4310,"Flip chart pad, 50 sheets",10,ea,8.95
+BD-0018,10,BD-DS-07,PM-PHO,Product photo shoot incl. editing,2,day,1250.00
+BD-0019,10,BD-OF-01,HG4107,"Copy paper A4 80 g, 500 sheets",60,ream,4.10
+BD-0019,20,BD-OF-02,HG4114,"Lever arch file A4, black",20,ea,2.35
+BD-0019,30,BD-OF-03,HG4121,"Whiteboard markers, set of 4",10,set,3.80
+BD-0020,10,BD-CS-01,TQ-SEN,Senior consultant,3,day,920.00
+BD-0020,20,BD-SW-20,TQ-FLW,"Flowdesk planning software, 3-year licence, 40 users",1,ea,5350.00
+BD-0021,10,BD-CS-02,TQ-ANA,Business analyst,8,day,560.00
+BD-0021,20,BD-HW-07,TQ-LAP,"Laptop 14 inch, 32 GB RAM",3,ea,1140.00
+BD-0022,10,BD-DS-02,PM-ICO,"Icon set, 24 icons",5,ea,240.00
+BD-0023,10,BD-DS-01,PM-WEB,Web page template,3,ea,950.00
+BD-0024,10,BD-SW-01,LF-TL-U,"TaskLoom team licence, 12 months, per user",20,ea,84.00
+BD-0025,10,BD-OF-06,HG4142,"Task chair, mesh back",5,ea,189.00
+BD-0025,20,BD-OF-08,HG4156,LED desk lamp,8,ea,36.50
+BD-0025,30,BD-OF-09,HG4163,Whiteboard 120 x 90 cm,2,ea,118.00
+BD-0026,10,BD-DS-08,PM-STO,Storyboard for explainer film,3,ea,680.00
+BD-0027,10,BD-SW-01,LF-TL-U,"TaskLoom team licence, 12 months, per user",30,ea,84.00
+BD-0027,20,BD-SW-02,LF-TL-H,"TaskLoom helpdesk plug-in, 12 months",2,ea,390.00
+BD-0028,10,BD-DS-02,PM-ICO,"Icon set, 24 icons",6,ea,240.00
+BD-0028,20,BD-DS-03,PM-STG,Brand style guide,1,ea,1860.00
+BD-0029,10,BD-OF-06,HG4142,"Task chair, mesh back",2,ea,189.00
+BD-0029,20,BD-OF-08,HG4156,LED desk lamp,6,ea,36.50
+BD-0029,30,BD-OF-09,HG4163,Whiteboard 120 x 90 cm,1,ea,118.00
+BD-0029,40,BD-OF-01,HG4107,"Copy paper A4 80 g, 500 sheets",25,ream,4.10
+BD-0029,50,BD-OF-02,HG4114,"Lever arch file A4, black",40,ea,2.35
+BD-0029,60,BD-OF-03,HG4121,"Whiteboard markers, set of 4",15,set,3.80
+BD-0029,70,BD-OF-04,HG4128,"Notebook A5, ruled",60,ea,1.95
+BD-0029,80,BD-OF-05,HG4135,"Desk stapler, metal",4,ea,8.40
+BD-0029,90,BD-OF-10,HG4170,"Desk organiser, 5 trays",12,ea,14.20
+BD-0030,10,BD-CS-03,TQ-WSH,"Process workshop, one day, up to 12 people",1,ea,1450.00
+BD-0030,20,BD-CS-02,TQ-ANA,Business analyst,4,day,560.00
+BD-0031,10,BD-SW-11,KB-RLY,"Kestrelbyte Relay connector, 12 months",4,ea,430.00
+BD-0032,10,BD-OF-01,HG4107,"Copy paper A4 80 g, 500 sheets",30,ream,4.10
+BD-0032,20,BD-OF-10,HG4170,"Desk organiser, 5 trays",10,ea,14.20
+BD-0032,30,BD-OF-08,HG4156,LED desk lamp,4,ea,36.50
+BD-0033,10,BD-CS-13,CV-FA,Interim finance analyst,80,hour,74.00

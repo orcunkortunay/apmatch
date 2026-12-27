@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}Invoices{% endblock %} · {{ profile.company.name }}</title>
+<link rel="stylesheet" href="/static/style.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<header class="top">
+  <form class="company" action="/" onsubmit="return false">
+    <label for="company">Company</label>
+    <select id="company" onchange="location.href='/c/' + this.value">
+      {% for id, name in companies %}<option value="{{ id }}" {{ 'selected' if id == company }}>{{ name }}</option>{% endfor %}
+    </select>
+  </form>
+  <nav>
+    <a href="/c/{{ company }}" {% block nav_queue %}{% endblock %}>Invoices</a>
+    <a href="/c/{{ company }}/rules" {% block nav_rules %}{% endblock %}>Rules</a>
+    <form method="post" action="/c/{{ company }}/export"><button>Export approved</button></form>
+  </nav>
+</header>
+<main>{% block main %}{% endblock %}</main>
+</body>
+</html>

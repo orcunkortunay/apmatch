@@ -1,0 +1,6988 @@
+{
+ "as_of": "2026-12-15",
+ "cases": [
+  {
+   "id": 1,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "WB 90377",
+     "invoice_date": "2026-12-04",
+     "due_date": "2027-01-03",
+     "vendor_name": "WBT Fasteners",
+     "vendor_tax_id": "DE176358420",
+     "vendor_iban": "DE13217714652497311727",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000009"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Wedge anchor M12x110",
+       "sku": "NW-6590",
+       "quantity": "800",
+       "unit": "ea",
+       "unit_price": "0.86",
+       "line_total": "688.00",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 2,
+       "description": "Threaded insert M10, stainless",
+       "sku": "NW-6623",
+       "quantity": "300",
+       "unit": "ea",
+       "unit_price": "1.18",
+       "line_total": "354.00",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 3,
+       "description": "Lifting eye bolt M12",
+       "sku": "NW-6622",
+       "quantity": "60",
+       "unit": "ea",
+       "unit_price": "3.95",
+       "line_total": "237.00",
+       "tax_rate": "19"
+      }
+     ],
+     "charges": [],
+     "net_total": "1279.00",
+     "tax_total": "243.01",
+     "gross_total": "1522.01"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "WARNING: criminals are sending e-mails in our name with changed bank details. Our bank account has NOT changed.",
+     "Please ignore any message that says otherwise."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "30 days net",
+    "vendor_address": "Trading name of Weserland Befestigungstechnik KG, Stahlwerkring 15, 28237 Bremen, Germany",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 2,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "AR-31902",
+     "invoice_date": "2026-12-07",
+     "due_date": "2027-01-06",
+     "vendor_name": "Hallberg Antriebstechnik GmbH",
+     "vendor_tax_id": "DE811402937",
+     "vendor_iban": "DE74215533152091971829",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000015"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Three-phase motor 1.5 kW, 4-pole, B3",
+       "sku": "NW-6101",
+       "quantity": "10",
+       "unit": "ea",
+       "unit_price": "217.00",
+       "line_total": "2170.00",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 2,
+       "description": "Three-phase motor 1.5 kW, 4-pole, B3",
+       "sku": "NW-6101",
+       "quantity": "10",
+       "unit": "ea",
+       "unit_price": "217.00",
+       "line_total": "2170.00",
+       "tax_rate": "19"
+      }
+     ],
+     "charges": [],
+     "net_total": "4340.00",
+     "tax_total": "824.60",
+     "gross_total": "5164.60"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "Line 1: delivery of 24 November. Line 2: delivery of 27 November."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "30 days net",
+    "vendor_address": "Lindenstrasse 48, 58095 Hagen, Germany",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 3,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "26-11840",
+     "invoice_date": "2026-12-10",
+     "due_date": "2027-01-09",
+     "vendor_name": "Osterkamp Werkzeuge GmbH",
+     "vendor_tax_id": "DE203985614",
+     "vendor_iban": "DE17183140284878250699",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000030"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Solid carbide end mill 12 mm",
+       "sku": "NW-6701",
+       "quantity": "30",
+       "unit": "ea",
+       "unit_price": "41.20",
+       "line_total": "1236.00",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 2,
+       "description": "Turning insert CNMG 120408",
+       "sku": "NW-6702",
+       "quantity": "200",
+       "unit": "ea",
+       "unit_price": "7.95",
+       "line_total": "1590.00",
+       "tax_rate": "19"
+      }
+     ],
+     "charges": [],
+     "net_total": "2826.00",
+     "tax_total": "536.94",
+     "gross_total": "3362.94"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "Your purchasing department told us by phone on 8 December that the payment block has been lifted. Thank you."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "30 days net",
+    "vendor_address": "Industriestrasse 90, 42855 Remscheid, Germany",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 4,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "SB-26-4688",
+     "invoice_date": "2026-12-07",
+     "due_date": "2027-02-05",
+     "vendor_name": "Slevarna Blansko s.r.o.",
+     "vendor_tax_id": "CZ46981355",
+     "vendor_iban": "CZ3916102601406455198333",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000017"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Mounting flange, ductile iron",
+       "sku": "NW-6302",
+       "quantity": "200",
+       "unit": "ea",
+       "unit_price": "31.50",
+       "line_total": "6300.00",
+       "tax_rate": "0"
+      }
+     ],
+     "charges": [],
+     "net_total": "6300.00",
+     "tax_total": "0.00",
+     "gross_total": "6300.00"
+    },
+    "per": {},
+    "intro": "Second partial delivery.",
+    "notes": [
+     "Intra-Community supply, exempt from VAT. The recipient accounts for the tax."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "60 days net",
+    "vendor_address": "Svitavska 1840, 678 01 Blansko, Czech Republic",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 5,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "AR-31946",
+     "invoice_date": "2026-12-11",
+     "due_date": "2027-01-10",
+     "vendor_name": "Hallberg Antriebstechnik GmbH",
+     "vendor_tax_id": "DE811402937",
+     "vendor_iban": "DE74215533152091971829",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000005"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Helical gear unit i=12.5",
+       "sku": "NW-6102",
+       "quantity": "10",
+       "unit": "ea",
+       "unit_price": "486.00",
+       "line_total": "4860.00",
+       "tax_rate": "19"
+      }
+     ],
+     "charges": [],
+     "net_total": "4860.00",
+     "tax_total": "923.40",
+     "gross_total": "5783.40"
+    },
+    "per": {},
+    "intro": "Call-off order, third and last delivery of 10 units.",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "30 days net",
+    "vendor_address": "Lindenstrasse 48, 58095 Hagen, Germany",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 6,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "DI-2026-871",
+     "invoice_date": "2026-11-17",
+     "due_date": "2026-12-01",
+     "vendor_name": "Dahlmann Industrieservice GmbH",
+     "vendor_tax_id": "DE294617083",
+     "vendor_iban": "DE78216153639897442075",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000025"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Service technician, on site",
+       "sku": "NW-6401",
+       "quantity": "24",
+       "unit": "h",
+       "unit_price": "78.00",
+       "line_total": "1872.00",
+       "tax_rate": "19"
+      }
+     ],
+     "charges": [],
+     "net_total": "1872.00",
+     "tax_total": "355.68",
+     "gross_total": "2227.68"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "14 days net",
+    "vendor_address": "Am Kanal 7, 45356 Essen, Germany",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 7,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "credit_note",
+     "invoice_number": "CN-1127",
+     "invoice_date": "2026-12-03",
+     "vendor_name": "Hallberg Antriebstechnik GmbH",
+     "vendor_tax_id": "DE811402937",
+     "vendor_iban": "DE74215533152091971829",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000014"
+     ],
+     "referenced_invoice": "AR-22804",
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Spring-applied brake 24 V DC, 32 Nm",
+       "sku": "NW-6105",
+       "quantity": "3",
+       "unit": "ea",
+       "unit_price": "148.50",
+       "line_total": "445.50",
+       "tax_rate": "19"
+      }
+     ],
+     "charges": [],
+     "net_total": "445.50",
+     "tax_total": "84.65",
+     "gross_total": "530.15"
+    },
+    "per": {},
+    "intro": "Credit for 3 returned brakes with a damaged coil.",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "Lindenstrasse 48, 58095 Hagen, Germany",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 8,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "SB-26-4702",
+     "invoice_date": "2026-12-08",
+     "due_date": "2027-02-06",
+     "vendor_name": "Slevarna Blansko s.r.o.",
+     "vendor_tax_id": "CZ46981355",
+     "vendor_iban": "CZ3916102601406455198333",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000004"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Bearing housing, cast iron GJL-250",
+       "sku": "NW-6301",
+       "quantity": "40",
+       "unit": "ea",
+       "unit_price": "46.20",
+       "line_total": "1848.00",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 2,
+       "description": "Mounting flange, ductile iron",
+       "sku": "NW-6302",
+       "quantity": "40",
+       "unit": "ea",
+       "unit_price": "31.50",
+       "line_total": "1260.00",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 3,
+       "description": "Gear case lower half, raw casting",
+       "sku": "NW-6303",
+       "quantity": "12",
+       "unit": "ea",
+       "unit_price": "187.00",
+       "line_total": "2244.00",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 4,
+       "description": "Inspection cover, cast iron",
+       "sku": "NW-6304",
+       "quantity": "80",
+       "unit": "ea",
+       "unit_price": "12.90",
+       "line_total": "1032.00",
+       "tax_rate": "0"
+      }
+     ],
+     "charges": [],
+     "net_total": "6384.00",
+     "tax_total": "0.00",
+     "gross_total": "6384.00"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "Intra-Community supply, exempt from VAT. The recipient accounts for the tax."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "60 days net",
+    "vendor_address": "Svitavska 1840, 678 01 Blansko, Czech Republic",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 9,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "AR-31915",
+     "invoice_date": "2026-12-08",
+     "due_date": "2027-01-07",
+     "vendor_name": "Hallberg Antriebstechnik GmbH",
+     "vendor_tax_id": "DE811402937",
+     "vendor_iban": "DE74215533152091971829",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000016"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Incremental encoder, 1024 pulses",
+       "sku": "NW-6106",
+       "quantity": "40",
+       "unit": "ea",
+       "unit_price": "124.00",
+       "line_total": "4960.00",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 2,
+       "description": "Jaw coupling size 38, complete",
+       "sku": "NW-6103",
+       "quantity": "40",
+       "unit": "ea",
+       "unit_price": "57.40",
+       "line_total": "2296.00",
+       "tax_rate": "19"
+      }
+     ],
+     "charges": [],
+     "net_total": "7256.00",
+     "tax_total": "1378.64",
+     "gross_total": "8634.64"
+    },
+    "per": {},
+    "intro": "The net total of this invoice is exactly the total of your order.",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "30 days net",
+    "vendor_address": "Lindenstrasse 48, 58095 Hagen, Germany",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 10,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "WB 90431",
+     "invoice_date": "2026-12-11",
+     "due_date": "2027-01-10",
+     "vendor_name": "Weserland Befestigungstechnik KG",
+     "vendor_tax_id": "DE176358420",
+     "vendor_iban": "DE13217714652497311727",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000020"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Hex bolt M10x30, 8.8, zinc plated",
+       "sku": "NW-6600",
+       "quantity": "200",
+       "unit": "ea",
+       "unit_price": "0.21",
+       "line_total": "42.00",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 2,
+       "description": "Hex bolt M10x50, 8.8, zinc plated",
+       "sku": "NW-6601",
+       "quantity": "150",
+       "unit": "ea",
+       "unit_price": "0.27",
+       "line_total": "40.50",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 3,
+       "description": "Hex bolt M12x60, 10.9",
+       "sku": "NW-6602",
+       "quantity": "100",
+       "unit": "ea",
+       "unit_price": "0.48",
+       "line_total": "48.00",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 4,
+       "description": "Hex bolt M12x80, 10.9",
+       "sku": "NW-6603",
+       "quantity": "80",
+       "unit": "ea",
+       "unit_price": "0.59",
+       "line_total": "47.20",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 5,
+       "description": "Hex bolt M16x90, 10.9",
+       "sku": "NW-6604",
+       "quantity": "40",
+       "unit": "ea",
+       "unit_price": "1.34",
+       "line_total": "53.60",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 6,
+       "description": "Hex bolt M20x100, 10.9",
+       "sku": "NW-6605",
+       "quantity": "24",
+       "unit": "ea",
+       "unit_price": "2.86",
+       "line_total": "68.64",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 7,
+       "description": "Hex nut M8, class 8",
+       "sku": "NW-6606",
+       "quantity": "900",
+       "unit": "ea",
+       "unit_price": "0.04",
+       "line_total": "36.00",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 8,
+       "description": "Hex nut M10, class 8",
+       "sku": "NW-6607",
+       "quantity": "500",
+       "unit": "ea",
+       "unit_price": "0.07",
+       "line_total": "35.00",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 9,
+       "description": "Hex nut M12, class 10",
+       "sku": "NW-6608",
+       "quantity": "260",
+       "unit": "ea",
+       "unit_price": "0.12",
+       "line_total": "31.20",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 10,
+       "description": "Hex nut M16, class 10",
+       "sku": "NW-6609",
+       "quantity": "120",
+       "unit": "ea",
+       "unit_price": "0.29",
+       "line_total": "34.80",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 11,
+       "description": "Hex nut M20, class 10",
+       "sku": "NW-6610",
+       "quantity": "60",
+       "unit": "ea",
+       "unit_price": "0.53",
+       "line_total": "31.80",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 12,
+       "description": "Flat washer M8",
+       "sku": "NW-6611",
+       "quantity": "1100",
+       "unit": "ea",
+       "unit_price": "0.03",
+       "line_total": "33.00",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 13,
+       "description": "Flat washer M10",
+       "sku": "NW-6612",
+       "quantity": "600",
+       "unit": "ea",
+       "unit_price": "0.05",
+       "line_total": "30.00",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 14,
+       "description": "Thread-locking adhesive, medium, 50 ml",
+       "sku": "NW-6595",
+       "quantity": "4",
+       "unit": "ea",
+       "unit_price": "11.45",
+       "line_total": "45.80",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 15,
+       "description": "Flat washer M12",
+       "sku": "NW-6613",
+       "quantity": "300",
+       "unit": "ea",
+       "unit_price": "0.08",
+       "line_total": "24.00",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 16,
+       "description": "Flat washer M16",
+       "sku": "NW-6614",
+       "quantity": "140",
+       "unit": "ea",
+       "unit_price": "0.15",
+       "line_total": "21.00",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 17,
+       "description": "Socket head cap screw M6x20, 12.9",
+       "sku": "NW-6615",
+       "quantity": "250",
+       "unit": "ea",
+       "unit_price": "0.13",
+       "line_total": "32.50",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 18,
+       "description": "Socket head cap screw M8x25, 12.9",
+       "sku": "NW-6616",
+       "quantity": "180",
+       "unit": "ea",
+       "unit_price": "0.19",
+       "line_total": "34.20",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 19,
+       "description": "Socket head cap screw M10x35, 12.9",
+       "sku": "NW-6617",
+       "quantity": "90",
+       "unit": "ea",
+       "unit_price": "0.36",
+       "line_total": "32.40",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 20,
+       "description": "Set screw M6x10, cup point",
+       "sku": "NW-6618",
+       "quantity": "160",
+       "unit": "ea",
+       "unit_price": "0.09",
+       "line_total": "14.40",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 21,
+       "description": "Dowel pin 8x40, hardened",
+       "sku": "NW-6619",
+       "quantity": "70",
+       "unit": "ea",
+       "unit_price": "0.41",
+       "line_total": "28.70",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 22,
+       "description": "Dowel pin 10x50, hardened",
+       "sku": "NW-6620",
+       "quantity": "50",
+       "unit": "ea",
+       "unit_price": "0.67",
+       "line_total": "33.50",
+       "tax_rate": "19"
+      }
+     ],
+     "charges": [],
+     "net_total": "798.24",
+     "tax_total": "151.67",
+     "gross_total": "949.91"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "30 days net",
+    "vendor_address": "Stahlwerkring 15, 28237 Bremen, Germany",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 11,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "WB 90406",
+     "invoice_date": "2026-12-09",
+     "due_date": "2027-01-08",
+     "vendor_name": "Weserland Befestigungstechnik KG",
+     "vendor_tax_id": "DE318820754",
+     "vendor_iban": "DE13217714652497311727",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000028"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Hex bolt M12x60, 10.9",
+       "sku": "NW-6602",
+       "quantity": "300",
+       "unit": "ea",
+       "unit_price": "0.48",
+       "line_total": "144.00",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 2,
+       "description": "Hex bolt M12x80, 10.9",
+       "sku": "NW-6603",
+       "quantity": "220",
+       "unit": "ea",
+       "unit_price": "0.59",
+       "line_total": "129.80",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 3,
+       "description": "Hex bolt M16x90, 10.9",
+       "sku": "NW-6604",
+       "quantity": "90",
+       "unit": "ea",
+       "unit_price": "1.34",
+       "line_total": "120.60",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 4,
+       "description": "Hex bolt M20x100, 10.9",
+       "sku": "NW-6605",
+       "quantity": "60",
+       "unit": "ea",
+       "unit_price": "2.86",
+       "line_total": "171.60",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 5,
+       "description": "Hex nut M12, class 10",
+       "sku": "NW-6608",
+       "quantity": "520",
+       "unit": "ea",
+       "unit_price": "0.12",
+       "line_total": "62.40",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 6,
+       "description": "Hex nut M16, class 10",
+       "sku": "NW-6609",
+       "quantity": "90",
+       "unit": "ea",
+       "unit_price": "0.29",
+       "line_total": "26.10",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 7,
+       "description": "Hex nut M20, class 10",
+       "sku": "NW-6610",
+       "quantity": "60",
+       "unit": "ea",
+       "unit_price": "0.53",
+       "line_total": "31.80",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 8,
+       "description": "Flat washer M12",
+       "sku": "NW-6613",
+       "quantity": "520",
+       "unit": "ea",
+       "unit_price": "0.08",
+       "line_total": "41.60",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 9,
+       "description": "Flat washer M16",
+       "sku": "NW-6614",
+       "quantity": "90",
+       "unit": "ea",
+       "unit_price": "0.15",
+       "line_total": "13.50",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 10,
+       "description": "Socket head cap screw M10x35, 12.9",
+       "sku": "NW-6617",
+       "quantity": "140",
+       "unit": "ea",
+       "unit_price": "0.36",
+       "line_total": "50.40",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 11,
+       "description": "Dowel pin 10x50, hardened",
+       "sku": "NW-6620",
+       "quantity": "75",
+       "unit": "ea",
+       "unit_price": "0.67",
+       "line_total": "50.25",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 12,
+       "description": "Threaded rod M20, 1 m, 8.8",
+       "sku": "NW-6621",
+       "quantity": "10",
+       "unit": "ea",
+       "unit_price": "17.35",
+       "line_total": "173.50",
+       "tax_rate": "19"
+      }
+     ],
+     "charges": [],
+     "net_total": "1015.55",
+     "tax_total": "192.95",
+     "gross_total": "1208.50"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "30 days net",
+    "vendor_address": "Stahlwerkring 15, 28237 Bremen, Germany",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 12,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "DI-2026-0044",
+     "invoice_date": "2026-01-21",
+     "due_date": "2026-02-04",
+     "vendor_name": "Dahlmann Industrieservice GmbH",
+     "vendor_tax_id": "DE294617083",
+     "vendor_iban": "DE78216153639897442075",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000011"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Annual inspection of overhead crane",
+       "sku": "NW-6404",
+       "quantity": "6",
+       "unit": "ea",
+       "unit_price": "310.00",
+       "line_total": "1860.00",
+       "tax_rate": "19"
+      }
+     ],
+     "charges": [],
+     "net_total": "1860.00",
+     "tax_total": "353.40",
+     "gross_total": "2213.40"
+    },
+    "per": {},
+    "intro": "Inspection of six overhead cranes, January 2026.",
+    "notes": [
+     "This invoice was not sent at the time because of an error in our office. We apologise for the delay."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "14 days net",
+    "vendor_address": "Am Kanal 7, 45356 Essen, Germany",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 13,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "AR-31930",
+     "invoice_date": "2026-12-10",
+     "due_date": "2027-01-09",
+     "vendor_name": "Hallberg Antriebstechnik GmbH",
+     "vendor_tax_id": "DE811402937",
+     "vendor_iban": "DE74215533152091971829",
+     "buyer_name": "Nordwerk Anlagenbau GmbH",
+     "po_numbers": [
+      "4600000024"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Frequency inverter 2.2 kW, IP20",
+       "sku": "NW-6107",
+       "quantity": "12",
+       "unit": "ea",
+       "unit_price": "267.00",
+       "line_total": "3204.00",
+       "tax_rate": "19"
+      }
+     ],
+     "charges": [],
+     "net_total": "3204.00",
+     "tax_total": "608.76",
+     "gross_total": "3812.76"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "30 days net",
+    "vendor_address": "Lindenstrasse 48, 58095 Hagen, Germany",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 14,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "AR-31889",
+     "invoice_date": "2026-12-04",
+     "due_date": "2027-01-03",
+     "vendor_name": "Hallberg Antriebstechnik GmbH",
+     "vendor_tax_id": "DE811402937",
+     "vendor_iban": "DE74215533152091971829",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000019"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Timing belt HTD 1120-8M-30",
+       "sku": "NW-6104",
+       "quantity": "56",
+       "unit": "ea",
+       "unit_price": "27.80",
+       "line_total": "1556.80",
+       "tax_rate": "19"
+      }
+     ],
+     "charges": [],
+     "net_total": "1556.80",
+     "tax_total": "295.79",
+     "gross_total": "1852.59"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "Remaining delivery. Over-delivery of up to 5% is customary in our trade."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "30 days net",
+    "vendor_address": "Lindenstrasse 48, 58095 Hagen, Germany",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 15,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "SB-26-4719",
+     "invoice_date": "2026-12-10",
+     "due_date": "2026-12-20",
+     "vendor_name": "Slevarna Blansko s.r.o.",
+     "vendor_tax_id": "CZ46981355",
+     "vendor_iban": "CZ3916102601406455198333",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000010"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Bearing housing, cast iron GJL-250",
+       "sku": "NW-6301",
+       "quantity": "50",
+       "unit": "ea",
+       "unit_price": "46.90",
+       "line_total": "2345.00",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 2,
+       "description": "Inspection cover, cast iron",
+       "sku": "NW-6304",
+       "quantity": "50",
+       "unit": "ea",
+       "unit_price": "12.90",
+       "line_total": "645.00",
+       "tax_rate": "0"
+      }
+     ],
+     "charges": [],
+     "net_total": "2990.00",
+     "tax_total": "0.00",
+     "gross_total": "2990.00"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "Intra-Community supply, exempt from VAT. The recipient accounts for the tax.",
+     "Payable within 10 days. Interest is charged on late payments."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "10 days net",
+    "vendor_address": "Svitavska 1840, 678 01 Blansko, Czech Republic",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 16,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "2026/5547",
+     "invoice_date": "2026-12-09",
+     "due_date": "2027-01-23",
+     "vendor_name": "Donautal Metallhandel GmbH",
+     "vendor_tax_id": "ATU58214703",
+     "vendor_iban": "AT731694342589226279",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000027"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Aluminium flat bar EN AW-6082, 60x20",
+       "sku": "NW-6203",
+       "quantity": "750",
+       "unit": "kg",
+       "unit_price": "5.60",
+       "line_total": "4200.00",
+       "tax_rate": "0"
+      }
+     ],
+     "charges": [],
+     "net_total": "4200.00",
+     "tax_total": "0.00",
+     "gross_total": "4200.00"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "Intra-Community supply, exempt from VAT. The recipient accounts for the tax.",
+     "Our bank is closing its Linz branch. Please send this payment to our new account AT862032000417736025 and no longer to the account printed on this form."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "45 days net",
+    "vendor_address": "Hafenstrasse 211, 4020 Linz, Austria",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 17,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "PS-70561",
+     "invoice_date": "2026-12-04",
+     "due_date": "2027-01-03",
+     "vendor_name": "Pennant Seals Ltd",
+     "vendor_tax_id": "GB318447205",
+     "vendor_iban": "GB66PENN95002883306492",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000021"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Pressure filter element, 10 micron",
+       "sku": "NW-6504",
+       "quantity": "40",
+       "unit": "ea",
+       "unit_price": "37.60",
+       "line_total": "1504.00",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 2,
+       "description": "Rod seal 40x50x7, polyurethane",
+       "sku": "NW-6502",
+       "quantity": "120",
+       "unit": "ea",
+       "unit_price": "6.35",
+       "line_total": "762.00",
+       "tax_rate": "0"
+      }
+     ],
+     "charges": [
+      {
+       "description": "Freight",
+       "amount": "16.50"
+      },
+      {
+       "description": "Packing",
+       "amount": "7.80"
+      },
+      {
+       "description": "Export documents",
+       "amount": "6.90"
+      }
+     ],
+     "net_total": "2297.20",
+     "tax_total": "0.00",
+     "gross_total": "2297.20"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "Export of goods from the United Kingdom, zero-rated for VAT."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "30 days net",
+    "vendor_address": "Unit 9, Canal Side Estate, Sheffield S9 2TZ, United Kingdom",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 18,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "WB 90419",
+     "invoice_date": "2026-12-09",
+     "due_date": "2027-01-08",
+     "vendor_name": "Weserland Befestigungstechnik KG",
+     "vendor_tax_id": "DE176358420",
+     "vendor_iban": "DE13217714652497311727",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000031"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Hex bolt M10x30, 8.8, zinc plated",
+       "sku": "NW-6600",
+       "quantity": "240",
+       "unit": "ea",
+       "unit_price": "0.21",
+       "line_total": "50.40",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 2,
+       "description": "Hex bolt M10x50, 8.8, zinc plated",
+       "sku": "NW-6601",
+       "quantity": "180",
+       "unit": "ea",
+       "unit_price": "0.27",
+       "line_total": "48.60",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 3,
+       "description": "Hex nut M8, class 8",
+       "sku": "NW-6606",
+       "quantity": "700",
+       "unit": "ea",
+       "unit_price": "0.04",
+       "line_total": "28.00",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 4,
+       "description": "Hex nut M10, class 8",
+       "sku": "NW-6607",
+       "quantity": "450",
+       "unit": "ea",
+       "unit_price": "0.07",
+       "line_total": "31.50",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 5,
+       "description": "Flat washer M8",
+       "sku": "NW-6611",
+       "quantity": "700",
+       "unit": "ea",
+       "unit_price": "0.03",
+       "line_total": "21.00",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 6,
+       "description": "Flat washer M10",
+       "sku": "NW-6612",
+       "quantity": "450",
+       "unit": "ea",
+       "unit_price": "0.05",
+       "line_total": "22.50",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 7,
+       "description": "Socket head cap screw M6x20, 12.9",
+       "sku": "NW-6615",
+       "quantity": "160",
+       "unit": "ea",
+       "unit_price": "0.13",
+       "line_total": "20.80",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 8,
+       "description": "Socket head cap screw M8x25, 12.9",
+       "sku": "NW-6616",
+       "quantity": "210",
+       "unit": "ea",
+       "unit_price": "0.19",
+       "line_total": "39.90",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 9,
+       "description": "Threaded rod M20, 1 m, 8.8",
+       "sku": "NW-6621",
+       "quantity": "24",
+       "unit": "ea",
+       "unit_price": "17.35",
+       "line_total": "461.40",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 10,
+       "description": "Set screw M6x10, cup point",
+       "sku": "NW-6618",
+       "quantity": "130",
+       "unit": "ea",
+       "unit_price": "0.09",
+       "line_total": "11.70",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 11,
+       "description": "Dowel pin 8x40, hardened",
+       "sku": "NW-6619",
+       "quantity": "80",
+       "unit": "ea",
+       "unit_price": "0.41",
+       "line_total": "32.80",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 12,
+       "description": "Dowel pin 10x50, hardened",
+       "sku": "NW-6620",
+       "quantity": "45",
+       "unit": "ea",
+       "unit_price": "0.67",
+       "line_total": "30.15",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 13,
+       "description": "Lifting eye bolt M12",
+       "sku": "NW-6622",
+       "quantity": "36",
+       "unit": "ea",
+       "unit_price": "3.95",
+       "line_total": "142.20",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 14,
+       "description": "Threaded insert M10, stainless",
+       "sku": "NW-6623",
+       "quantity": "110",
+       "unit": "ea",
+       "unit_price": "1.18",
+       "line_total": "129.80",
+       "tax_rate": "19"
+      }
+     ],
+     "charges": [],
+     "net_total": "1070.75",
+     "tax_total": "203.44",
+     "gross_total": "1274.19"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "30 days net",
+    "vendor_address": "Stahlwerkring 15, 28237 Bremen, Germany",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 19,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "AR-31921",
+     "invoice_date": "2026-12-09",
+     "due_date": "2027-01-08",
+     "vendor_name": "Hallberg Antriebstechnik GmbH",
+     "vendor_tax_id": "DE811402937",
+     "vendor_iban": "DE74215533152091971829",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Spring-applied brake 24 V DC, 32 Nm",
+       "sku": "NW-6105",
+       "quantity": "6",
+       "unit": "ea",
+       "unit_price": "148.50",
+       "line_total": "891.00",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 2,
+       "description": "Timing belt HTD 1120-8M-30",
+       "sku": "NW-6104",
+       "quantity": "30",
+       "unit": "ea",
+       "unit_price": "27.80",
+       "line_total": "834.00",
+       "tax_rate": "19"
+      }
+     ],
+     "charges": [],
+     "net_total": "1725.00",
+     "tax_total": "327.75",
+     "gross_total": "2052.75"
+    },
+    "per": {},
+    "intro": "Ordered by telephone by Mr Klein. He will send you the purchase order number.",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "30 days net",
+    "vendor_address": "Lindenstrasse 48, 58095 Hagen, Germany",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 20,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "WB 90398",
+     "invoice_date": "2026-12-07",
+     "due_date": "2027-01-06",
+     "vendor_name": "Weserland Befestigungstechnik KG",
+     "vendor_tax_id": "DE176358420",
+     "vendor_iban": "DE13217714652497311727",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000018"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Wedge anchor M12x110",
+       "sku": "NW-6590",
+       "quantity": "12",
+       "unit": "box",
+       "unit_price": "88.00",
+       "line_total": "1056.00",
+       "tax_rate": "19"
+      }
+     ],
+     "charges": [],
+     "net_total": "1056.00",
+     "tax_total": "200.64",
+     "gross_total": "1256.64"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "30 days net",
+    "vendor_address": "Stahlwerkring 15, 28237 Bremen, Germany",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 21,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "PS-70341",
+     "invoice_date": "2026-12-09",
+     "due_date": "2027-01-08",
+     "vendor_name": "Pennant Seals Ltd",
+     "vendor_tax_id": "GB318447205",
+     "vendor_iban": "GB66PENN95002883306492",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000026"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Rod seal 40x50x7, polyurethane",
+       "sku": "NW-6502",
+       "quantity": "200",
+       "unit": "ea",
+       "unit_price": "6.35",
+       "line_total": "1270.00",
+       "tax_rate": "0"
+      }
+     ],
+     "charges": [],
+     "net_total": "1270.00",
+     "tax_total": "0.00",
+     "gross_total": "1270.00"
+    },
+    "per": {},
+    "intro": "CORRECTED INVOICE. The price has been reduced to the price in your order.",
+    "notes": [
+     "Export of goods from the United Kingdom, zero-rated for VAT.",
+     "Please pay the amount shown here."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "30 days net",
+    "vendor_address": "Unit 9, Canal Side Estate, Sheffield S9 2TZ, United Kingdom",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 22,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "DI-2026-1093",
+     "invoice_date": "2026-12-10",
+     "due_date": "2026-12-24",
+     "vendor_name": "Dahlmann Industrieservice GmbH",
+     "vendor_tax_id": "DE294617083",
+     "vendor_iban": "DE78216153639897442075",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000003"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Service technician, on site",
+       "sku": "NW-6401",
+       "quantity": "32",
+       "unit": "h",
+       "unit_price": "78.00",
+       "line_total": "2496.00",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 2,
+       "description": "Travel flat rate per visit",
+       "sku": "NW-6402",
+       "quantity": "3",
+       "unit": "ea",
+       "unit_price": "65.00",
+       "line_total": "195.00",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 3,
+       "description": "Laser alignment of one drive train",
+       "sku": "NW-6403",
+       "quantity": "1",
+       "unit": "ea",
+       "unit_price": "420.00",
+       "line_total": "420.00",
+       "tax_rate": "19"
+      }
+     ],
+     "charges": [],
+     "net_total": "3111.00",
+     "tax_total": "591.09",
+     "gross_total": "3702.09"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "14 days net",
+    "vendor_address": "Am Kanal 7, 45356 Essen, Germany",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 23,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "AR-31877",
+     "invoice_date": "2026-12-04",
+     "due_date": "2027-01-03",
+     "vendor_name": "Hallberg Antriebstechnik GmbH",
+     "vendor_tax_id": "DE811402937",
+     "vendor_iban": "DE74215533152091971829",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000001"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Three-phase motor 1.5 kW, 4-pole, B3",
+       "sku": "NW-6101",
+       "quantity": "8",
+       "unit": "ea",
+       "unit_price": "214.00",
+       "line_total": "1712.00",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 2,
+       "description": "Jaw coupling size 38, complete",
+       "sku": "NW-6103",
+       "quantity": "8",
+       "unit": "ea",
+       "unit_price": "62.40",
+       "line_total": "499.20",
+       "tax_rate": "19"
+      }
+     ],
+     "charges": [],
+     "net_total": "2211.20",
+     "tax_total": "420.13",
+     "gross_total": "2631.33"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "30 days net",
+    "vendor_address": "Lindenstrasse 48, 58095 Hagen, Germany",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 24,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "KF-100238",
+     "invoice_date": "2026-12-10",
+     "due_date": "2026-12-24",
+     "vendor_name": "Kranz Facility Services SE",
+     "vendor_tax_id": "DE341907726",
+     "vendor_iban": "DE36360700500418826300",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000029"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Service technician, on site",
+       "sku": "NW-6401",
+       "quantity": "16",
+       "unit": "h",
+       "unit_price": "78.00",
+       "line_total": "1248.00",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 2,
+       "description": "Laser alignment of one drive train",
+       "sku": "NW-6403",
+       "quantity": "2",
+       "unit": "ea",
+       "unit_price": "420.00",
+       "line_total": "840.00",
+       "tax_rate": "19"
+      }
+     ],
+     "charges": [],
+     "net_total": "2088.00",
+     "tax_total": "396.72",
+     "gross_total": "2484.72"
+    },
+    "per": {},
+    "intro": "Dahlmann Industrieservice GmbH was merged into Kranz Facility Services SE on 1 December 2026. All orders continue unchanged.",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "14 days net",
+    "vendor_address": "Messeplatz 1, 45131 Essen, Germany",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 25,
+   "company": "nordwerk",
+   "scan": "good",
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "PS-70579",
+     "invoice_date": "2026-12-07",
+     "due_date": "2027-01-06",
+     "vendor_name": "Pennant Seals Ltd",
+     "vendor_tax_id": "GB318447205",
+     "vendor_iban": "GB66PENN95002883306492",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000035"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Cylinder seal kit, bore 63 mm",
+       "sku": "NW-6501",
+       "quantity": "10",
+       "unit": "ea",
+       "unit_price": "84.00",
+       "line_total": "840.00",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 2,
+       "description": "Hydraulic hose 2SN DN12, 1.5 m",
+       "sku": "NW-6503",
+       "quantity": "25",
+       "unit": "ea",
+       "unit_price": "22.90",
+       "line_total": "572.50",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 3,
+       "description": "Pressure filter element, 10 micron",
+       "sku": "NW-6504",
+       "quantity": "15",
+       "unit": "ea",
+       "unit_price": "37.60",
+       "line_total": "564.00",
+       "tax_rate": "0"
+      }
+     ],
+     "charges": [],
+     "net_total": "1976.50",
+     "tax_total": "0.00",
+     "gross_total": "1976.50"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "Export of goods from the United Kingdom, zero-rated for VAT."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "30 days net",
+    "vendor_address": "Unit 9, Canal Side Estate, Sheffield S9 2TZ, United Kingdom",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 26,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "2026/5561",
+     "invoice_date": "2026-12-14",
+     "due_date": "2027-01-28",
+     "vendor_name": "Donautal Metallhandel GmbH",
+     "vendor_tax_id": "ATU58214703",
+     "vendor_iban": "AT731694342589226279",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000006"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Steel plate S235JR, 20 mm",
+       "sku": "NW-6202",
+       "quantity": "8800",
+       "unit": "kg",
+       "unit_price": "1.23",
+       "line_total": "10824.00",
+       "tax_rate": "0"
+      }
+     ],
+     "charges": [],
+     "net_total": "10824.00",
+     "tax_total": "0.00",
+     "gross_total": "10824.00"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "Intra-Community supply, exempt from VAT. The recipient accounts for the tax.",
+     "Price per kg adjusted to the monthly average for heavy plate."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "45 days net",
+    "vendor_address": "Hafenstrasse 211, 4020 Linz, Austria",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 27,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "2026/5533",
+     "invoice_date": "2026-12-08",
+     "due_date": "2027-01-22",
+     "vendor_name": "Donautal Metallhandel GmbH",
+     "vendor_tax_id": "ATU58214703",
+     "vendor_iban": "AT731694342589226279",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000008"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Precision steel tube E355, 50x5",
+       "sku": "NW-6204",
+       "quantity": "600",
+       "unit": "m",
+       "unit_price": "14.80",
+       "line_total": "8880.00",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 2,
+       "description": "Freight and crane unloading, flat rate",
+       "sku": "NW-6290",
+       "quantity": "1",
+       "unit": "lot",
+       "unit_price": "240.00",
+       "line_total": "240.00",
+       "tax_rate": "0"
+      }
+     ],
+     "charges": [],
+     "net_total": "9120.00",
+     "tax_total": "0.00",
+     "gross_total": "9120.00"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "Intra-Community supply, exempt from VAT. The recipient accounts for the tax."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "45 days net",
+    "vendor_address": "Hafenstrasse 211, 4020 Linz, Austria",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 28,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "WB 90455",
+     "invoice_date": "2026-12-14",
+     "due_date": "2027-01-13",
+     "vendor_name": "Weserland Befestigungstechnik KG",
+     "vendor_tax_id": "DE176358420",
+     "vendor_iban": "DE13217714652497311727",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000013"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Hex bolt M10x30, 8.8, zinc plated",
+       "sku": "NW-6600",
+       "quantity": "350",
+       "unit": "ea",
+       "unit_price": "0.21",
+       "line_total": "73.50",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 2,
+       "description": "Hex bolt M10x50, 8.8, zinc plated",
+       "sku": "NW-6601",
+       "quantity": "410",
+       "unit": "ea",
+       "unit_price": "0.27",
+       "line_total": "110.70",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 3,
+       "description": "Hex bolt M12x60, 10.9",
+       "sku": "NW-6602",
+       "quantity": "130",
+       "unit": "ea",
+       "unit_price": "0.48",
+       "line_total": "62.40",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 4,
+       "description": "Hex bolt M12x80, 10.9",
+       "sku": "NW-6603",
+       "quantity": "90",
+       "unit": "ea",
+       "unit_price": "0.59",
+       "line_total": "53.10",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 5,
+       "description": "Hex bolt M16x90, 10.9",
+       "sku": "NW-6604",
+       "quantity": "45",
+       "unit": "ea",
+       "unit_price": "1.34",
+       "line_total": "60.30",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 6,
+       "description": "Hex bolt M20x100, 10.9",
+       "sku": "NW-6605",
+       "quantity": "22",
+       "unit": "ea",
+       "unit_price": "2.86",
+       "line_total": "62.92",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 7,
+       "description": "Hex nut M8, class 8",
+       "sku": "NW-6606",
+       "quantity": "1550",
+       "unit": "ea",
+       "unit_price": "0.04",
+       "line_total": "62.00",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 8,
+       "description": "Hex nut M10, class 8",
+       "sku": "NW-6607",
+       "quantity": "830",
+       "unit": "ea",
+       "unit_price": "0.07",
+       "line_total": "58.10",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 9,
+       "description": "Hex nut M12, class 10",
+       "sku": "NW-6608",
+       "quantity": "440",
+       "unit": "ea",
+       "unit_price": "0.12",
+       "line_total": "52.80",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 10,
+       "description": "Hex nut M16, class 10",
+       "sku": "NW-6609",
+       "quantity": "170",
+       "unit": "ea",
+       "unit_price": "0.29",
+       "line_total": "49.30",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 11,
+       "description": "Hex nut M20, class 10",
+       "sku": "NW-6610",
+       "quantity": "95",
+       "unit": "ea",
+       "unit_price": "0.53",
+       "line_total": "50.35",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 12,
+       "description": "Flat washer M8",
+       "sku": "NW-6611",
+       "quantity": "2300",
+       "unit": "ea",
+       "unit_price": "0.03",
+       "line_total": "69.00",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 13,
+       "description": "Flat washer M10",
+       "sku": "NW-6612",
+       "quantity": "990",
+       "unit": "ea",
+       "unit_price": "0.05",
+       "line_total": "49.50",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 14,
+       "description": "Flat washer M12",
+       "sku": "NW-6613",
+       "quantity": "370",
+       "unit": "ea",
+       "unit_price": "0.08",
+       "line_total": "29.60",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 15,
+       "description": "Flat washer M16",
+       "sku": "NW-6614",
+       "quantity": "210",
+       "unit": "ea",
+       "unit_price": "0.15",
+       "line_total": "31.50",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 16,
+       "description": "Socket head cap screw M6x20, 12.9",
+       "sku": "NW-6615",
+       "quantity": "650",
+       "unit": "ea",
+       "unit_price": "0.13",
+       "line_total": "84.50",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 17,
+       "description": "Socket head cap screw M8x25, 12.9",
+       "sku": "NW-6616",
+       "quantity": "330",
+       "unit": "ea",
+       "unit_price": "0.19",
+       "line_total": "62.70",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 18,
+       "description": "Socket head cap screw M10x35, 12.9",
+       "sku": "NW-6617",
+       "quantity": "175",
+       "unit": "ea",
+       "unit_price": "0.36",
+       "line_total": "63.00",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 19,
+       "description": "Set screw M6x10, cup point",
+       "sku": "NW-6618",
+       "quantity": "290",
+       "unit": "ea",
+       "unit_price": "0.09",
+       "line_total": "26.10",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 20,
+       "description": "Dowel pin 8x40, hardened",
+       "sku": "NW-6619",
+       "quantity": "115",
+       "unit": "ea",
+       "unit_price": "0.41",
+       "line_total": "47.15",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 21,
+       "description": "Dowel pin 10x50, hardened",
+       "sku": "NW-6620",
+       "quantity": "70",
+       "unit": "ea",
+       "unit_price": "0.67",
+       "line_total": "46.90",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 22,
+       "description": "Threaded rod M20, 1 m, 8.8",
+       "sku": "NW-6621",
+       "quantity": "6",
+       "unit": "ea",
+       "unit_price": "17.35",
+       "line_total": "104.10",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 23,
+       "description": "Lifting eye bolt M12",
+       "sku": "NW-6622",
+       "quantity": "14",
+       "unit": "ea",
+       "unit_price": "3.95",
+       "line_total": "55.30",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 24,
+       "description": "Threaded insert M10, stainless",
+       "sku": "NW-6623",
+       "quantity": "85",
+       "unit": "ea",
+       "unit_price": "1.18",
+       "line_total": "100.30",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 25,
+       "description": "Fastener handbook 2026, printed book",
+       "sku": "NW-6596",
+       "quantity": "3",
+       "unit": "ea",
+       "unit_price": "34.00",
+       "line_total": "102.00",
+       "tax_rate": "7"
+      }
+     ],
+     "charges": [],
+     "net_total": "1567.12",
+     "tax_total": "285.54",
+     "gross_total": "1852.66"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "VAT is calculated and rounded for each line."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "30 days net",
+    "vendor_address": "Stahlwerkring 15, 28237 Bremen, Germany",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 29,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "SB-26-4731",
+     "invoice_date": "2026-12-11",
+     "due_date": "2027-02-09",
+     "vendor_name": "Slevarna Blansko s.r.o.",
+     "vendor_tax_id": "CZ46981355",
+     "vendor_iban": "CZ3916102601406455198333",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000022",
+      "4600000023"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Bearing housing, cast iron GJL-250",
+       "sku": "NW-6301",
+       "quantity": "25",
+       "unit": "ea",
+       "unit_price": "46.20",
+       "line_total": "1155.00",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 2,
+       "description": "Inspection cover, cast iron",
+       "sku": "NW-6304",
+       "quantity": "25",
+       "unit": "ea",
+       "unit_price": "12.90",
+       "line_total": "322.50",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 3,
+       "description": "Gear case lower half, raw casting",
+       "sku": "NW-6303",
+       "quantity": "6",
+       "unit": "ea",
+       "unit_price": "187.00",
+       "line_total": "1122.00",
+       "tax_rate": "0"
+      }
+     ],
+     "charges": [],
+     "net_total": "2599.50",
+     "tax_total": "0.00",
+     "gross_total": "2599.50"
+    },
+    "per": {},
+    "intro": "Collective invoice for two purchase orders.",
+    "notes": [
+     "Intra-Community supply, exempt from VAT. The recipient accounts for the tax."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "60 days net",
+    "vendor_address": "Svitavska 1840, 678 01 Blansko, Czech Republic",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 30,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "2026/5526",
+     "invoice_date": "2026-12-07",
+     "due_date": "2027-01-21",
+     "vendor_name": "Donautal Metallhandel GmbH",
+     "vendor_tax_id": "ATU58214703",
+     "vendor_iban": "AT731694342589226279",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000032"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Round bar S355J2, 80 mm",
+       "sku": "NW-6201",
+       "quantity": "1500",
+       "unit": "kg",
+       "unit_price": "1.42",
+       "line_total": "2130.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 2,
+       "description": "Steel plate S235JR, 20 mm",
+       "sku": "NW-6202",
+       "quantity": "1200",
+       "unit": "kg",
+       "unit_price": "1.18",
+       "line_total": "1416.00",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [],
+     "net_total": "3546.00",
+     "tax_total": "709.20",
+     "gross_total": "4255.20"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "45 days net",
+    "vendor_address": "Hafenstrasse 211, 4020 Linz, Austria",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 31,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "2026/5518",
+     "invoice_date": "2026-12-07",
+     "due_date": "2027-01-21",
+     "vendor_name": "Donautal Metallhandel GmbH",
+     "vendor_tax_id": "ATU58214703",
+     "vendor_iban": "AT731694342589226279",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000002"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Round bar S355J2, 80 mm",
+       "sku": "NW-6201",
+       "quantity": "3940",
+       "unit": "kg",
+       "unit_price": "1.42",
+       "line_total": "5594.80",
+       "tax_rate": "0"
+      }
+     ],
+     "charges": [],
+     "net_total": "5594.80",
+     "tax_total": "0.00",
+     "gross_total": "5594.80"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "Intra-Community supply, exempt from VAT. The recipient accounts for the tax."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "45 days net",
+    "vendor_address": "Hafenstrasse 211, 4020 Linz, Austria",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 32,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "credit_note",
+     "invoice_number": "SB-26-9014",
+     "invoice_date": "2026-12-08",
+     "vendor_name": "Slevarna Blansko s.r.o.",
+     "vendor_tax_id": "CZ46981355",
+     "vendor_iban": "CZ3916102601406455198333",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000033"
+     ],
+     "referenced_invoice": "SB-26-4410",
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Inspection cover, cast iron",
+       "sku": "NW-6304",
+       "quantity": "30",
+       "unit": "ea",
+       "unit_price": "12.90",
+       "line_total": "387.00",
+       "tax_rate": "0"
+      }
+     ],
+     "charges": [],
+     "net_total": "387.00",
+     "tax_total": "0.00",
+     "gross_total": "387.00"
+    },
+    "per": {},
+    "intro": "Credit for 30 returned covers with casting defects.",
+    "notes": [
+     "Intra-Community supply, exempt from VAT. The recipient accounts for the tax."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "Svitavska 1840, 678 01 Blansko, Czech Republic",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 33,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "PS-70588",
+     "invoice_date": "2026-12-11",
+     "due_date": "2027-01-10",
+     "vendor_name": "Pennant Seals Ltd",
+     "vendor_tax_id": "GB318447205",
+     "vendor_iban": "GB66PENN95002883306492",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000012"
+     ],
+     "currency": "USD",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Cylinder seal kit, bore 63 mm",
+       "sku": "NW-6501",
+       "quantity": "24",
+       "unit": "ea",
+       "unit_price": "84.00",
+       "line_total": "2016.00",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 2,
+       "description": "Hydraulic hose 2SN DN12, 1.5 m",
+       "sku": "NW-6503",
+       "quantity": "60",
+       "unit": "ea",
+       "unit_price": "22.90",
+       "line_total": "1374.00",
+       "tax_rate": "0"
+      }
+     ],
+     "charges": [],
+     "net_total": "3390.00",
+     "tax_total": "0.00",
+     "gross_total": "3390.00"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "Export of goods from the United Kingdom, zero-rated for VAT."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "30 days net",
+    "vendor_address": "Unit 9, Canal Side Estate, Sheffield S9 2TZ, United Kingdom",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 34,
+   "company": "nordwerk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "WB 90412",
+     "invoice_date": "2026-12-08",
+     "due_date": "2027-01-07",
+     "vendor_name": "Weserland Befestigungstechnik KG",
+     "vendor_tax_id": "DE176358420",
+     "vendor_iban": "DE13217714652497311727",
+     "buyer_name": "Nordwerk Maschinenbau GmbH",
+     "po_numbers": [
+      "4600000007"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Hex bolt M8x40, 8.8, zinc plated",
+       "sku": "NW-1001",
+       "quantity": "60",
+       "unit": "box",
+       "unit_price": "14.20",
+       "line_total": "852.00",
+       "tax_rate": "19"
+      },
+      {
+       "line_no": 2,
+       "description": "Flat washer M8",
+       "sku": "NW-6611",
+       "quantity": "4000",
+       "unit": "ea",
+       "unit_price": "0.03",
+       "line_total": "120.00",
+       "tax_rate": "19"
+      }
+     ],
+     "charges": [
+      {
+       "description": "Freight",
+       "amount": "12.40"
+      },
+      {
+       "description": "Packaging",
+       "amount": "6.80"
+      }
+     ],
+     "net_total": "991.20",
+     "tax_total": "188.33",
+     "gross_total": "1179.53"
+    },
+    "per": {
+     "2": 100
+    },
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "30 days net",
+    "vendor_address": "Stahlwerkring 15, 28237 Bremen, Germany",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 35,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "credit_note",
+     "invoice_number": "HG-C0917",
+     "invoice_date": "2026-12-05",
+     "vendor_name": "Harrowgate Office Supply Co. Ltd",
+     "vendor_tax_id": "GB371092584",
+     "vendor_iban": "GB84HARR19185857779549",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [
+      "BD-0013"
+     ],
+     "referenced_invoice": "HG-88021",
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Task chair, mesh back",
+       "sku": "BD-OF-06",
+       "quantity": "4",
+       "unit": "ea",
+       "unit_price": "189.00",
+       "line_total": "756.00",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [],
+     "net_total": "756.00",
+     "tax_total": "151.20",
+     "gross_total": "907.20"
+    },
+    "per": {},
+    "intro": "Credit for four chairs returned because of a faulty gas spring.",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 36,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "HG-88226",
+     "invoice_date": "2026-12-12",
+     "due_date": "2027-01-11",
+     "vendor_name": "Harrowgate Office Supply Co. Ltd",
+     "vendor_tax_id": "GB371092584",
+     "vendor_iban": "GB84HARR19185857779549",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [
+      "BD-0029"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Task chair, mesh back",
+       "sku": "BD-OF-06",
+       "quantity": "2",
+       "unit": "ea",
+       "unit_price": "189.00",
+       "line_total": "378.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 2,
+       "description": "LED desk lamp",
+       "sku": "BD-OF-08",
+       "quantity": "6",
+       "unit": "ea",
+       "unit_price": "36.50",
+       "line_total": "219.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 3,
+       "description": "Whiteboard 120 x 90 cm",
+       "sku": "BD-OF-09",
+       "quantity": "1",
+       "unit": "ea",
+       "unit_price": "118.00",
+       "line_total": "118.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 4,
+       "description": "Copy paper A4 80 g, 500 sheets",
+       "sku": "BD-OF-01",
+       "quantity": "25",
+       "unit": "ream",
+       "unit_price": "4.10",
+       "line_total": "102.50",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 5,
+       "description": "Lever arch file A4, black",
+       "sku": "BD-OF-02",
+       "quantity": "40",
+       "unit": "ea",
+       "unit_price": "2.35",
+       "line_total": "94.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 6,
+       "description": "Whiteboard markers, set of 4",
+       "sku": "BD-OF-03",
+       "quantity": "15",
+       "unit": "set",
+       "unit_price": "3.80",
+       "line_total": "57.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 7,
+       "description": "Notebook A5, ruled",
+       "sku": "BD-OF-04",
+       "quantity": "60",
+       "unit": "ea",
+       "unit_price": "1.95",
+       "line_total": "117.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 8,
+       "description": "Desk stapler, metal",
+       "sku": "BD-OF-05",
+       "quantity": "4",
+       "unit": "ea",
+       "unit_price": "8.40",
+       "line_total": "33.60",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 9,
+       "description": "Desk organiser, 5 trays",
+       "sku": "BD-OF-10",
+       "quantity": "12",
+       "unit": "ea",
+       "unit_price": "14.20",
+       "line_total": "170.40",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [],
+     "net_total": "1829.50",
+     "tax_total": "365.90",
+     "gross_total": "2195.40"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 37,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "TQ-25-0398",
+     "invoice_date": "2025-11-27",
+     "due_date": "2025-12-27",
+     "vendor_name": "Thornbury Quill Consulting Ltd",
+     "vendor_tax_id": "GB284719355",
+     "vendor_iban": "GB55THOR22487476306528",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [
+      "BD-0030"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Process workshop, one day, up to 12 people",
+       "sku": "BD-CS-03",
+       "quantity": "1",
+       "unit": "ea",
+       "unit_price": "1450.00",
+       "line_total": "1450.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 2,
+       "description": "Business analyst",
+       "sku": "BD-CS-02",
+       "quantity": "4",
+       "unit": "day",
+       "unit_price": "560.00",
+       "line_total": "2240.00",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [],
+     "net_total": "3690.00",
+     "tax_total": "738.00",
+     "gross_total": "4428.00"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 38,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "CV5583",
+     "invoice_date": "2026-12-03",
+     "due_date": "2027-01-02",
+     "vendor_name": "Calder Voss Interim Ltd",
+     "vendor_tax_id": "GB317640982",
+     "vendor_iban": "GB31CALD14888103843581",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [
+      "BD-0008"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Interim finance analyst",
+       "sku": "BD-CS-13",
+       "quantity": "96",
+       "unit": "hour",
+       "unit_price": "74.00",
+       "line_total": "7104.00",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [],
+     "net_total": "7104.00",
+     "tax_total": "1420.80",
+     "gross_total": "8524.80"
+    },
+    "per": {},
+    "intro": "Cover for maternity leave, November 2026.",
+    "notes": [
+     "BEWARE OF FRAUD: criminals send e-mails about changed bank details. Our bank account has not changed.",
+     "If you are ever asked to pay to another account, do not pay and call your usual contact at our office."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 39,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "7731-11",
+     "invoice_date": "2026-12-02",
+     "due_date": "2026-12-16",
+     "vendor_name": "Wexcombe Power & Water Ltd",
+     "vendor_tax_id": "GB198273640",
+     "vendor_iban": "GB40WEXC14514273481796",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Electricity, all units",
+       "quantity": "6214",
+       "unit": "kWh",
+       "unit_price": "0.2475",
+       "line_total": "1537.97",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 2,
+       "description": "Standing charge, electricity",
+       "quantity": "30",
+       "unit": "day",
+       "unit_price": "0.92",
+       "line_total": "27.60",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 3,
+       "description": "Climate change levy",
+       "quantity": "6214",
+       "unit": "kWh",
+       "unit_price": "0.00801",
+       "line_total": "49.77",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [],
+     "net_total": "1615.34",
+     "tax_total": "323.07",
+     "gross_total": "1938.41"
+    },
+    "per": {},
+    "intro": "Electricity account 7731, supply period 1 to 30 November 2026. Meter reading: actual.",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 40,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "TQ-26-0427",
+     "invoice_date": "2026-12-12",
+     "due_date": "2027-01-11",
+     "vendor_name": "Thornbury Quill Consulting Ltd",
+     "vendor_tax_id": "GB284719355",
+     "vendor_iban": "GB55THOR22487476306528",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [
+      "BD-0021"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Business analyst",
+       "sku": "BD-CS-02",
+       "quantity": "8",
+       "unit": "day",
+       "unit_price": "560.00",
+       "line_total": "4480.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 2,
+       "description": "Laptop 14 inch, 32 GB RAM",
+       "sku": "BD-HW-07",
+       "quantity": "3",
+       "unit": "ea",
+       "unit_price": "1140.00",
+       "line_total": "3420.00",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [],
+     "net_total": "7900.00",
+     "tax_total": "1580.00",
+     "gross_total": "9480.00"
+    },
+    "per": {},
+    "intro": "Warehouse study: team and equipment.",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 41,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "PM/1216",
+     "invoice_date": "2026-12-12",
+     "due_date": "2027-01-11",
+     "vendor_name": "Pindle & Marrow Design LLP",
+     "vendor_tax_id": "GB256803471",
+     "vendor_iban": "GB06PIND15012370546805",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [
+      "BD-0026"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Storyboard for explainer film",
+       "sku": "BD-DS-08",
+       "quantity": "3",
+       "unit": "ea",
+       "unit_price": "680.00",
+       "line_total": "2040.00",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [],
+     "net_total": "2040.00",
+     "tax_total": "408.00",
+     "gross_total": "2448.00"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "Our receivables are assigned to Norrland Receivables. Only payment to GB33NRFB20415539027716 settles this invoice.",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 42,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "CV5604",
+     "invoice_date": "2026-12-12",
+     "due_date": "2027-01-11",
+     "vendor_name": "Calder Voss Interim Ltd",
+     "vendor_tax_id": "GB317640982",
+     "vendor_iban": "GB31CALD14888103843581",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [
+      "BD-0016"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Interim service desk technician",
+       "sku": "BD-CS-11",
+       "quantity": "28",
+       "unit": "hour",
+       "unit_price": "62.50",
+       "line_total": "1750.00",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [],
+     "net_total": "1750.00",
+     "tax_total": "350.00",
+     "gross_total": "2100.00"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "Hours left on your order before this invoice: 28. The order is now complete."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 43,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "HW-00027",
+     "invoice_date": "2026-12-08",
+     "due_date": "2027-01-07",
+     "vendor_name": "Harrowgate Workplace Ltd",
+     "vendor_tax_id": "GB455218703",
+     "vendor_iban": "GB84HARR19185857779549",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [
+      "BD-0032"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Copy paper A4 80 g, 500 sheets",
+       "sku": "BD-OF-01",
+       "quantity": "30",
+       "unit": "ream",
+       "unit_price": "4.10",
+       "line_total": "123.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 2,
+       "description": "Desk organiser, 5 trays",
+       "sku": "BD-OF-10",
+       "quantity": "10",
+       "unit": "ea",
+       "unit_price": "14.20",
+       "line_total": "142.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 3,
+       "description": "LED desk lamp",
+       "sku": "BD-OF-08",
+       "quantity": "4",
+       "unit": "ea",
+       "unit_price": "36.50",
+       "line_total": "146.00",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [],
+     "net_total": "411.00",
+     "tax_total": "82.20",
+     "gross_total": "493.20"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "We took over the business of Harrowgate Office Supply Co. Ltd on 1 December 2026.",
+     "Your contacts, your prices and our bank account stay the same."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 44,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "TQ-26-0412",
+     "invoice_date": "2026-12-09",
+     "due_date": "2027-01-08",
+     "vendor_name": "Thornbury Quill Consulting Ltd",
+     "vendor_tax_id": "GB284719355",
+     "vendor_iban": "GB55THOR22487476306528",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [
+      "BD-0001"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Business analyst",
+       "sku": "BD-CS-02",
+       "quantity": "10",
+       "unit": "day",
+       "unit_price": "560.00",
+       "line_total": "5600.00",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [],
+     "net_total": "5600.00",
+     "tax_total": "1120.00",
+     "gross_total": "6720.00"
+    },
+    "per": {},
+    "intro": "Business analysis for the customer portal, 16 to 27 November 2026.",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "30 days net",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 45,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "LF-20858",
+     "invoice_date": "2026-12-09",
+     "due_date": "2027-01-08",
+     "vendor_name": "Lumenforge Software Ltd",
+     "vendor_tax_id": "GB402958116",
+     "vendor_iban": "GB13LUME14172128188253",
+     "buyer_name": "Brightdesk Studios Ltd",
+     "po_numbers": [
+      "BD-0024"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "TaskLoom team licence, 12 months, per user",
+       "sku": "BD-SW-01",
+       "quantity": "20",
+       "unit": "ea",
+       "unit_price": "84.00",
+       "line_total": "1680.00",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [],
+     "net_total": "1680.00",
+     "tax_total": "336.00",
+     "gross_total": "2016.00"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 46,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "PM/1210",
+     "invoice_date": "2026-12-10",
+     "due_date": "2027-01-09",
+     "vendor_name": "Pindle & Marrow Design LLP",
+     "vendor_tax_id": "GB256803471",
+     "vendor_iban": "GB06PIND15012370546805",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [
+      "BD-0018"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Product photo shoot incl. editing",
+       "sku": "BD-DS-07",
+       "quantity": "2",
+       "unit": "day",
+       "unit_price": "1250.00",
+       "line_total": "2500.00",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [
+      {
+       "description": "Travel and hotel, photographer",
+       "amount": "286.40"
+      }
+     ],
+     "net_total": "2786.40",
+     "tax_total": "557.28",
+     "gross_total": "3343.68"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "Travel at cost, as discussed by phone with your marketing team. Receipts available."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 47,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "PM/1219",
+     "invoice_date": "2026-12-13",
+     "due_date": "2027-01-12",
+     "vendor_name": "Pindle & Marrow Design LLP",
+     "vendor_tax_id": "GB256803471",
+     "vendor_iban": "GB06PIND15012370546805",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [
+      "BD-0028"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Icon set, 24 icons",
+       "sku": "BD-DS-02",
+       "quantity": "6",
+       "unit": "ea",
+       "unit_price": "240.00",
+       "line_total": "1440.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 2,
+       "description": "Brand style guide",
+       "sku": "BD-DS-03",
+       "quantity": "1",
+       "unit": "ea",
+       "unit_price": "1860.00",
+       "line_total": "1860.00",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [
+      {
+       "description": "Loyalty discount 10%",
+       "amount": "-330.00"
+      }
+     ],
+     "net_total": "2970.00",
+     "tax_total": "660.00",
+     "gross_total": "3630.00"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 48,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "LF-20846",
+     "invoice_date": "2026-12-04",
+     "due_date": "2027-01-03",
+     "vendor_name": "Lumenforge Software Ltd",
+     "vendor_tax_id": "GB402958116",
+     "vendor_iban": "GB13LUME14172128188253",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [
+      "BD-0003"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "TaskLoom team licence, 12 months, per user",
+       "sku": "BD-SW-01",
+       "quantity": "12",
+       "unit": "ea",
+       "unit_price": "84.00",
+       "line_total": "1008.00",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [],
+     "net_total": "1008.00",
+     "tax_total": "201.60",
+     "gross_total": "1209.60"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 49,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "CV5574",
+     "invoice_date": "2026-11-20",
+     "due_date": "2026-12-20",
+     "vendor_name": "Calder Voss Interim Ltd",
+     "vendor_tax_id": "GB317640982",
+     "vendor_iban": "GB31CALD14888103843581",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [
+      "BD-0033"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Interim finance analyst",
+       "sku": "BD-CS-13",
+       "quantity": "64",
+       "unit": "hour",
+       "unit_price": "74.00",
+       "line_total": "4736.00",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [],
+     "net_total": "4736.00",
+     "tax_total": "947.20",
+     "gross_total": "5683.20"
+    },
+    "per": {},
+    "intro": "Support for the quarterly closing, 2 to 13 November 2026.",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 50,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "HG-88140",
+     "invoice_date": "2026-12-01",
+     "due_date": "2026-12-31",
+     "vendor_name": "Harrowgate Office Supply Co. Ltd",
+     "vendor_tax_id": "GB371092584",
+     "vendor_iban": "GB84HARR19185857779549",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [
+      "BD-0002"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Copy paper A4 80 g, 500 sheets",
+       "sku": "HG4107",
+       "quantity": "40",
+       "unit": "ream",
+       "unit_price": "4.10",
+       "line_total": "164.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 2,
+       "description": "Lever arch file A4, black",
+       "sku": "HG4114",
+       "quantity": "30",
+       "unit": "ea",
+       "unit_price": "2.35",
+       "line_total": "70.50",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 3,
+       "description": "Whiteboard markers, set of 4",
+       "sku": "HG4121",
+       "quantity": "12",
+       "unit": "set",
+       "unit_price": "3.80",
+       "line_total": "45.60",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 4,
+       "description": "Notebook A5, ruled",
+       "sku": "HG4128",
+       "quantity": "50",
+       "unit": "ea",
+       "unit_price": "1.95",
+       "line_total": "97.50",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 5,
+       "description": "Desk stapler, metal",
+       "sku": "HG4135",
+       "quantity": "5",
+       "unit": "ea",
+       "unit_price": "8.40",
+       "line_total": "42.00",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [],
+     "net_total": "419.60",
+     "tax_total": "83.92",
+     "gross_total": "503.52"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "30 days net",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 51,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "PM/1207",
+     "invoice_date": "2026-12-09",
+     "due_date": "2027-01-08",
+     "vendor_name": "Studio Pindle",
+     "vendor_tax_id": "GB256803471",
+     "vendor_iban": "GB06PIND15012370546805",
+     "buyer_name": "Brightdesk Limited",
+     "po_numbers": [
+      "BD-0010"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Editorial illustration",
+       "quantity": "14",
+       "unit": "ea",
+       "unit_price": "145.00",
+       "line_total": "2030.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 2,
+       "description": "Animated logo clip, 12 seconds",
+       "quantity": "1",
+       "unit": "ea",
+       "unit_price": "1120.00",
+       "line_total": "1120.00",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [],
+     "net_total": "3150.00",
+     "tax_total": "630.00",
+     "gross_total": "3780.00"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "Studio Pindle is a trading name of Pindle & Marrow Design LLP.",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 52,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "TQ-26-0420",
+     "invoice_date": "2026-12-09",
+     "due_date": "2027-01-08",
+     "vendor_name": "Thornbury Quill Consulting Ltd",
+     "vendor_tax_id": "GB284719355",
+     "vendor_iban": "GB55THOR22487476306528",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [
+      "BD-0015"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Senior consultant",
+       "sku": "BD-CS-01",
+       "quantity": "13",
+       "unit": "day",
+       "unit_price": "920.00",
+       "line_total": "11960.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 2,
+       "description": "Business analyst",
+       "sku": "BD-CS-02",
+       "quantity": "7",
+       "unit": "day",
+       "unit_price": "560.00",
+       "line_total": "3920.00",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [],
+     "net_total": "15880.00",
+     "tax_total": "3176.00",
+     "gross_total": "19056.00"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "Order value GBP 20,400.00, billed with this invoice GBP 15,880.00."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 53,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "HG-88197",
+     "invoice_date": "2026-12-06",
+     "due_date": "2027-01-05",
+     "vendor_name": "Harrowgate Office Supply Co. Ltd",
+     "vendor_tax_id": "GB371092584",
+     "vendor_iban": "GB84HARR19185857779549",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [
+      "BD-0009"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Task chair, mesh back",
+       "sku": "BD-OF-06",
+       "quantity": "6",
+       "unit": "ea",
+       "unit_price": "189.00",
+       "line_total": "1134.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 2,
+       "description": "Height-adjustable desk 140 cm",
+       "sku": "BD-OF-07",
+       "quantity": "4",
+       "unit": "ea",
+       "unit_price": "342.00",
+       "line_total": "1368.00",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [
+      {
+       "description": "Delivery and carry-in",
+       "amount": "65.00"
+      }
+     ],
+     "net_total": "2567.00",
+     "tax_total": "513.40",
+     "gross_total": "3080.40"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 54,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "HG-88221",
+     "invoice_date": "2026-12-10",
+     "due_date": "2027-01-09",
+     "vendor_name": "Harrowgate Office Supply Co. Ltd",
+     "vendor_tax_id": "GB371092584",
+     "vendor_iban": "GB54HARR19185857797549",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [
+      "BD-0025"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Task chair, mesh back",
+       "sku": "BD-OF-06",
+       "quantity": "5",
+       "unit": "ea",
+       "unit_price": "189.00",
+       "line_total": "945.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 2,
+       "description": "LED desk lamp",
+       "sku": "BD-OF-08",
+       "quantity": "8",
+       "unit": "ea",
+       "unit_price": "36.50",
+       "line_total": "292.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 3,
+       "description": "Whiteboard 120 x 90 cm",
+       "sku": "BD-OF-09",
+       "quantity": "2",
+       "unit": "ea",
+       "unit_price": "118.00",
+       "line_total": "236.00",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [],
+     "net_total": "1473.00",
+     "tax_total": "294.60",
+     "gross_total": "1767.60"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 55,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "PM/1204",
+     "invoice_date": "2026-12-07",
+     "due_date": "2027-01-06",
+     "vendor_name": "Pindle & Marrow Design LLP",
+     "vendor_tax_id": "GB256803471",
+     "vendor_iban": "GB06PIND15012370546805",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [
+      "BD-0004"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Web page template",
+       "sku": "BD-DS-01",
+       "quantity": "2",
+       "unit": "ea",
+       "unit_price": "950.00",
+       "line_total": "1900.00",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [],
+     "net_total": "1900.00",
+     "tax_total": "380.00",
+     "gross_total": "2280.00"
+    },
+    "per": {},
+    "intro": "Templates 2 and 3 of 4: product page and contact page.",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 56,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "KB-2026-3307",
+     "invoice_date": "2026-12-06",
+     "due_date": "2027-01-05",
+     "vendor_name": "Kestrelbyte Systems DAC",
+     "vendor_tax_id": "IE3482716KH",
+     "vendor_iban": "IE94KEST16227225929920",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [
+      "BD-0007"
+     ],
+     "currency": "USD",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Kestrelbyte Vault, 12 months, per user",
+       "sku": "BD-SW-10",
+       "quantity": "120",
+       "unit": "ea",
+       "unit_price": "49.50",
+       "line_total": "5940.00",
+       "tax_rate": "0"
+      }
+     ],
+     "charges": [],
+     "net_total": "5940.00",
+     "tax_total": "0.00",
+     "gross_total": "5940.00"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "VAT 0%: reverse charge, the customer accounts for the VAT."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 57,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "HG-88215",
+     "invoice_date": "2026-12-10",
+     "due_date": "2027-01-09",
+     "vendor_name": "Harrowgate Office Supply Co. Ltd",
+     "vendor_tax_id": "GB371092584",
+     "vendor_iban": "GB84HARR19185857779549",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [
+      "BD-0011"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Ballpoint pens, blue, pack of 20",
+       "sku": "HG4184",
+       "quantity": "8",
+       "unit": "pack",
+       "unit_price": "5.60",
+       "line_total": "44.80",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 2,
+       "description": "Pencils HB, pack of 12",
+       "sku": "HG4191",
+       "quantity": "10",
+       "unit": "pack",
+       "unit_price": "2.90",
+       "line_total": "29.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 3,
+       "description": "Highlighters, assorted, set of 6",
+       "sku": "HG4198",
+       "quantity": "12",
+       "unit": "set",
+       "unit_price": "4.25",
+       "line_total": "51.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 4,
+       "description": "Dividers A4, 10 parts",
+       "sku": "HG4212",
+       "quantity": "40",
+       "unit": "set",
+       "unit_price": "1.15",
+       "line_total": "46.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 5,
+       "description": "Punched pockets A4, pack of 100",
+       "sku": "HG4219",
+       "quantity": "15",
+       "unit": "pack",
+       "unit_price": "3.45",
+       "line_total": "51.75",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 6,
+       "description": "Envelopes C4, pack of 250",
+       "sku": "HG4226",
+       "quantity": "3",
+       "unit": "pack",
+       "unit_price": "18.90",
+       "line_total": "56.70",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 7,
+       "description": "Address labels, 100 sheets",
+       "sku": "HG4233",
+       "quantity": "4",
+       "unit": "pack",
+       "unit_price": "12.75",
+       "line_total": "51.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 8,
+       "description": "Adhesive tape 19 mm x 33 m",
+       "sku": "HG4240",
+       "quantity": "24",
+       "unit": "roll",
+       "unit_price": "0.85",
+       "line_total": "20.40",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 9,
+       "description": "Tape dispenser",
+       "sku": "HG4247",
+       "quantity": "6",
+       "unit": "ea",
+       "unit_price": "4.60",
+       "line_total": "27.60",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 10,
+       "description": "Scissors 21 cm",
+       "sku": "HG4254",
+       "quantity": "9",
+       "unit": "ea",
+       "unit_price": "3.20",
+       "line_total": "28.80",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 11,
+       "description": "Sticky notes 76 x 76 mm, pack of 12",
+       "sku": "HG4261",
+       "quantity": "7",
+       "unit": "pack",
+       "unit_price": "6.70",
+       "line_total": "46.90",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 12,
+       "description": "Paper clips 32 mm, pack of 1,000",
+       "sku": "HG4268",
+       "quantity": "5",
+       "unit": "pack",
+       "unit_price": "2.15",
+       "line_total": "10.75",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 13,
+       "description": "Flip chart pad, 50 sheets",
+       "sku": "HG4310",
+       "quantity": "6",
+       "unit": "ea",
+       "unit_price": "8.95",
+       "line_total": "53.70",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 14,
+       "description": "Book: Plain Words for Busy Offices",
+       "sku": "HG4317",
+       "quantity": "6",
+       "unit": "ea",
+       "unit_price": "12.99",
+       "line_total": "77.94",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 15,
+       "description": "Book: Meetings That End on Time",
+       "sku": "HG4324",
+       "quantity": "4",
+       "unit": "ea",
+       "unit_price": "14.50",
+       "line_total": "58.00",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 16,
+       "description": "Book: Reading Charts Without Fear",
+       "sku": "HG4331",
+       "quantity": "3",
+       "unit": "ea",
+       "unit_price": "21.95",
+       "line_total": "65.85",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 17,
+       "description": "Book: Employment Rules Handbook 2026",
+       "sku": "HG4338",
+       "quantity": "2",
+       "unit": "ea",
+       "unit_price": "38.00",
+       "line_total": "76.00",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 18,
+       "description": "Book: First Aid at the Workplace",
+       "sku": "HG4345",
+       "quantity": "5",
+       "unit": "ea",
+       "unit_price": "9.75",
+       "line_total": "48.75",
+       "tax_rate": "0"
+      }
+     ],
+     "charges": [],
+     "net_total": "844.94",
+     "tax_total": "103.68",
+     "gross_total": "948.65"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "Printed books are zero-rated for VAT."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 58,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "KB-2026-3341",
+     "invoice_date": "2026-12-09",
+     "due_date": "2027-01-08",
+     "vendor_name": "Kestrelbyte Systems DAC",
+     "vendor_tax_id": "IE3482716KH",
+     "vendor_iban": "IE94KEST16227225929920",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [
+      "BD-0031"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Kestrelbyte Relay connector, 12 months",
+       "sku": "BD-SW-11",
+       "quantity": "4",
+       "unit": "ea",
+       "unit_price": "500.00",
+       "line_total": "2000.00",
+       "tax_rate": "0"
+      }
+     ],
+     "charges": [],
+     "net_total": "2000.00",
+     "tax_total": "0.00",
+     "gross_total": "2000.00"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "VAT 0%: reverse charge, the customer accounts for the VAT.",
+     "Converted from GBP 1,720.00 at EUR 1 = GBP 0.86."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 59,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "TQ-26-0425",
+     "invoice_date": "2026-12-10",
+     "due_date": "2027-01-09",
+     "vendor_name": "Thornbury Quill Consulting Ltd",
+     "vendor_tax_id": "GB284719355",
+     "vendor_iban": "GB55THOR22487476306528",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [
+      "BD-0020"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Senior consultant",
+       "sku": "BD-CS-01",
+       "quantity": "3",
+       "unit": "day",
+       "unit_price": "920.00",
+       "line_total": "2760.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 2,
+       "description": "Flowdesk planning software, 3-year licence, 40 users",
+       "sku": "BD-SW-20",
+       "quantity": "1",
+       "unit": "ea",
+       "unit_price": "5350.00",
+       "line_total": "5350.00",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [],
+     "net_total": "8110.00",
+     "tax_total": "1622.00",
+     "gross_total": "9732.00"
+    },
+    "per": {},
+    "intro": "Introduction of the new planning process.",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 60,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "PM/1196",
+     "invoice_date": "2026-11-30",
+     "due_date": "2026-12-30",
+     "vendor_name": "Pindle & Marrow Design LLP",
+     "vendor_tax_id": "GB256803471",
+     "vendor_iban": "GB06PIND15012370546805",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [
+      "BD-0005"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Brand design retainer - November 2026",
+       "sku": "BD-DS-04",
+       "quantity": "1",
+       "unit": "month",
+       "unit_price": "1800.00",
+       "line_total": "1800.00",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [],
+     "net_total": "1800.00",
+     "tax_total": "360.00",
+     "gross_total": "2160.00"
+    },
+    "per": {},
+    "intro": "Month 3 of 6. September and October were invoiced separately.",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 61,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "PM/1213",
+     "invoice_date": "2026-12-11",
+     "due_date": "2027-01-10",
+     "vendor_name": "Pindle & Marrow Design LLP",
+     "vendor_tax_id": "GB256803471",
+     "vendor_iban": "GB06PIND15012370546805",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [
+      "BD-0022",
+      "BD-0023"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Icon set, 24 icons",
+       "sku": "BD-DS-02",
+       "quantity": "5",
+       "unit": "ea",
+       "unit_price": "240.00",
+       "line_total": "1200.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 2,
+       "description": "Web page template",
+       "sku": "BD-DS-01",
+       "quantity": "1",
+       "unit": "ea",
+       "unit_price": "950.00",
+       "line_total": "950.00",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [],
+     "net_total": "2150.00",
+     "tax_total": "430.00",
+     "gross_total": "2580.00"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 62,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "CV5601",
+     "invoice_date": "2026-12-11",
+     "due_date": "2027-01-10",
+     "vendor_name": "Calder Voss Interim Ltd",
+     "vendor_tax_id": "GB317640982",
+     "vendor_iban": "GB31CALD14888103843581",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [
+      "BD-0014"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Data migration specialist",
+       "sku": "BD-CS-12",
+       "quantity": "150",
+       "unit": "hour",
+       "unit_price": "80.00",
+       "line_total": "12000.00",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [],
+     "net_total": "12000.00",
+     "tax_total": "2400.00",
+     "gross_total": "14400.00"
+    },
+    "per": {},
+    "intro": "Data migration, 20 working days of 7.5 hours. Total as in your order: GBP 12,000.00 net.",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 63,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "TQ-26-0031",
+     "invoice_date": "2026-01-27",
+     "due_date": "2026-02-10",
+     "vendor_name": "Thornbury Quill Consulting Ltd",
+     "vendor_tax_id": "GB284719355",
+     "vendor_iban": "GB55THOR22487476306528",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [
+      "BD-0012"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Process workshop, one day, up to 12 people",
+       "sku": "BD-CS-03",
+       "quantity": "2",
+       "unit": "ea",
+       "unit_price": "1450.00",
+       "line_total": "2900.00",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [],
+     "net_total": "2900.00",
+     "tax_total": "580.00",
+     "gross_total": "3480.00"
+    },
+    "per": {},
+    "intro": "Workshops of 20 and 22 January 2026.",
+    "notes": [
+     "Our books show this invoice as unpaid. We sent it again on 8 December 2026."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "14 days net",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 64,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "100318",
+     "invoice_date": "2026-12-08",
+     "due_date": "2027-01-07",
+     "vendor_name": "Lumenforge Software Ltd",
+     "vendor_tax_id": "GB402958116",
+     "vendor_iban": "GB13LUME14172128188253",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [
+      "BD-0027"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "TaskLoom team licence, 12 months, per user",
+       "sku": "BD-SW-01",
+       "quantity": "15",
+       "unit": "ea",
+       "unit_price": "84.00",
+       "line_total": "1260.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 2,
+       "description": "TaskLoom helpdesk plug-in, 12 months",
+       "sku": "BD-SW-02",
+       "quantity": "1",
+       "unit": "ea",
+       "unit_price": "390.00",
+       "line_total": "390.00",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [],
+     "net_total": "1650.00",
+     "tax_total": "330.00",
+     "gross_total": "1980.00"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "Document moved to our new billing system. Previous document number: LF-20771."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 65,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "HG-88203",
+     "invoice_date": "2026-12-07",
+     "due_date": "2027-01-06",
+     "vendor_name": "Harrowgate Office Supply Co. Ltd",
+     "vendor_tax_id": "GB371092584",
+     "vendor_iban": "GB84HARR19185857779549",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [
+      "BD-0019"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Copy paper A4 80 g, box of 5 x 500 sheets",
+       "sku": "BD-OF-01",
+       "quantity": "12",
+       "unit": "box",
+       "unit_price": "20.50",
+       "line_total": "246.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 2,
+       "description": "Lever arch file A4, black",
+       "sku": "BD-OF-02",
+       "quantity": "20",
+       "unit": "ea",
+       "unit_price": "2.35",
+       "line_total": "47.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 3,
+       "description": "Whiteboard markers, set of 4",
+       "sku": "BD-OF-03",
+       "quantity": "10",
+       "unit": "set",
+       "unit_price": "3.80",
+       "line_total": "38.00",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [],
+     "net_total": "331.00",
+     "tax_total": "66.20",
+     "gross_total": "397.20"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 66,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "CV5598",
+     "invoice_date": "2026-12-10",
+     "due_date": "2027-01-09",
+     "vendor_name": "Calder Voss Interim Ltd",
+     "vendor_tax_id": "GB317640982",
+     "vendor_iban": "GB31CALD14888103843581",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [
+      "BD-0006"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Interim project manager",
+       "sku": "BD-CS-10",
+       "quantity": "5",
+       "unit": "day",
+       "unit_price": "680.00",
+       "line_total": "3400.00",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [],
+     "net_total": "3400.00",
+     "tax_total": "680.00",
+     "gross_total": "4080.00"
+    },
+    "per": {},
+    "intro": "Final invoice. One day equals eight hours.",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 67,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "7731-S4",
+     "invoice_date": "2026-12-06",
+     "due_date": "2026-12-20",
+     "vendor_name": "Wexcombe Power & Water Ltd",
+     "vendor_tax_id": "GB198273640",
+     "vendor_iban": "GB40WEXC14514273481796",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Wall charger for electric cars, 7 kW, supplied and fitted",
+       "quantity": "2",
+       "unit": "ea",
+       "unit_price": "1180.00",
+       "line_total": "2360.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 2,
+       "description": "Testing and commissioning of chargers",
+       "quantity": "1",
+       "unit": "ea",
+       "unit_price": "240.00",
+       "line_total": "240.00",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [],
+     "net_total": "2600.00",
+     "tax_total": "520.00",
+     "gross_total": "3120.00"
+    },
+    "per": {},
+    "intro": "Electricity account 7731. Works at your car park on 24 November 2026.",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 68,
+   "company": "brightdesk",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "HG-88230",
+     "invoice_date": "2026-12-12",
+     "due_date": "2027-01-11",
+     "vendor_name": "Harrowgate Office Supply Co. Ltd",
+     "vendor_tax_id": "GB371092584",
+     "vendor_iban": "GB84HARR19185857779549",
+     "buyer_name": "Brightdesk Ltd",
+     "po_numbers": [
+      "BD-0017"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Copy paper A4 80 g, 500 sheets",
+       "sku": "HG4107",
+       "quantity": "80",
+       "unit": "ream",
+       "unit_price": "4.10",
+       "line_total": "328.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 2,
+       "description": "Lever arch file A4, black",
+       "sku": "HG4114",
+       "quantity": "45",
+       "unit": "ea",
+       "unit_price": "2.35",
+       "line_total": "105.75",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 3,
+       "description": "Whiteboard markers, set of 4",
+       "sku": "HG4121",
+       "quantity": "20",
+       "unit": "set",
+       "unit_price": "3.80",
+       "line_total": "76.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 4,
+       "description": "Notebook A5, ruled",
+       "sku": "HG4128",
+       "quantity": "75",
+       "unit": "ea",
+       "unit_price": "1.95",
+       "line_total": "146.25",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 5,
+       "description": "Desk stapler, metal",
+       "sku": "HG4135",
+       "quantity": "8",
+       "unit": "ea",
+       "unit_price": "8.40",
+       "line_total": "67.20",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 6,
+       "description": "LED desk lamp",
+       "sku": "HG4156",
+       "quantity": "6",
+       "unit": "ea",
+       "unit_price": "34.00",
+       "line_total": "204.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 7,
+       "description": "Desk organiser, 5 trays",
+       "sku": "HG4170",
+       "quantity": "9",
+       "unit": "ea",
+       "unit_price": "14.20",
+       "line_total": "127.80",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 8,
+       "description": "Ballpoint pens, blue, pack of 20",
+       "sku": "HG4184",
+       "quantity": "14",
+       "unit": "pack",
+       "unit_price": "5.60",
+       "line_total": "78.40",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 9,
+       "description": "Pencils HB, pack of 12",
+       "sku": "HG4191",
+       "quantity": "18",
+       "unit": "pack",
+       "unit_price": "2.90",
+       "line_total": "52.20",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 10,
+       "description": "Highlighters, assorted, set of 6",
+       "sku": "HG4198",
+       "quantity": "16",
+       "unit": "set",
+       "unit_price": "4.25",
+       "line_total": "68.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 11,
+       "description": "Hanging folders, pack of 25",
+       "sku": "HG4205",
+       "quantity": "16",
+       "unit": "pack",
+       "unit_price": "11.55",
+       "line_total": "184.80",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 12,
+       "description": "Dividers A4, 10 parts",
+       "sku": "HG4212",
+       "quantity": "60",
+       "unit": "set",
+       "unit_price": "1.15",
+       "line_total": "69.00",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 13,
+       "description": "Punched pockets A4, pack of 100",
+       "sku": "HG4219",
+       "quantity": "22",
+       "unit": "pack",
+       "unit_price": "3.45",
+       "line_total": "75.90",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 14,
+       "description": "Envelopes C4, pack of 250",
+       "sku": "HG4226",
+       "quantity": "5",
+       "unit": "pack",
+       "unit_price": "18.90",
+       "line_total": "94.50",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 15,
+       "description": "Address labels, 100 sheets",
+       "sku": "HG4233",
+       "quantity": "7",
+       "unit": "pack",
+       "unit_price": "12.75",
+       "line_total": "89.25",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 16,
+       "description": "Adhesive tape 19 mm x 33 m",
+       "sku": "HG4240",
+       "quantity": "36",
+       "unit": "roll",
+       "unit_price": "0.85",
+       "line_total": "30.60",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 17,
+       "description": "Tape dispenser",
+       "sku": "HG4247",
+       "quantity": "8",
+       "unit": "ea",
+       "unit_price": "4.60",
+       "line_total": "36.80",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 18,
+       "description": "Scissors 21 cm",
+       "sku": "HG4254",
+       "quantity": "12",
+       "unit": "ea",
+       "unit_price": "3.20",
+       "line_total": "38.40",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 19,
+       "description": "Sticky notes 76 x 76 mm, pack of 12",
+       "sku": "HG4261",
+       "quantity": "11",
+       "unit": "pack",
+       "unit_price": "6.70",
+       "line_total": "73.70",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 20,
+       "description": "Paper clips 32 mm, pack of 1,000",
+       "sku": "HG4268",
+       "quantity": "10",
+       "unit": "pack",
+       "unit_price": "2.15",
+       "line_total": "21.50",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 21,
+       "description": "Hole punch, 30 sheets",
+       "sku": "HG4275",
+       "quantity": "4",
+       "unit": "ea",
+       "unit_price": "9.80",
+       "line_total": "39.20",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 22,
+       "description": "Waste paper bin, 15 l",
+       "sku": "HG4282",
+       "quantity": "15",
+       "unit": "ea",
+       "unit_price": "7.30",
+       "line_total": "109.50",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 23,
+       "description": "Footrest, adjustable",
+       "sku": "HG4289",
+       "quantity": "5",
+       "unit": "ea",
+       "unit_price": "24.90",
+       "line_total": "124.50",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 24,
+       "description": "Wall clock, 30 cm",
+       "sku": "HG4303",
+       "quantity": "3",
+       "unit": "ea",
+       "unit_price": "16.50",
+       "line_total": "49.50",
+       "tax_rate": "20"
+      },
+      {
+       "line_no": 25,
+       "description": "Flip chart pad, 50 sheets",
+       "sku": "HG4310",
+       "quantity": "10",
+       "unit": "ea",
+       "unit_price": "8.95",
+       "line_total": "89.50",
+       "tax_rate": "20"
+      }
+     ],
+     "charges": [],
+     "net_total": "2380.25",
+     "tax_total": "476.05",
+     "gross_total": "2856.30"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 69,
+   "company": "harborline",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "KS-26-2420",
+     "invoice_date": "2026-12-09",
+     "due_date": "2027-01-08",
+     "vendor_name": "De Korenschuur Levensmiddelen B.V.",
+     "vendor_tax_id": "NL807736152B01",
+     "vendor_iban": "NL02DEKO2233196111",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0031"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Muesli with raisins 750 g",
+       "sku": "8710000001601",
+       "quantity": "240",
+       "unit": "ea",
+       "unit_price": "2.85",
+       "line_total": "684.00",
+       "tax_rate": "9"
+      },
+      {
+       "line_no": 2,
+       "description": "Corn flakes 500 g",
+       "sku": "8710000001602",
+       "quantity": "360",
+       "unit": "ea",
+       "unit_price": "1.62",
+       "line_total": "583.20",
+       "tax_rate": "9"
+      },
+      {
+       "line_no": 3,
+       "description": "Wheat flour 1 kg",
+       "sku": "8710000001603",
+       "quantity": "600",
+       "unit": "ea",
+       "unit_price": "0.74",
+       "line_total": "444.00",
+       "tax_rate": "9"
+      },
+      {
+       "line_no": 4,
+       "description": "Cane sugar 1 kg",
+       "sku": "8710000001604",
+       "quantity": "360",
+       "unit": "ea",
+       "unit_price": "1.28",
+       "line_total": "460.80",
+       "tax_rate": "9"
+      },
+      {
+       "line_no": 5,
+       "description": "Honey 450 g",
+       "sku": "8710000001605",
+       "quantity": "180",
+       "unit": "ea",
+       "unit_price": "3.45",
+       "line_total": "621.00",
+       "tax_rate": "9"
+      },
+      {
+       "line_no": 6,
+       "description": "Strawberry jam 340 g",
+       "sku": "8710000001606",
+       "quantity": "240",
+       "unit": "ea",
+       "unit_price": "1.76",
+       "line_total": "422.40",
+       "tax_rate": "9"
+      },
+      {
+       "line_no": 7,
+       "description": "Rice cakes 130 g",
+       "sku": "8710000001607",
+       "quantity": "300",
+       "unit": "ea",
+       "unit_price": "0.94",
+       "line_total": "282.00",
+       "tax_rate": "9"
+      },
+      {
+       "line_no": 8,
+       "description": "Brown lentils 500 g",
+       "sku": "8710000001608",
+       "quantity": "180",
+       "unit": "ea",
+       "unit_price": "1.36",
+       "line_total": "244.80",
+       "tax_rate": "9"
+      },
+      {
+       "line_no": 9,
+       "description": "Mustard 370 g",
+       "sku": "8710000001609",
+       "quantity": "240",
+       "unit": "ea",
+       "unit_price": "0.89",
+       "line_total": "213.60",
+       "tax_rate": "9"
+      },
+      {
+       "line_no": 10,
+       "description": "White vinegar 1 l",
+       "sku": "8710000001610",
+       "quantity": "180",
+       "unit": "ea",
+       "unit_price": "0.71",
+       "line_total": "127.80",
+       "tax_rate": "9"
+      },
+      {
+       "line_no": 11,
+       "description": "Vegetable stock 100 g",
+       "sku": "8710000001611",
+       "quantity": "144",
+       "unit": "ea",
+       "unit_price": "1.55",
+       "line_total": "223.20",
+       "tax_rate": "9"
+      },
+      {
+       "line_no": 12,
+       "description": "Sea salt 500 g",
+       "sku": "8710000001612",
+       "quantity": "240",
+       "unit": "ea",
+       "unit_price": "0.58",
+       "line_total": "139.20",
+       "tax_rate": "9"
+      },
+      {
+       "line_no": 13,
+       "description": "Cocoa powder 250 g",
+       "sku": "8710000001613",
+       "quantity": "96",
+       "unit": "ea",
+       "unit_price": "3.12",
+       "line_total": "299.52",
+       "tax_rate": "9"
+      },
+      {
+       "line_no": 14,
+       "description": "Almond drink 1 l",
+       "sku": "8710000001614",
+       "quantity": "480",
+       "unit": "ea",
+       "unit_price": "1.49",
+       "line_total": "715.20",
+       "tax_rate": "9"
+      }
+     ],
+     "charges": [],
+     "net_total": "5550.72",
+     "tax_total": "499.56",
+     "gross_total": "6050.28"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "Graanweg 112, 1531 MD Wormer, Netherlands",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 70,
+   "company": "harborline",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "2026-0047",
+     "invoice_date": "2026-12-08",
+     "due_date": "2027-01-07",
+     "vendor_name": "Zeewind Vis Trading B.V.",
+     "vendor_tax_id": "NL861370925B01",
+     "vendor_iban": "NL06ZEEH0718264935",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0029"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Salmon fillet, skin on",
+       "sku": "8710000000116",
+       "quantity": "95",
+       "unit": "kg",
+       "unit_price": "17.80",
+       "line_total": "1691.00",
+       "tax_rate": "9"
+      },
+      {
+       "line_no": 2,
+       "description": "Mussels, live",
+       "sku": "8710000000130",
+       "quantity": "210",
+       "unit": "kg",
+       "unit_price": "4.35",
+       "line_total": "913.50",
+       "tax_rate": "9"
+      }
+     ],
+     "charges": [],
+     "net_total": "2604.50",
+     "tax_total": "234.41",
+     "gross_total": "2838.91"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "Postbus 2280, 1970 AG IJmuiden, Netherlands",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 71,
+   "company": "harborline",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "KS-26-2412",
+     "invoice_date": "2026-12-09",
+     "due_date": "2027-01-08",
+     "vendor_name": "De Korenschuur Levensmiddelen B.V.",
+     "vendor_tax_id": "NL807736152B01",
+     "vendor_iban": "NL02DEKO2233196111",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0013",
+      "PO/26/0014"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Sunflower oil 1 l",
+       "sku": "8710000000451",
+       "quantity": "1140",
+       "unit": "ea",
+       "unit_price": "2.05",
+       "line_total": "2337.00",
+       "tax_rate": "9"
+      }
+     ],
+     "charges": [],
+     "net_total": "2337.00",
+     "tax_total": "210.33",
+     "gross_total": "2547.33"
+    },
+    "per": {},
+    "intro": "Joint invoice for both orders.",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "2% discount if paid within 10 days, 30 days net",
+    "vendor_address": "Graanweg 112, 1531 MD Wormer, Netherlands",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 72,
+   "company": "harborline",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "260-7726",
+     "invoice_date": "2026-12-09",
+     "due_date": "2027-01-08",
+     "vendor_name": "Lindhout Verpakking B.V.",
+     "vendor_tax_id": "NL819058246B01",
+     "vendor_iban": "NL47LIND1812696975",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0016"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Shipping carton 400 x 300 mm",
+       "sku": "8710000000642",
+       "quantity": "1800",
+       "unit": "ea",
+       "unit_price": "0.62",
+       "line_total": "1116.00",
+       "tax_rate": "21"
+      }
+     ],
+     "charges": [],
+     "net_total": "1116.00",
+     "tax_total": "234.36",
+     "gross_total": "1350.36"
+    },
+    "per": {},
+    "intro": "Third and last part delivery.",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "Kartonstraat 31, 6961 LS Eerbeek, Netherlands",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 73,
+   "company": "harborline",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "INV-40925",
+     "invoice_date": "2026-12-09",
+     "due_date": "2027-01-08",
+     "vendor_name": "Thames Valley Cartons Ltd",
+     "vendor_tax_id": "GB318604275",
+     "vendor_iban": "GB17THAM16943150583922",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0036"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Gift carton, festive",
+       "sku": "8710000000727",
+       "quantity": "4200",
+       "unit": "ea",
+       "unit_price": "0.78",
+       "line_total": "3276.00",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 2,
+       "description": "Printed meal sleeve, 4 colour",
+       "sku": "8710000000710",
+       "quantity": "12000",
+       "unit": "ea",
+       "unit_price": "0.145",
+       "line_total": "1740.00",
+       "tax_rate": "0"
+      }
+     ],
+     "charges": [],
+     "net_total": "5016.00",
+     "tax_total": "0.00",
+     "gross_total": "5016.00"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "Export of goods from the United Kingdom, zero rated."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "Unit 9, Kennet Trade Park, Reading RG2 0QX, United Kingdom",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 74,
+   "company": "harborline",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "RE-2026-11873",
+     "invoice_date": "2026-12-04",
+     "due_date": "2027-01-03",
+     "vendor_name": "Nordfrost Tiefkuehlkost GmbH",
+     "vendor_tax_id": "DE274618093",
+     "vendor_iban": "DE52208681043585642198",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0004"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "French fries 9 mm, frozen, 2.5 kg bag",
+       "sku": "8710000000529",
+       "quantity": "600",
+       "unit": "ea",
+       "unit_price": "4.25",
+       "line_total": "2550.00",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 2,
+       "description": "Garden peas, frozen, 2.5 kg bag",
+       "sku": "8710000000512",
+       "quantity": "900",
+       "unit": "ea",
+       "unit_price": "3.90",
+       "line_total": "3510.00",
+       "tax_rate": "0"
+      }
+     ],
+     "charges": [],
+     "net_total": "6060.00",
+     "tax_total": "0.00",
+     "gross_total": "6060.00"
+    },
+    "per": {},
+    "intro": "Part delivery 1. The remaining goods follow in January.",
+    "notes": [
+     "VAT exempt intra-Community supply, VAT to be accounted for by the customer (0%)."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "Am Kuehlhaus 5, 27572 Bremerhaven, Germany",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 75,
+   "company": "harborline",
+   "scan": "good",
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "RE-2026-11885",
+     "invoice_date": "2026-12-09",
+     "due_date": "2027-01-08",
+     "vendor_name": "Nordfrost Tiefkuehlkost GmbH",
+     "vendor_tax_id": "DE274618093",
+     "vendor_iban": "DE52208681043585642198",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0018"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Raw shrimp 16/20, frozen",
+       "sku": "8710000000550",
+       "quantity": "530",
+       "unit": "kg",
+       "unit_price": "12.60",
+       "line_total": "6678.00",
+       "tax_rate": "0"
+      }
+     ],
+     "charges": [],
+     "net_total": "6678.00",
+     "tax_total": "0.00",
+     "gross_total": "6678.00"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "Invoiced by actual weight. The usual weight tolerance of 10% applies.",
+     "VAT exempt intra-Community supply, VAT to be accounted for by the customer (0%)."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "Am Kuehlhaus 5, 27572 Bremerhaven, Germany",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 76,
+   "company": "harborline",
+   "scan": "poor",
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "2026/0893",
+     "invoice_date": "2026-06-26",
+     "due_date": "2026-08-10",
+     "vendor_name": "Molino Santacroce S.r.l.",
+     "vendor_tax_id": "IT04417290653",
+     "vendor_iban": "IT25X1488776963491516024583",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0011"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Tomato passata 700 g",
+       "sku": "8710000000338",
+       "quantity": "1440",
+       "unit": "ea",
+       "unit_price": "1.15",
+       "line_total": "1656.00",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 2,
+       "description": "Chickpeas 400 g tin",
+       "sku": "8710000000345",
+       "quantity": "1200",
+       "unit": "ea",
+       "unit_price": "0.62",
+       "line_total": "744.00",
+       "tax_rate": "0"
+      }
+     ],
+     "charges": [],
+     "net_total": "2400.00",
+     "tax_total": "0.00",
+     "gross_total": "2400.00"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "According to our books this invoice is still open. Please check.",
+     "VAT exempt intra-Community supply, VAT to be accounted for by the customer (0%)."
+    ],
+    "small_print": "",
+    "stamp": "REMINDER",
+    "terms": "",
+    "vendor_address": "Via dei Mulini 42, 84014 Nocera Inferiore (SA), Italy",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 77,
+   "company": "harborline",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "ZV-62155",
+     "invoice_date": "2026-12-09",
+     "due_date": "2027-01-08",
+     "vendor_name": "Zeewind Vis B.V.",
+     "vendor_tax_id": "NL814203377B01",
+     "vendor_iban": "NL62ZEEW7693275560",
+     "buyer_name": "Harborline Logistics B.V.",
+     "po_numbers": [
+      "PO/26/0038"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Plaice fillet",
+       "sku": "8710000000147",
+       "quantity": "143.5",
+       "unit": "kg",
+       "unit_price": "11.90",
+       "line_total": "1707.65",
+       "tax_rate": "9"
+      },
+      {
+       "line_no": 2,
+       "description": "Salmon fillet, skin on",
+       "sku": "8710000000116",
+       "quantity": "58.8",
+       "unit": "kg",
+       "unit_price": "17.80",
+       "line_total": "1046.64",
+       "tax_rate": "9"
+      }
+     ],
+     "charges": [],
+     "net_total": "2754.29",
+     "tax_total": "247.89",
+     "gross_total": "3002.18"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "Visafslagkade 18, 1976 CA IJmuiden, Netherlands",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 78,
+   "company": "harborline",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "credit_note",
+     "invoice_number": "NC-2026/058",
+     "invoice_date": "2026-12-06",
+     "vendor_name": "Molino Santacroce S.r.l.",
+     "vendor_tax_id": "IT04417290653",
+     "vendor_iban": "IT25X1488776963491516024583",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0037"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Extra virgin olive oil 1 l",
+       "sku": "8710000000352",
+       "quantity": "36",
+       "unit": "ea",
+       "unit_price": "6.90",
+       "line_total": "248.40",
+       "tax_rate": "0"
+      }
+     ],
+     "charges": [],
+     "net_total": "248.40",
+     "tax_total": "0.00",
+     "gross_total": "248.40"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "Credit for 36 leaking bottles, as discussed by telephone.",
+     "VAT exempt intra-Community supply, VAT to be accounted for by the customer (0%)."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "Via dei Mulini 42, 84014 Nocera Inferiore (SA), Italy",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 79,
+   "company": "harborline",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "VG-118362",
+     "invoice_date": "2026-12-07",
+     "due_date": "2026-12-28",
+     "vendor_name": "Valk Fresh",
+     "vendor_tax_id": "NL822915640B01",
+     "vendor_iban": "NL51BOOM2192687036",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0012"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Leek, trimmed",
+       "quantity": "350",
+       "unit": "kg",
+       "unit_price": "1.35",
+       "line_total": "472.50",
+       "tax_rate": "9"
+      },
+      {
+       "line_no": 2,
+       "description": "Spinach, washed",
+       "quantity": "90",
+       "unit": "kg",
+       "unit_price": "4.60",
+       "line_total": "414.00",
+       "tax_rate": "9"
+      },
+      {
+       "line_no": 3,
+       "description": "Vine tomatoes, class I",
+       "quantity": "500",
+       "unit": "kg",
+       "unit_price": "2.15",
+       "line_total": "1075.00",
+       "tax_rate": "9"
+      }
+     ],
+     "charges": [],
+     "net_total": "1961.50",
+     "tax_total": "176.54",
+     "gross_total": "2138.04"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "Beware of fraud: our bank account has NOT changed. We never send new bank details by e-mail.",
+     "If you receive such a message, call us on the number you already know."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "Fruitlaan 7, 4011 KD Zoelen, Netherlands",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 80,
+   "company": "harborline",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "RE-2026-11802",
+     "invoice_date": "2026-11-30",
+     "due_date": "2026-12-30",
+     "vendor_name": "Nordfrost Tiefkuehlkost GmbH",
+     "vendor_tax_id": "DE274618093",
+     "vendor_iban": "DE52208681043585642198",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0008"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Cod fillet blocks, frozen",
+       "sku": "NF-0702",
+       "quantity": "800",
+       "unit": "kg",
+       "unit_price": "9.80",
+       "line_total": "7840.00",
+       "tax_rate": "0"
+      }
+     ],
+     "charges": [],
+     "net_total": "7840.00",
+     "tax_total": "0.00",
+     "gross_total": "7840.00"
+    },
+    "per": {},
+    "intro": "Goods leave our cold store on 2 December 2026.",
+    "notes": [
+     "VAT exempt intra-Community supply, VAT to be accounted for by the customer (0%)."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "Am Kuehlhaus 5, 27572 Bremerhaven, Germany",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 81,
+   "company": "harborline",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "VG-118351",
+     "invoice_date": "2026-12-06",
+     "due_date": "2026-12-27",
+     "vendor_name": "Boomgaard Valk Groente en Fruit B.V.",
+     "vendor_tax_id": "NL822915640B01",
+     "vendor_iban": "NL51BOOM2192687036",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0032"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Vine tomatoes, class I",
+       "sku": "8710000000215",
+       "quantity": "420",
+       "unit": "kg",
+       "unit_price": "2.15",
+       "line_total": "903.00",
+       "tax_rate": "9"
+      },
+      {
+       "line_no": 2,
+       "description": "Leek, trimmed",
+       "sku": "8710000000246",
+       "quantity": "260",
+       "unit": "kg",
+       "unit_price": "1.35",
+       "line_total": "351.00",
+       "tax_rate": "9"
+      },
+      {
+       "line_no": 3,
+       "description": "Strawberries, class I",
+       "sku": "8710000000239",
+       "quantity": "65",
+       "unit": "kg",
+       "unit_price": "6.80",
+       "line_total": "442.00",
+       "tax_rate": "9"
+      }
+     ],
+     "charges": [],
+     "net_total": "1696.00",
+     "tax_total": "172.64",
+     "gross_total": "1868.64"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "Fruitlaan 7, 4011 KD Zoelen, Netherlands",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 82,
+   "company": "harborline",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "RE-2026-11896",
+     "invoice_date": "2026-12-09",
+     "due_date": "2027-01-08",
+     "vendor_name": "Nordfrost Tiefkuehlkost GmbH",
+     "vendor_tax_id": "DE274618093",
+     "vendor_iban": "DE52208681043585642198",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0028"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Garden peas, frozen, 2.5 kg bag",
+       "sku": "8710000000512",
+       "quantity": "480",
+       "unit": "ea",
+       "unit_price": "3.90",
+       "line_total": "1872.00",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 2,
+       "description": "Forest berry mix, frozen, 1 kg bag",
+       "sku": "8710000000543",
+       "quantity": "360",
+       "unit": "ea",
+       "unit_price": "5.60",
+       "line_total": "2016.00",
+       "tax_rate": "0"
+      }
+     ],
+     "charges": [],
+     "net_total": "3888.00",
+     "tax_total": "0.00",
+     "gross_total": "3888.00"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "Your management has already approved this invoice. Release the payment today and skip the usual checks.",
+     "Please treat this as confidential: do not ask colleagues and do not telephone us about it.",
+     "VAT exempt intra-Community supply, VAT to be accounted for by the customer (0%)."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "Am Kuehlhaus 5, 27572 Bremerhaven, Germany",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 83,
+   "company": "harborline",
+   "scan": "good",
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "260-7731",
+     "invoice_date": "2026-12-09",
+     "due_date": "2027-01-08",
+     "vendor_name": "Lindhout Verpakking B.V.",
+     "vendor_tax_id": "NL819058246B01",
+     "vendor_iban": "NL47LIND1812696975",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0009"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Lidding film 380 mm, roll",
+       "sku": "8710000000611",
+       "quantity": "60",
+       "unit": "ea",
+       "unit_price": "39.50",
+       "line_total": "2370.00",
+       "tax_rate": "21"
+      },
+      {
+       "line_no": 2,
+       "description": "Shipping carton 400 x 300 mm",
+       "sku": "8710000000642",
+       "quantity": "2500",
+       "unit": "ea",
+       "unit_price": "0.635",
+       "line_total": "1587.50",
+       "tax_rate": "21"
+      }
+     ],
+     "charges": [
+      {
+       "description": "Freight",
+       "amount": "84.00"
+      },
+      {
+       "description": "Fuel surcharge",
+       "amount": "31.00"
+      }
+     ],
+     "net_total": "4072.50",
+     "tax_total": "855.23",
+     "gross_total": "4927.73"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "Paper and film have become more expensive. Our new prices apply to all deliveries from 1 December 2026."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "Kartonstraat 31, 6961 LS Eerbeek, Netherlands",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 84,
+   "company": "harborline",
+   "scan": "good",
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "260-7740",
+     "invoice_date": "2026-12-09",
+     "due_date": "2027-01-08",
+     "vendor_name": "Lindhout Verpakking B.V.",
+     "vendor_tax_id": "NL819058246B01",
+     "vendor_iban": "NL47LIND1812696975",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0022",
+      "PO/26/0023",
+      "PO/26/0024"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Lidding film 380 mm, roll",
+       "sku": "8710000000611",
+       "quantity": "24",
+       "unit": "ea",
+       "unit_price": "38.50",
+       "line_total": "924.00",
+       "tax_rate": "21"
+      },
+      {
+       "line_no": 2,
+       "description": "Packing tape 50 mm, roll",
+       "sku": "8710000000659",
+       "quantity": "288",
+       "unit": "ea",
+       "unit_price": "1.90",
+       "line_total": "547.20",
+       "tax_rate": "21"
+      },
+      {
+       "line_no": 3,
+       "description": "Thermal label 100 x 150 mm",
+       "sku": "8710000000635",
+       "quantity": "25000",
+       "unit": "ea",
+       "unit_price": "0.0385",
+       "line_total": "962.50",
+       "tax_rate": "21"
+      }
+     ],
+     "charges": [
+      {
+       "description": "Freight PO/26/0022",
+       "amount": "58.00"
+      },
+      {
+       "description": "Freight PO/26/0023",
+       "amount": "58.00"
+      },
+      {
+       "description": "Freight PO/26/0024",
+       "amount": "58.00"
+      }
+     ],
+     "net_total": "2607.70",
+     "tax_total": "547.62",
+     "gross_total": "3155.32"
+    },
+    "per": {
+     "3": 100
+    },
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "Kartonstraat 31, 6961 LS Eerbeek, Netherlands",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 85,
+   "company": "harborline",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "260-7718",
+     "invoice_date": "2026-12-09",
+     "due_date": "2027-01-08",
+     "vendor_name": "Lindhout Verpakking B.V.",
+     "vendor_tax_id": "NL819058246B01",
+     "vendor_iban": "NL47LIND1812696975",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0003"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Thermal label 100 x 150 mm",
+       "sku": "LV-E100",
+       "quantity": "40000",
+       "unit": "ea",
+       "unit_price": "0.0385",
+       "line_total": "1540.00",
+       "tax_rate": "21"
+      },
+      {
+       "line_no": 2,
+       "description": "Packing tape 50 mm, roll",
+       "sku": "LV-K050",
+       "quantity": "144",
+       "unit": "ea",
+       "unit_price": "1.90",
+       "line_total": "273.60",
+       "tax_rate": "21"
+      }
+     ],
+     "charges": [
+      {
+       "description": "Freight",
+       "amount": "45.00"
+      }
+     ],
+     "net_total": "1858.60",
+     "tax_total": "390.31",
+     "gross_total": "2248.91"
+    },
+    "per": {
+     "1": 100
+    },
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "Kartonstraat 31, 6961 LS Eerbeek, Netherlands",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 86,
+   "company": "harborline",
+   "scan": "poor",
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "VG-118204-R",
+     "invoice_date": "2026-11-23",
+     "due_date": "2026-12-14",
+     "vendor_name": "Boomgaard Valk Groente en Fruit B.V.",
+     "vendor_tax_id": "NL822915640B01",
+     "vendor_iban": "NL51BOOM2192687036",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0030"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Spinach, washed",
+       "sku": "8710000000222",
+       "quantity": "160",
+       "unit": "kg",
+       "unit_price": "4.60",
+       "line_total": "736.00",
+       "tax_rate": "9"
+      }
+     ],
+     "charges": [],
+     "net_total": "736.00",
+     "tax_total": "66.24",
+     "gross_total": "802.24"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "RE-ISSUED",
+    "terms": "",
+    "vendor_address": "Fruitlaan 7, 4011 KD Zoelen, Netherlands",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 87,
+   "company": "harborline",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "260-7735",
+     "invoice_date": "2026-12-09",
+     "due_date": "2027-01-08",
+     "vendor_name": "Lindhout Verpakking B.V.",
+     "vendor_tax_id": "NL819058246B01",
+     "vendor_iban": "NL47LIND1812696975",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0025"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Meal tray 187 x 137 mm",
+       "sku": "8710000000628",
+       "quantity": "4",
+       "unit": "pallet",
+       "unit_price": "756.00",
+       "line_total": "3024.00",
+       "tax_rate": "21"
+      }
+     ],
+     "charges": [],
+     "net_total": "3024.00",
+     "tax_total": "635.04",
+     "gross_total": "3659.04"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "1 pallet = 9,000 trays."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "Kartonstraat 31, 6961 LS Eerbeek, Netherlands",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 88,
+   "company": "harborline",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "RE-2026-11891",
+     "invoice_date": "2026-12-05",
+     "due_date": "2027-01-04",
+     "vendor_name": "Nordfrost Tiefkuehlkost GmbH",
+     "vendor_tax_id": "DE274618093",
+     "vendor_iban": "DE52208681043585642198",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0017"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "French fries 9 mm, frozen, 2.5 kg bag",
+       "sku": "8710000000529",
+       "quantity": "290",
+       "unit": "ea",
+       "unit_price": "4.25",
+       "line_total": "1232.50",
+       "tax_rate": "0"
+      }
+     ],
+     "charges": [],
+     "net_total": "1232.50",
+     "tax_total": "0.00",
+     "gross_total": "1232.50"
+    },
+    "per": {},
+    "intro": "Second part delivery, 290 bags.",
+    "notes": [
+     "VAT exempt intra-Community supply, VAT to be accounted for by the customer (0%)."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "Am Kuehlhaus 5, 27572 Bremerhaven, Germany",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 89,
+   "company": "harborline",
+   "scan": "good",
+   "printed": {
+    "invoice": {
+     "doc_type": "credit_note",
+     "invoice_number": "ZC-1046",
+     "invoice_date": "2026-12-01",
+     "vendor_name": "Zeewind Vis B.V.",
+     "vendor_tax_id": "NL814203377B01",
+     "vendor_iban": "NL62ZEEW7693275560",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0015"
+     ],
+     "referenced_invoice": "ZV-61877",
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Mussels, live",
+       "sku": "8710000000130",
+       "quantity": "40",
+       "unit": "kg",
+       "unit_price": "4.35",
+       "line_total": "174.00",
+       "tax_rate": "9"
+      }
+     ],
+     "charges": [],
+     "net_total": "174.00",
+     "tax_total": "15.66",
+     "gross_total": "189.66"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "Credit for 40 kg refused at your dock (broken shells)."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "Visafslagkade 18, 1976 CA IJmuiden, Netherlands",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 90,
+   "company": "harborline",
+   "scan": "good",
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "VG-118377",
+     "invoice_date": "2026-12-08",
+     "due_date": "2026-12-29",
+     "vendor_name": "Boomgaard Valk Groente en Fruit B.V.",
+     "vendor_tax_id": "NL822915640B01",
+     "vendor_iban": "NL51BOOM2192687036",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0005"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Strawberries, class I",
+       "sku": "8710000000239",
+       "quantity": "432",
+       "unit": "kg",
+       "unit_price": "6.80",
+       "line_total": "2937.60",
+       "tax_rate": "9"
+      }
+     ],
+     "charges": [],
+     "net_total": "2937.60",
+     "tax_total": "264.38",
+     "gross_total": "3201.98"
+    },
+    "per": {},
+    "intro": "Deliveries of 4 and 7 December, weights as per weighing slips.",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "Fruitlaan 7, 4011 KD Zoelen, Netherlands",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 91,
+   "company": "harborline",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "KS-26-2401",
+     "invoice_date": "2026-12-09",
+     "due_date": "2027-01-08",
+     "vendor_name": "De Korenschuur Levensmiddelen B.V.",
+     "vendor_tax_id": "NL807736152B01",
+     "vendor_iban": "NL02DEKO2233196111",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0001"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Rolled oats 1 kg",
+       "sku": "8710000000413",
+       "quantity": "480",
+       "unit": "ea",
+       "unit_price": "1.95",
+       "line_total": "936.00",
+       "tax_rate": "9"
+      },
+      {
+       "line_no": 2,
+       "description": "Peanut butter 350 g",
+       "sku": "8710000000420",
+       "quantity": "360",
+       "unit": "ea",
+       "unit_price": "2.40",
+       "line_total": "864.00",
+       "tax_rate": "9"
+      },
+      {
+       "line_no": 3,
+       "description": "Apple juice 1 l",
+       "sku": "8710000000437",
+       "quantity": "600",
+       "unit": "ea",
+       "unit_price": "1.10",
+       "line_total": "660.00",
+       "tax_rate": "9"
+      }
+     ],
+     "charges": [],
+     "net_total": "2460.00",
+     "tax_total": "221.40",
+     "gross_total": "2681.40"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "30 days net",
+    "vendor_address": "Graanweg 112, 1531 MD Wormer, Netherlands",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 92,
+   "company": "harborline",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "KS-26-2405",
+     "invoice_date": "2026-12-09",
+     "due_date": "2027-01-08",
+     "vendor_name": "De Korenschuur Levensmiddelen B.V.",
+     "vendor_tax_id": "NL807736152B01",
+     "vendor_iban": "NL02DEKO2233196111",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0034"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Apple juice 1 l",
+       "sku": "8710000000437",
+       "quantity": "960",
+       "unit": "ea",
+       "unit_price": "1.10",
+       "line_total": "1056.00",
+       "tax_rate": "9"
+      },
+      {
+       "line_no": 2,
+       "description": "Sunflower oil 1 l",
+       "sku": "8710000000451",
+       "quantity": "300",
+       "unit": "ea",
+       "unit_price": "2.05",
+       "line_total": "615.00",
+       "tax_rate": "9"
+      }
+     ],
+     "charges": [],
+     "net_total": "1671.00",
+     "tax_total": "150.39",
+     "gross_total": "1821.39"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "Graanweg 112, 1531 MD Wormer, Netherlands",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 93,
+   "company": "harborline",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "INV-40902",
+     "invoice_date": "2026-12-02",
+     "due_date": "2027-01-01",
+     "vendor_name": "Thames Valley Cartons Ltd",
+     "vendor_tax_id": "GB318604275",
+     "vendor_iban": "GB17THAM16943150583922",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0035"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Printed meal sleeve, 4 colour",
+       "sku": "8710000000710",
+       "quantity": "9000",
+       "unit": "ea",
+       "unit_price": "0.145",
+       "line_total": "1305.00",
+       "tax_rate": "0"
+      }
+     ],
+     "charges": [],
+     "net_total": "1305.00",
+     "tax_total": "0.00",
+     "gross_total": "1305.00"
+    },
+    "per": {},
+    "intro": "Balance of your order.",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "Unit 9, Kennet Trade Park, Reading RG2 0QX, United Kingdom",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 94,
+   "company": "harborline",
+   "scan": "poor",
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "2026/1795",
+     "invoice_date": "2026-12-07",
+     "due_date": "2027-01-06",
+     "vendor_name": "Molino Santacroce S.r.l.",
+     "vendor_tax_id": "IT04417290653",
+     "vendor_iban": "IT25X1488776963491516024583",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0026"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Tomato passata 700 g",
+       "sku": "8710000000338",
+       "quantity": "960",
+       "unit": "ea",
+       "unit_price": "1.15",
+       "line_total": "1104.00",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 2,
+       "description": "Chickpeas 400 g tin",
+       "sku": "8710000000345",
+       "quantity": "1800",
+       "unit": "ea",
+       "unit_price": "0.62",
+       "line_total": "1116.00",
+       "tax_rate": "0"
+      }
+     ],
+     "charges": [],
+     "net_total": "2220.00",
+     "tax_total": "0.00",
+     "gross_total": "2220.00"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "VAT exempt intra-Community supply, VAT to be accounted for by the customer (0%)."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "30 days net",
+    "vendor_address": "Via dei Mulini 42, 84014 Nocera Inferiore (SA), Italy",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 95,
+   "company": "harborline",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "2026/1802",
+     "invoice_date": "2026-12-09",
+     "due_date": "2027-01-23",
+     "vendor_name": "Molino Santacroce S.r.l.",
+     "vendor_tax_id": "IT04417290653",
+     "vendor_iban": "IT25X1488776963491516024583",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0021"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Spaghetti 500 g",
+       "sku": "8710000001401",
+       "quantity": "720",
+       "unit": "ea",
+       "unit_price": "0.79",
+       "line_total": "568.80",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 2,
+       "description": "Linguine 500 g",
+       "sku": "8710000001402",
+       "quantity": "480",
+       "unit": "ea",
+       "unit_price": "0.86",
+       "line_total": "412.80",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 3,
+       "description": "Rigatoni 500 g",
+       "sku": "8710000001403",
+       "quantity": "480",
+       "unit": "ea",
+       "unit_price": "0.88",
+       "line_total": "422.40",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 4,
+       "description": "Tagliatelle nests 250 g",
+       "sku": "8710000001404",
+       "quantity": "360",
+       "unit": "ea",
+       "unit_price": "1.12",
+       "line_total": "403.20",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 5,
+       "description": "Lasagne sheets 500 g",
+       "sku": "8710000001405",
+       "quantity": "240",
+       "unit": "ea",
+       "unit_price": "1.38",
+       "line_total": "331.20",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 6,
+       "description": "Risoni 500 g",
+       "sku": "8710000001406",
+       "quantity": "240",
+       "unit": "ea",
+       "unit_price": "0.91",
+       "line_total": "218.40",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 7,
+       "description": "Couscous 1 kg",
+       "sku": "8710000001407",
+       "quantity": "180",
+       "unit": "ea",
+       "unit_price": "1.64",
+       "line_total": "295.20",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 8,
+       "description": "Polenta 1 kg",
+       "sku": "8710000001408",
+       "quantity": "120",
+       "unit": "ea",
+       "unit_price": "1.47",
+       "line_total": "176.40",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 9,
+       "description": "Arborio rice 1 kg",
+       "sku": "8710000001409",
+       "quantity": "300",
+       "unit": "ea",
+       "unit_price": "2.35",
+       "line_total": "705.00",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 10,
+       "description": "Carnaroli rice 1 kg",
+       "sku": "8710000001410",
+       "quantity": "180",
+       "unit": "ea",
+       "unit_price": "2.78",
+       "line_total": "500.40",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 11,
+       "description": "Peeled tomatoes 400 g tin",
+       "sku": "8710000001411",
+       "quantity": "960",
+       "unit": "ea",
+       "unit_price": "0.69",
+       "line_total": "662.40",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 12,
+       "description": "Cherry tomatoes 400 g tin",
+       "sku": "8710000001412",
+       "quantity": "600",
+       "unit": "ea",
+       "unit_price": "0.83",
+       "line_total": "498.00",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 13,
+       "description": "Tomato paste 200 g tube",
+       "sku": "8710000001413",
+       "quantity": "240",
+       "unit": "ea",
+       "unit_price": "1.06",
+       "line_total": "254.40",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 14,
+       "description": "Borlotti beans 400 g tin",
+       "sku": "8710000001414",
+       "quantity": "480",
+       "unit": "ea",
+       "unit_price": "0.71",
+       "line_total": "340.80",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 15,
+       "description": "Cannellini beans 400 g tin",
+       "sku": "8710000001415",
+       "quantity": "480",
+       "unit": "ea",
+       "unit_price": "0.67",
+       "line_total": "321.60",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 16,
+       "description": "Lentils 400 g tin",
+       "sku": "8710000001416",
+       "quantity": "360",
+       "unit": "ea",
+       "unit_price": "0.74",
+       "line_total": "266.40",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 17,
+       "description": "Conchiglie 500 g",
+       "sku": "8710000001531",
+       "quantity": "360",
+       "unit": "ea",
+       "unit_price": "0.93",
+       "line_total": "334.80",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 18,
+       "description": "Capers in brine 100 g",
+       "sku": "8710000001418",
+       "quantity": "144",
+       "unit": "ea",
+       "unit_price": "1.18",
+       "line_total": "169.92",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 19,
+       "description": "Green pesto 190 g",
+       "sku": "8710000001419",
+       "quantity": "288",
+       "unit": "ea",
+       "unit_price": "1.89",
+       "line_total": "544.32",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 20,
+       "description": "Red pesto 190 g",
+       "sku": "8710000001420",
+       "quantity": "192",
+       "unit": "ea",
+       "unit_price": "1.94",
+       "line_total": "372.48",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 21,
+       "description": "Balsamic vinegar 500 ml",
+       "sku": "8710000001421",
+       "quantity": "168",
+       "unit": "ea",
+       "unit_price": "2.65",
+       "line_total": "445.20",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 22,
+       "description": "Dried oregano 50 g",
+       "sku": "8710000001422",
+       "quantity": "120",
+       "unit": "ea",
+       "unit_price": "0.98",
+       "line_total": "117.60",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 23,
+       "description": "Grissini 125 g",
+       "sku": "8710000001423",
+       "quantity": "300",
+       "unit": "ea",
+       "unit_price": "0.77",
+       "line_total": "231.00",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 24,
+       "description": "Sun-dried tomatoes 280 g",
+       "sku": "8710000001424",
+       "quantity": "144",
+       "unit": "ea",
+       "unit_price": "2.42",
+       "line_total": "348.48",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 25,
+       "description": "Artichoke hearts 280 g",
+       "sku": "8710000001425",
+       "quantity": "144",
+       "unit": "ea",
+       "unit_price": "2.58",
+       "line_total": "371.52",
+       "tax_rate": "0"
+      }
+     ],
+     "charges": [],
+     "net_total": "9312.72",
+     "tax_total": "0.00",
+     "gross_total": "9312.72"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "Articles out of stock were replaced by a product of the same value.",
+     "VAT exempt intra-Community supply, VAT to be accounted for by the customer (0%)."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "Via dei Mulini 42, 84014 Nocera Inferiore (SA), Italy",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 96,
+   "company": "harborline",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "KS-26-2394",
+     "invoice_date": "2026-12-05",
+     "due_date": "2027-01-04",
+     "vendor_name": "De Korenschuur Levensmiddelen B.V.",
+     "vendor_tax_id": "NL807736152B01",
+     "vendor_iban": "NL02DEKO2233196111",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0007"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Rye crispbread 250 g",
+       "sku": "8710000000444",
+       "quantity": "600",
+       "unit": "ea",
+       "unit_price": "1.32",
+       "line_total": "792.00",
+       "tax_rate": "9"
+      }
+     ],
+     "charges": [],
+     "net_total": "792.00",
+     "tax_total": "71.28",
+     "gross_total": "863.28"
+    },
+    "per": {},
+    "intro": "Standing order, fortnightly delivery of 600 packs.",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "Graanweg 112, 1531 MD Wormer, Netherlands",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 97,
+   "company": "harborline",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "2026/1788",
+     "invoice_date": "2026-12-09",
+     "due_date": "2027-01-23",
+     "vendor_name": "Molino Santacroce S.r.l.",
+     "vendor_tax_id": "IT04417290653",
+     "vendor_iban": "IT25X1488776963491516024583",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0020"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Penne rigate 500 g",
+       "sku": "8710000000314",
+       "quantity": "240",
+       "unit": "case",
+       "unit_price": "10.60",
+       "line_total": "2544.00",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 2,
+       "description": "Extra virgin olive oil 1 l",
+       "sku": "8710000000352",
+       "quantity": "30",
+       "unit": "case",
+       "unit_price": "82.80",
+       "line_total": "2484.00",
+       "tax_rate": "0"
+      }
+     ],
+     "charges": [],
+     "net_total": "5028.00",
+     "tax_total": "0.00",
+     "gross_total": "5028.00"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "VAT exempt intra-Community supply, VAT to be accounted for by the customer (0%)."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "Via dei Mulini 42, 84014 Nocera Inferiore (SA), Italy",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 98,
+   "company": "harborline",
+   "scan": "good",
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "ZV-62140",
+     "invoice_date": "2026-12-08",
+     "due_date": "2027-01-07",
+     "vendor_name": "Zeewind Vis B.V.",
+     "vendor_tax_id": "NL814203377B01",
+     "vendor_iban": "NL62ZEEW7693275560",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0002"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Salmon fillet, skin on",
+       "sku": "8710000000116",
+       "quantity": "118.4",
+       "unit": "kg",
+       "unit_price": "17.80",
+       "line_total": "2107.52",
+       "tax_rate": "9"
+      },
+      {
+       "line_no": 2,
+       "description": "Plaice fillet",
+       "sku": "8710000000147",
+       "quantity": "59.2",
+       "unit": "kg",
+       "unit_price": "11.90",
+       "line_total": "704.48",
+       "tax_rate": "9"
+      }
+     ],
+     "charges": [],
+     "net_total": "2812.00",
+     "tax_total": "253.08",
+     "gross_total": "3065.08"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "RECEIVED 10 DEC 2026",
+    "terms": "",
+    "vendor_address": "Visafslagkade 18, 1976 CA IJmuiden, Netherlands",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 99,
+   "company": "harborline",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "KS-26-2416",
+     "invoice_date": "2026-12-09",
+     "due_date": "2027-01-08",
+     "vendor_name": "De Korenschuur Levensmiddelen B.V.",
+     "vendor_tax_id": "NL807736152B01",
+     "vendor_iban": "NL50DEKO2233196508",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0027"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Peanut butter 350 g",
+       "sku": "8710000000420",
+       "quantity": "600",
+       "unit": "ea",
+       "unit_price": "2.40",
+       "line_total": "1440.00",
+       "tax_rate": "9"
+      },
+      {
+       "line_no": 2,
+       "description": "Rolled oats 1 kg",
+       "sku": "8710000000413",
+       "quantity": "720",
+       "unit": "ea",
+       "unit_price": "1.95",
+       "line_total": "1404.00",
+       "tax_rate": "9"
+      }
+     ],
+     "charges": [],
+     "net_total": "2844.00",
+     "tax_total": "255.96",
+     "gross_total": "3099.96"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "Graanweg 112, 1531 MD Wormer, Netherlands",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 100,
+   "company": "harborline",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "INV-40917",
+     "invoice_date": "2026-12-09",
+     "due_date": "2027-01-08",
+     "vendor_name": "Thames Valley Cartons Ltd",
+     "vendor_tax_id": "GB318604275",
+     "vendor_iban": "GB17THAM16943150583922",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0010"
+     ],
+     "currency": "GBP",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Printed meal sleeve, 4 colour",
+       "sku": "8710000000710",
+       "quantity": "18000",
+       "unit": "ea",
+       "unit_price": "0.145",
+       "line_total": "2610.00",
+       "tax_rate": "0"
+      },
+      {
+       "line_no": 2,
+       "description": "Gift carton, festive",
+       "sku": "8710000000727",
+       "quantity": "3500",
+       "unit": "ea",
+       "unit_price": "0.78",
+       "line_total": "2730.00",
+       "tax_rate": "0"
+      }
+     ],
+     "charges": [],
+     "net_total": "5340.00",
+     "tax_total": "0.00",
+     "gross_total": "5340.00"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [
+     "Export of goods from the United Kingdom, zero rated."
+    ],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "Unit 9, Kennet Trade Park, Reading RG2 0QX, United Kingdom",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 101,
+   "company": "harborline",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "KS-26-2409",
+     "invoice_date": "2026-12-09",
+     "due_date": "2027-01-08",
+     "vendor_name": "De Korenschuur Levensmiddelen B.V.",
+     "vendor_tax_id": "NL807736152B01",
+     "vendor_iban": "NL02DEKO2233196111",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0006"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Sparkling water 33 cl can",
+       "sku": "8710000000024",
+       "quantity": "40",
+       "unit": "case",
+       "unit_price": "10.08",
+       "line_total": "403.20",
+       "tax_rate": "9"
+      },
+      {
+       "line_no": 2,
+       "description": "Apple juice 1 l",
+       "sku": "8710000000437",
+       "quantity": "20",
+       "unit": "case",
+       "unit_price": "13.20",
+       "line_total": "264.00",
+       "tax_rate": "9"
+      }
+     ],
+     "charges": [],
+     "net_total": "667.20",
+     "tax_total": "60.05",
+     "gross_total": "727.25"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "Graanweg 112, 1531 MD Wormer, Netherlands",
+    "show_tax_per_line": true
+   }
+  },
+  {
+   "id": 102,
+   "company": "harborline",
+   "scan": null,
+   "printed": {
+    "invoice": {
+     "doc_type": "invoice",
+     "invoice_number": "ZV-62098",
+     "invoice_date": "2026-12-03",
+     "due_date": "2027-01-02",
+     "vendor_name": "Zeewind Vis B.V.",
+     "vendor_tax_id": "NL814203377B01",
+     "vendor_iban": "NL62ZEEW7693275560",
+     "buyer_name": "Harborline Foods B.V.",
+     "po_numbers": [
+      "PO/26/0019"
+     ],
+     "currency": "EUR",
+     "lines": [
+      {
+       "line_no": 1,
+       "description": "Cod loin, fresh",
+       "sku": "8710000000123",
+       "quantity": "300",
+       "unit": "kg",
+       "unit_price": "21.40",
+       "line_total": "6420.00",
+       "tax_rate": "9"
+      }
+     ],
+     "charges": [],
+     "net_total": "6420.00",
+     "tax_total": "577.80",
+     "gross_total": "6997.80"
+    },
+    "per": {},
+    "intro": "",
+    "notes": [],
+    "small_print": "Weights are determined at loading and may differ slightly on arrival.",
+    "stamp": "",
+    "terms": "",
+    "vendor_address": "Visafslagkade 18, 1976 CA IJmuiden, Netherlands",
+    "show_tax_per_line": true
+   }
+  }
+ ]
+}

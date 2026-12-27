@@ -1,0 +1,9 @@
+SupplierRef,SupplierName,TradingNames,VATNumber,BankAccount,Status,Category,TermsDays,Email
+BV-3101,Ashcombe Pell Advisory LLP,,GB418902742,GB46ASHC15542447716542,Active,consulting,30,billing@bv-3101.example
+BV-3102,Thornwick Data Consulting Ltd,,GB731654049,GB77THOR21989111770098,Active,consulting,30,billing@bv-3102.example
+BV-3103,Corvane Software Ltd,,IE3628471VH,IE78CORV12147142342931,Active,software,30,billing@bv-3103.example
+BV-3104,Studio Halbmond GmbH,,DE294738162,DE70142646978977537775,Active,design,30,billing@bv-3104.example
+BV-3105,Pennyfold Print & Design Ltd,,GB294771319,GB84PENN18905922373129,Active,design,30,billing@bv-3105.example
+BV-3106,Severnlight Energy Ltd,,GB805319642,GB76SEVE14389723683466,Active,utilities,21,billing@bv-3106.example
+BV-3107,Maplecourt Office Supplies Ltd,,GB662084146,GB84MAPL18563147855834,Active,office,30,billing@bv-3107.example
+BV-3108,Redfern Quay Consulting Ltd,Quayside Change Partners,GB357192830,GB67REDF13487432528998,On hold,consulting,30,billing@bv-3108.example

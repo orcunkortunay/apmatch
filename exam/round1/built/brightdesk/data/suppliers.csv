@@ -1,0 +1,8 @@
+SupplierRef,SupplierName,TradingNames,VATNumber,BankAccount,Status,Category,TermsDays,Email
+V-3101,Thornbury Quill Consulting Ltd,,GB284719355,GB55THOR22487476306528,Active,consulting,30,billing@v-3101.example
+V-3102,Calder Voss Interim Ltd,,GB317640982,GB31CALD14888103843581,Active,consulting,30,billing@v-3102.example
+V-3103,Lumenforge Software Ltd,,GB402958116,GB13LUME14172128188253,Active,software,30,billing@v-3103.example
+V-3104,Kestrelbyte Systems DAC,,IE3482716KH,IE94KEST16227225929920,Active,software,30,billing@v-3104.example
+V-3105,Pindle & Marrow Design LLP,Studio Pindle,GB256803471,GB06PIND15012370546805,Active,design,30,billing@v-3105.example
+V-3106,Wexcombe Power & Water Ltd,,GB198273640,GB40WEXC14514273481796,Active,utilities,14,billing@v-3106.example
+V-3107,Harrowgate Office Supply Co. Ltd,,GB371092584,GB84HARR19185857779549,Active,office,30,billing@v-3107.example

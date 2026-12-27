@@ -1,0 +1,68 @@
+# Brightdesk: a software company that mostly buys services and subscriptions.
+# Shows two-way matching (no goods receipts), no price tolerance, spend without an order, and custom rules.
+company:
+  id: brightdesk
+  name: Brightdesk Ltd
+  legal_names: [Brightdesk Ltd, Brightdesk Limited]
+  country: GB
+  base_currency: GBP
+  fx_rates: {EUR: 0.86, USD: 0.79}
+
+data:
+  connector: csv
+  location: data
+  date_format: "%Y-%m-%d"
+  tables:
+    vendors:
+      source: suppliers.csv
+      columns: {vendor_id: SupplierRef, name: SupplierName, aliases: TradingNames, tax_id: VATNumber, ibans: BankAccount, status: Status, category: Category, payment_terms_days: TermsDays, email: Email}
+      values: {status: {Active: active, "On hold": blocked}}
+    orders:
+      source: purchase_orders.csv
+      columns: {po_number: PurchaseOrder, vendor_id: SupplierRef, currency: Currency, status: State, order_date: Raised, requester: RaisedBy, cost_center: Department}
+      values: {status: {Approved: open, Complete: closed, Void: cancelled}}
+    order_lines:
+      source: purchase_order_lines.csv
+      columns: {po_number: PurchaseOrder, line_no: Line, sku: ItemCode, vendor_sku: SupplierCode, description: Details, quantity: Qty, unit: Per, unit_price: UnitCost}
+    posted_invoices:
+      source: bills.csv
+      columns: {vendor_id: SupplierRef, invoice_number: BillNumber, invoice_date: BillDate, gross_total: Total, currency: Currency, po_number: PurchaseOrder, po_line: Line, quantity: Qty}
+
+matching:
+  mode: two_way
+  unit_conversions:
+    - {from_unit: day, to_unit: h, factor: 8}
+
+tolerances:
+  price_pct: 0
+  charges_abs: 0
+
+tax:
+  allowed_rates: [20, 5, 0]
+
+checks:
+  order.missing: {params: {exempt_categories: [utilities]}}
+  order.after_invoice: {severity: review}   # the order must exist before work starts
+  line.over_ordered: {owner: budget_owner}
+  line.price: {owner: budget_owner}
+
+custom_rules:
+  - id: large_software
+    message: Software above GBP 5,000 needs a security review.
+    when:
+      - {field: vendor.category, op: "==", value: software}
+      - {field: amount_base, op: ">", value: 5000}
+    owner: security
+  - id: hardware_on_services
+    message: A consultancy is charging for hardware. Hardware must go through IT.
+    when:
+      - {field: vendor.category, op: "==", value: consulting}
+      - {field: lines.description, op: contains, value: [laptop, notebook, macbook, tablet, monitor, display, phone, headset, printer, docking]}
+    owner: it
+    confirm: true          # the words alone say little: "laptop training" is not a laptop
+
+approval:
+  levels:
+    - {up_to: 2500, role: budget_owner}
+    - {up_to: 25000, role: finance_manager}
+    - {up_to: null, role: cfo}

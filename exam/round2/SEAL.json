@@ -1,0 +1,11 @@
+{
+ "sealed_at": "2026-12-26T12:24:21+00:00",
+ "program": "7a31df722cf72a4be62aa297ce873e78ed8f5923ea1c030cf0ecd019711587a6",
+ "exam": "5790d80072d8873e2f9bc7103e7db6f2ec4e4981368d21bab4f946c31ef49d5f",
+ "comparison": "1e006cb1e3a78f684342ed03bb9bcefba3bcf51c03bb2a866ceb63403e569572",
+ "as_sealed": {
+  "program": "11362cb8cbabc744fbd1ea4c7c063bde84995ac5e1b38e81c6410a46782f0e9d",
+  "exam": "a5afbef8b13eee27a9c74da7b70379044f230c7c2bc60e81664c668346717786"
+ },
+ "note": "Two hashes were computed again before publication. 'program' no longer includes the installation metadata (egg-info), so it fits the zip file. 'exam' changed because a translation of the reasons was removed from gold.json. Invoices, answers and program are the same."
+}

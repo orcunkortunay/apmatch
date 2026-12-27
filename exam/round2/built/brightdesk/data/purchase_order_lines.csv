@@ -1,0 +1,359 @@
+PurchaseOrder,Line,ItemCode,SupplierCode,Details,Qty,Per,UnitCost
+BD-0001,10,BDC-0201,TDC-ENG,"Data engineer, warehouse migration",12,day,680.00
+BD-0001,20,BDC-0202,TDC-TST,"Test analyst, warehouse migration",5,day,540.00
+BD-0002,10,BDS-0001,MC4107,"Copier paper A4 80 gsm, white",60,ream,3.95
+BD-0002,20,BDS-0005,MC4135,"Lever arch file A4 75 mm, blue",24,ea,2.60
+BD-0002,30,BDS-0014,MC4198,"Ballpoint pen medium, black",6,box,5.90
+BD-0002,40,BDS-0021,MC4247,Adhesive notes 76 x 76 mm,10,pack,4.95
+BD-0002,50,BDS-0036,MC4352,Archive box 340 x 250 x 270 mm,40,ea,2.10
+BD-0002,60,BDS-0042,MC4394,Bin liners 80 litres,12,roll,3.65
+BD-0002,70,BDS-0037,MC4359,Hand soap 5 litres,4,can,9.40
+BD-0002,80,BDS-0034,MC4338,"Desk pad planner A2, 2027",18,ea,6.40
+BD-0002,90,BDS-0023,MC4261,Clear tape 19 mm x 33 m,36,roll,0.74
+BD-0002,100,BDS-0027,MC4289,"Staples 26/6, 5000",12,box,1.05
+BD-0002,110,BDS-0008,MC4156,Subject dividers 10-part,24,set,1.15
+BD-0002,120,BDS-0009,MC4163,"Punched pockets A4, 50 micron",9,box,4.35
+BD-0002,130,BDS-0003,MC4121,"Card A4 160 gsm, ivory",7,pack,6.75
+BD-0003,10,BDD-0301,HM-KON,"Brand refresh, concept stage",1,lump,4200.00
+BD-0003,20,BDD-0302,HM-ILL,Illustration for annual report,12,ea,310.00
+BD-0003,30,BDD-0303,HM-SAT,"Layout, double page",30,ea,145.00
+BD-0004,10,BDC-0210,APA-RET,"Finance advisory retainer, October 2026",1,month,2400.00
+BD-0004,20,BDC-0211,APA-RET,"Finance advisory retainer, November 2026",1,month,2400.00
+BD-0004,30,BDC-0212,APA-RET,"Finance advisory retainer, December 2026",1,month,2400.00
+BD-0004,40,BDC-0213,APA-RET,"Finance advisory retainer, January 2027",1,month,2400.00
+BD-0004,50,BDC-0214,APA-RET,"Finance advisory retainer, February 2027",1,month,2400.00
+BD-0004,60,BDC-0215,APA-RET,"Finance advisory retainer, March 2027",1,month,2400.00
+BD-0005,10,BDL-0401,CV-CR-U,"Contract repository software, subscription Jan to Dec 2027, per user",48,ea,105.00
+BD-0005,20,BDL-0402,CV-CR-S,"Contract repository, premium support Jan to Dec 2027",1,ea,600.00
+BD-0006,10,BDC-0220,TDC-WS,"Process mapping workshop, Leeds",4,day,720.00
+BD-0006,20,BDC-0221,TDC-TRV,"Travel to Leeds site at cost, at most GBP 600.00 in total",1,lump,600.00
+BD-0007,10,BDP-0501,PF-AR25,"Annual review 2025, 48 pages, perfect bound",600,ea,4.15
+BD-0007,20,BDP-0502,PF-ENV,"Mailing envelope for annual review, printed",600,ea,0.36
+BD-0008,10,BDC-0230,APA-VAT,VAT compliance review,5,day,840.00
+BD-0008,20,BDC-0231,APA-REP,Written findings report,1,ea,1250.00
+BD-0009,10,BDC-0240,TDC-A1,Laptop rollout: floor-walking support for staff,60,hour,72.00
+BD-0009,20,BDC-0241,TDC-A2,Server room decommissioning: planning meetings,24,hour,88.00
+BD-0009,30,BDC-0242,TDC-A3,Software licence inventory: interviews and summary,30,hour,88.00
+BD-0010,10,BDP-0510,PF-BRO,"Service brochure A4, 16 pages",1200,ea,1.36
+BD-0011,10,BDC-0250,TDC-SDE,Senior data engineer,15,day,620.00
+BD-0012,10,BDC-0251,APA-FSA,Finance systems adviser,160,hour,95.00
+BD-0013,10,BDC-0252,TDC-INS,"Insight Hub analytics application, 12-month user licence",25,ea,248.00
+BD-0013,20,BDC-0253,TDC-ONB,Onboarding session for analysts,2,day,680.00
+BD-0014,10,BDP-0520,PF-FOL,Presentation folder with pocket,1500,ea,0.94
+BD-0014,20,BDP-0521,PF-CARD,"Compliment card, 300 gsm",4000,ea,0.11
+BD-0014,30,BDP-0522,PF-L21,"Letterhead A4, 100 gsm",6000,ea,0.07
+BD-0014,40,BDP-0523,PF-L22,"Business cards, sales team, 250 each",14,ea,24.50
+BD-0014,50,BDP-0524,PF-L23,"Business cards, service team, 250 each",9,ea,24.50
+BD-0014,60,BDP-0525,PF-L24,Notepad A5 with logo,350,ea,1.12
+BD-0014,70,BDP-0526,PF-L25,Sticker sheet with logo,800,ea,0.38
+BD-0014,80,BDP-0527,PF-L26,Envelope C4 with logo,2500,ea,0.16
+BD-0014,90,BDP-0528,PF-L27,"Certificate A4, embossed",120,ea,1.90
+BD-0014,100,BDP-0529,PF-L28,Name badge insert,1000,ea,0.05
+BD-0015,10,BDS-0032,MC4324,"Notebook A5 ruled, hard cover",60,ea,3.30
+BD-0015,20,BDS-0018,MC4226,"Whiteboard marker bullet tip, assorted",15,set,4.70
+BD-0015,30,BDS-0035,MC4345,Wall calendar 2027,25,ea,5.15
+BD-0015,40,BDS-0002,MC4114,"Copier paper A3 80 gsm, white",20,ream,8.20
+BD-0015,50,BDS-0026,MC4282,"Stapler half strip, metal",8,ea,7.60
+BD-0015,60,BDS-0019,MC4233,Whiteboard cleaning spray 250 ml,11,ea,3.10
+BD-0015,70,BDS-0016,MC4212,"Highlighter, yellow",45,ea,0.62
+BD-0015,80,BDS-0017,MC4219,"Highlighter, pink",25,ea,0.62
+BD-0015,90,BDS-0015,MC4205,"Fineliner 0.4 mm, black",70,ea,0.88
+BD-0015,100,BDS-0022,MC4254,Adhesive notes 38 x 51 mm,16,pack,3.80
+BD-0015,110,BDS-0030,MC4310,Scissors 210 mm,9,ea,2.85
+BD-0015,120,BDS-0031,MC4317,Steel ruler 300 mm,14,ea,1.70
+BD-0015,130,BDS-0025,MC4275,Desk tape dispenser,6,ea,4.25
+BD-0015,140,BDS-0029,MC4303,Fold-back clips 25 mm,22,box,1.95
+BD-0015,150,BDS-0028,MC4296,"Paper clips 32 mm, 1000",13,box,2.20
+BD-0015,160,BDS-0033,MC4331,"Notebook A4 squared, wire bound",48,ea,2.95
+BD-0015,170,BDS-0006,MC4142,"Lever arch file A4 50 mm, black",32,ea,2.45
+BD-0016,10,BDD-0310,HM-ICO,Icon set for customer portal,2,set,980.00
+BD-0016,20,BDD-0311,HM-MOT,"Motion design, 15 seconds",3,ea,1150.00
+BD-0017,10,BDL-0410,CV-FORM,"Form builder software, annual plan, per editor",30,ea,96.00
+BD-0018,10,BDP-0530,PF-ART,Artwork and proofing,10,day,390.00
+BD-0019,10,BDL-0411,CV-SIGN,"E-signature software, monthly plan, per user",90,ea,14.50
+BD-0019,20,BDL-0412,CV-TPL,Template pack for e-signature,2,ea,120.00
+BD-0020,10,BDC-0260,APA-INT,Internal controls assessment,8,day,810.00
+BD-0020,20,BDC-0261,APA-TRN,"Controls training, half-day session",2,ea,460.00
+BD-0021,10,BDC-0270,QCP-CM,Change management coaching,6,day,735.00
+BD-0022,10,BDS-0046,MC4422,Ground coffee 1 kg,30,bag,11.95
+BD-0022,20,BDS-0047,MC4429,"Tea bags, 440",12,box,9.30
+BD-0022,30,BDS-0053,MC4471,"Still water 500 ml, 24",40,case,4.80
+BD-0022,40,BDS-0038,MC4366,"Paper towels Z-fold, 3000",10,case,16.90
+BD-0022,50,BDS-0041,MC4387,"Dishwasher tablets, 100",6,box,11.20
+BD-0022,60,BDS-0043,MC4401,"Surface wipes, 200",15,tub,5.45
+BD-0023,10,BDC-0280,APA-PRI,Principal consultant,6,day,960.00
+BD-0023,20,BDC-0281,APA-SEN,Senior consultant,14,day,760.00
+BD-0023,30,BDC-0282,APA-ANA,Analyst,22,day,520.00
+BD-0024,10,BDS-0001,MC4107,"Copier paper A4 80 gsm, white",10,ream,3.95
+BD-0024,20,BDS-0003,MC4121,"Card A4 160 gsm, ivory",45,pack,6.75
+BD-0024,30,BDS-0004,MC4128,"Lever arch file A4 75 mm, black",35,ea,2.60
+BD-0024,40,BDS-0005,MC4135,"Lever arch file A4 75 mm, blue",25,ea,2.60
+BD-0024,50,BDS-0007,MC4149,"Suspension file foolscap, green",15,box,14.80
+BD-0024,60,BDS-0008,MC4156,Subject dividers 10-part,50,set,1.15
+BD-0024,70,BDS-0009,MC4163,"Punched pockets A4, 50 micron",40,box,4.35
+BD-0024,80,BDS-0010,MC4170,"Envelope C5 window, white",2000,ea,0.0385
+BD-0024,90,BDS-0011,MC4177,"Envelope DL plain, white",2000,ea,0.0264
+BD-0024,100,BDS-0012,MC4184,Envelope C4 board back,2000,ea,0.0915
+BD-0024,110,BDS-0013,MC4191,"Ballpoint pen medium, blue",45,box,5.90
+BD-0024,120,BDS-0015,MC4205,"Fineliner 0.4 mm, black",35,ea,0.88
+BD-0024,130,BDS-0016,MC4212,"Highlighter, yellow",25,ea,0.62
+BD-0024,140,BDS-0018,MC4226,"Whiteboard marker bullet tip, assorted",15,set,4.70
+BD-0024,150,BDS-0019,MC4233,Whiteboard cleaning spray 250 ml,50,ea,3.10
+BD-0024,160,BDS-0020,MC4240,Correction tape 5 mm x 8 m,40,ea,3.45
+BD-0024,170,BDS-0021,MC4247,Adhesive notes 76 x 76 mm,30,pack,4.95
+BD-0024,180,BDS-0023,MC4261,Clear tape 19 mm x 33 m,20,roll,0.74
+BD-0024,190,BDS-0024,MC4268,"Packing tape 50 mm x 66 m, brown",10,roll,1.32
+BD-0024,200,BDS-0026,MC4282,"Stapler half strip, metal",45,ea,7.60
+BD-0024,210,BDS-0027,MC4289,"Staples 26/6, 5000",35,box,1.05
+BD-0024,220,BDS-0029,MC4303,Fold-back clips 25 mm,25,box,1.95
+BD-0024,230,BDS-0030,MC4310,Scissors 210 mm,15,ea,2.85
+BD-0024,240,BDS-0032,MC4324,"Notebook A5 ruled, hard cover",50,ea,3.30
+BD-0024,250,BDS-0033,MC4331,"Notebook A4 squared, wire bound",40,ea,2.95
+BD-0024,260,BDS-0036,MC4352,Archive box 340 x 250 x 270 mm,30,ea,2.10
+BD-0024,270,BDS-0037,MC4359,Hand soap 5 litres,20,can,9.40
+BD-0024,280,BDS-0038,MC4366,"Paper towels Z-fold, 3000",10,case,16.90
+BD-0024,290,BDS-0040,MC4380,Washing-up liquid 1 litre,45,ea,1.85
+BD-0024,300,BDS-0041,MC4387,"Dishwasher tablets, 100",35,box,11.20
+BD-0024,310,BDS-0043,MC4401,"Surface wipes, 200",25,tub,5.45
+BD-0024,320,BDS-0046,MC4422,Ground coffee 1 kg,15,bag,11.95
+BD-0024,330,BDS-0047,MC4429,"Tea bags, 440",50,box,9.30
+BD-0024,340,BDS-0048,MC4436,Long-life milk 1 litre,40,ea,1.12
+BD-0024,350,BDS-0049,MC4443,Granulated sugar 1 kg,30,bag,1.28
+BD-0024,360,BDS-0050,MC4450,Oat biscuits 300 g,20,ea,1.65
+BD-0024,370,BDS-0051,MC4457,Style guide for business writing (book),10,ea,14.50
+BD-0024,380,BDS-0052,MC4464,UK road atlas 2027 (book),45,ea,12.25
+BD-0024,390,BDS-0053,MC4471,"Still water 500 ml, 24",35,case,4.80
+BD-0024,400,BDS-0054,MC4478,Chocolate assortment 750 g,25,ea,8.35
+BD-0025,10,BDP-0800,PF-C610,"Flyer A5, 135 gsm, campaign Bath",1000,ea,0.09
+BD-0025,20,BDP-0801,PF-C611,"Poster A2, 170 gsm, campaign Bath",80,ea,1.45
+BD-0025,30,BDP-0802,PF-C612,"Roll-up banner 85 x 200 cm, campaign Bath",2,ea,62.00
+BD-0025,40,BDP-0803,PF-C613,"Flyer A5, 135 gsm, campaign Derby",3000,ea,0.09
+BD-0025,50,BDP-0804,PF-C614,"Poster A2, 170 gsm, campaign Derby",80,ea,1.45
+BD-0025,60,BDP-0805,PF-C615,"Roll-up banner 85 x 200 cm, campaign Derby",6,ea,62.00
+BD-0025,70,BDP-0806,PF-C616,"Flyer A5, 135 gsm, campaign Exeter",3000,ea,0.09
+BD-0025,80,BDP-0807,PF-C617,"Poster A2, 170 gsm, campaign Exeter",160,ea,1.45
+BD-0025,90,BDP-0808,PF-C618,"Roll-up banner 85 x 200 cm, campaign Exeter",6,ea,62.00
+BD-0025,100,BDP-0809,PF-C619,"Flyer A5, 135 gsm, campaign Ipswich",1000,ea,0.09
+BD-0025,110,BDP-0810,PF-C620,"Poster A2, 170 gsm, campaign Ipswich",160,ea,1.45
+BD-0025,120,BDP-0811,PF-C621,"Roll-up banner 85 x 200 cm, campaign Ipswich",2,ea,62.00
+BD-0025,130,BDP-0812,PF-C622,"Flyer A5, 135 gsm, campaign Lincoln",1000,ea,0.09
+BD-0025,140,BDP-0813,PF-C623,"Poster A2, 170 gsm, campaign Lincoln",80,ea,1.45
+BD-0025,150,BDP-0814,PF-C624,"Roll-up banner 85 x 200 cm, campaign Lincoln",2,ea,62.00
+BD-0025,160,BDP-0815,PF-C625,"Flyer A5, 135 gsm, campaign Norwich",3000,ea,0.09
+BD-0025,170,BDP-0816,PF-C626,"Poster A2, 170 gsm, campaign Norwich",80,ea,1.45
+BD-0025,180,BDP-0817,PF-C627,"Roll-up banner 85 x 200 cm, campaign Norwich",6,ea,62.00
+BD-0025,190,BDP-0818,PF-C628,"Flyer A5, 135 gsm, campaign Preston",3000,ea,0.09
+BD-0025,200,BDP-0819,PF-C629,"Poster A2, 170 gsm, campaign Preston",160,ea,1.45
+BD-0025,210,BDP-0820,PF-C630,"Roll-up banner 85 x 200 cm, campaign Preston",6,ea,62.00
+BD-0025,220,BDP-0821,PF-C631,"Flyer A5, 135 gsm, campaign Truro",1000,ea,0.09
+BD-0025,230,BDP-0822,PF-C632,"Poster A2, 170 gsm, campaign Truro",160,ea,1.45
+BD-0025,240,BDP-0823,PF-C633,"Roll-up banner 85 x 200 cm, campaign Truro",2,ea,62.00
+BD-0025,250,BDP-0824,PF-C634,"Flyer A5, 135 gsm, campaign Worcester",1000,ea,0.09
+BD-0025,260,BDP-0825,PF-C635,"Poster A2, 170 gsm, campaign Worcester",80,ea,1.45
+BD-0025,270,BDP-0826,PF-C636,"Roll-up banner 85 x 200 cm, campaign Worcester",2,ea,62.00
+BD-0026,10,BDS-0001,MC4107,"Copier paper A4 80 gsm, white",4,ream,3.95
+BD-0026,20,BDS-0002,MC4114,"Copier paper A3 80 gsm, white",8,ream,8.20
+BD-0026,30,BDS-0003,MC4121,"Card A4 160 gsm, ivory",18,pack,6.75
+BD-0026,40,BDS-0004,MC4128,"Lever arch file A4 75 mm, black",34,ea,2.60
+BD-0026,50,BDS-0005,MC4135,"Lever arch file A4 75 mm, blue",15,ea,2.60
+BD-0026,60,BDS-0006,MC4142,"Lever arch file A4 50 mm, black",43,ea,2.45
+BD-0026,70,BDS-0007,MC4149,"Suspension file foolscap, green",36,box,14.80
+BD-0026,80,BDS-0008,MC4156,Subject dividers 10-part,35,set,1.15
+BD-0026,90,BDS-0009,MC4163,"Punched pockets A4, 50 micron",40,box,4.35
+BD-0026,100,BDS-0010,MC4170,"Envelope C5 window, white",3000,ea,0.0385
+BD-0026,110,BDS-0011,MC4177,"Envelope DL plain, white",3000,ea,0.0264
+BD-0026,120,BDS-0012,MC4184,Envelope C4 board back,3000,ea,0.0915
+BD-0026,130,BDS-0013,MC4191,"Ballpoint pen medium, blue",38,box,5.90
+BD-0026,140,BDS-0014,MC4198,"Ballpoint pen medium, black",32,box,5.90
+BD-0026,150,BDS-0015,MC4205,"Fineliner 0.4 mm, black",32,ea,0.88
+BD-0026,160,BDS-0016,MC4212,"Highlighter, yellow",38,ea,0.62
+BD-0026,170,BDS-0017,MC4219,"Highlighter, pink",9,ea,0.62
+BD-0026,180,BDS-0018,MC4226,"Whiteboard marker bullet tip, assorted",27,set,4.70
+BD-0026,190,BDS-0019,MC4233,Whiteboard cleaning spray 250 ml,10,ea,3.10
+BD-0026,200,BDS-0020,MC4240,Correction tape 5 mm x 8 m,35,ea,3.45
+BD-0026,210,BDS-0021,MC4247,Adhesive notes 76 x 76 mm,35,pack,4.95
+BD-0026,220,BDS-0022,MC4254,Adhesive notes 38 x 51 mm,36,pack,3.80
+BD-0026,230,BDS-0023,MC4261,Clear tape 19 mm x 33 m,43,roll,0.74
+BD-0026,240,BDS-0024,MC4268,"Packing tape 50 mm x 66 m, brown",15,roll,1.32
+BD-0026,250,BDS-0026,MC4282,"Stapler half strip, metal",34,ea,7.60
+BD-0026,260,BDS-0027,MC4289,"Staples 26/6, 5000",18,box,1.05
+BD-0026,270,BDS-0028,MC4296,"Paper clips 32 mm, 1000",8,box,2.20
+BD-0026,280,BDS-0029,MC4303,Fold-back clips 25 mm,4,box,1.95
+BD-0026,290,BDS-0030,MC4310,Scissors 210 mm,6,ea,2.85
+BD-0026,300,BDS-0032,MC4324,"Notebook A5 ruled, hard cover",14,ea,3.30
+BD-0026,310,BDS-0033,MC4331,"Notebook A4 squared, wire bound",28,ea,2.95
+BD-0026,320,BDS-0034,MC4338,"Desk pad planner A2, 2027",7,ea,6.40
+BD-0026,330,BDS-0035,MC4345,Wall calendar 2027,33,ea,5.15
+BD-0026,340,BDS-0036,MC4352,Archive box 340 x 250 x 270 mm,24,ea,2.10
+BD-0026,350,BDS-0037,MC4359,Hand soap 5 litres,21,can,9.40
+BD-0026,360,BDS-0038,MC4366,"Paper towels Z-fold, 3000",24,case,16.90
+BD-0026,370,BDS-0039,MC4373,"Toilet tissue 2-ply, 36 rolls",33,case,13.75
+BD-0026,380,BDS-0040,MC4380,Washing-up liquid 1 litre,7,ea,1.85
+BD-0026,390,BDS-0041,MC4387,"Dishwasher tablets, 100",28,box,11.20
+BD-0026,400,BDS-0042,MC4394,Bin liners 80 litres,14,roll,3.65
+BD-0026,410,BDS-0043,MC4401,"Surface wipes, 200",6,tub,5.45
+BD-0026,420,BDS-0044,MC4408,"First aid refill, 20 persons",4,ea,12.60
+BD-0026,430,BDS-0045,MC4415,"Nitrile gloves size M, 100",8,box,6.85
+BD-0026,440,BDS-0046,MC4422,Ground coffee 1 kg,18,bag,11.95
+BD-0026,450,BDS-0047,MC4429,"Tea bags, 440",34,box,9.30
+BD-0026,460,BDS-0048,MC4436,Long-life milk 1 litre,15,ea,1.12
+BD-0026,470,BDS-0049,MC4443,Granulated sugar 1 kg,43,bag,1.28
+BD-0026,480,BDS-0050,MC4450,Oat biscuits 300 g,36,ea,1.65
+BD-0026,490,BDS-0051,MC4457,Style guide for business writing (book),35,ea,14.50
+BD-0026,500,BDS-0052,MC4464,UK road atlas 2027 (book),40,ea,12.25
+BD-0026,510,BDS-0053,MC4471,"Still water 500 ml, 24",10,case,4.80
+BD-0026,520,BDS-0054,MC4478,Chocolate assortment 750 g,27,ea,8.35
+BD-0027,10,BDC-0290,TDC-DE2,"Data engineer, claims reporting",120,hour,84.00
+BD-0027,20,BDC-0291,TDC-TA2,"Test analyst, claims reporting",90,hour,62.00
+BD-0028,10,BDP-0900,PF-R300,"Price list 8 pages, region North",200,ea,0.42
+BD-0028,20,BDP-0901,PF-R303,"Price list 8 pages, region Midlands",400,ea,0.42
+BD-0028,30,BDP-0902,PF-R306,"Price list 8 pages, region South East",880,ea,0.42
+BD-0028,40,BDP-0903,PF-R309,"Price list 8 pages, region South West",200,ea,0.42
+BD-0028,50,BDP-0904,PF-R312,"Price list 8 pages, region Wales",520,ea,0.42
+BD-0028,60,BDP-0905,PF-R315,"Order pad, 50 sheets, region North",400,ea,1.85
+BD-0028,70,BDP-0906,PF-R318,"Order pad, 50 sheets, region Midlands",560,ea,1.85
+BD-0028,80,BDP-0907,PF-R321,"Order pad, 50 sheets, region South East",280,ea,1.85
+BD-0028,90,BDP-0908,PF-R324,"Order pad, 50 sheets, region South West",280,ea,1.85
+BD-0028,100,BDP-0909,PF-R327,"Order pad, 50 sheets, region Wales",560,ea,1.85
+BD-0028,110,BDP-0910,PF-R330,"Product card A6, region North",400,ea,0.12
+BD-0028,120,BDP-0911,PF-R333,"Product card A6, region Midlands",520,ea,0.12
+BD-0028,130,BDP-0912,PF-R336,"Product card A6, region South East",200,ea,0.12
+BD-0028,140,BDP-0913,PF-R339,"Product card A6, region South West",800,ea,0.12
+BD-0028,150,BDP-0914,PF-R342,"Product card A6, region Wales",400,ea,0.12
+BD-0028,160,BDP-0915,PF-R345,"Window sticker 20 cm, region North",200,ea,0.67
+BD-0028,170,BDP-0916,PF-R348,"Window sticker 20 cm, region Midlands",280,ea,0.67
+BD-0028,180,BDP-0917,PF-R351,"Window sticker 20 cm, region South East",640,ea,0.67
+BD-0028,190,BDP-0918,PF-R354,"Window sticker 20 cm, region South West",560,ea,0.67
+BD-0028,200,BDP-0919,PF-R357,"Window sticker 20 cm, region Wales",760,ea,0.67
+BD-0028,210,BDP-0920,PF-R360,"Sample box, printed, region North",520,ea,2.38
+BD-0028,220,BDP-0921,PF-R363,"Sample box, printed, region Midlands",560,ea,2.38
+BD-0028,230,BDP-0922,PF-R366,"Sample box, printed, region South East",880,ea,2.38
+BD-0028,240,BDP-0923,PF-R369,"Sample box, printed, region South West",760,ea,2.38
+BD-0028,250,BDP-0924,PF-R372,"Sample box, printed, region Wales",200,ea,2.38
+BD-0028,260,BDP-0925,PF-R375,"Loyalty card, plastic, region North",640,ea,0.29
+BD-0028,270,BDP-0926,PF-R378,"Loyalty card, plastic, region Midlands",640,ea,0.29
+BD-0028,280,BDP-0927,PF-R381,"Loyalty card, plastic, region South East",200,ea,0.29
+BD-0028,290,BDP-0928,PF-R384,"Loyalty card, plastic, region South West",760,ea,0.29
+BD-0028,300,BDP-0929,PF-R387,"Loyalty card, plastic, region Wales",880,ea,0.29
+BD-0028,310,BDP-0930,PF-R390,"Shelf talker, all regions",560,ea,0.51
+BD-0029,10,BDC-0300,APA-M01,Office move: inventory of equipment,3,day,760
+BD-0029,20,BDC-0301,APA-M02,Office move: seating plan,2,day,760
+BD-0029,30,BDC-0302,APA-M03,Server migration: risk workshop,1,day,960
+BD-0029,40,BDC-0303,APA-M04,Server migration: runbook,4,day,760
+BD-0029,50,BDC-0304,APA-M05,Server migration: rehearsal,2,day,760
+BD-0029,60,BDC-0305,APA-M06,Server migration: weekend cutover support,14,hour,110
+BD-0029,70,BDC-0306,APA-M07,Network design review,2,day,960
+BD-0029,80,BDC-0307,APA-M08,Network cabling: tender documents,3,day,760
+BD-0029,90,BDC-0308,APA-M09,Network cabling: bid comparison,2,day,520
+BD-0029,100,BDC-0309,APA-M10,Meeting rooms: requirements,3,day,520
+BD-0029,110,BDC-0310,APA-M11,Meeting rooms: acceptance test,11,hour,65
+BD-0029,120,BDC-0311,APA-M12,Printer concept,2,day,520
+BD-0029,130,BDC-0312,APA-M13,Access control concept,2,day,760
+BD-0029,140,BDC-0313,APA-M14,Backup concept,3,day,760
+BD-0029,150,BDC-0314,APA-M15,"Backup restore test, supervision",9,hour,95
+BD-0029,160,BDC-0315,APA-M16,"Test host, new, 1U rack mount, 32 cores, 128 GB RAM, with rails",1,ea,3150
+BD-0029,170,BDC-0316,APA-M17,"Telephone number porting, coordination",17,hour,65
+BD-0029,180,BDC-0317,APA-M18,Supplier meetings,12,hour,95
+BD-0029,190,BDC-0318,APA-M19,Data protection check,1,day,960
+BD-0029,200,BDC-0319,APA-M20,Budget tracking,4,day,520
+BD-0029,210,BDC-0320,APA-M21,Staff information evening,2,ea,480
+BD-0029,220,BDC-0321,APA-M22,"Move weekend, floor managers",36,hour,65
+BD-0029,230,BDC-0322,APA-M23,Defects list and follow-up,3,day,520
+BD-0029,240,BDC-0323,APA-M24,Handover file,1,ea,890
+BD-0029,250,BDC-0324,APA-M25,Lessons learned session,1,ea,640
+BD-0030,10,BDP-1000,PF-S401,"Door sign 15 x 15 cm, ground floor",1,ea,11.40
+BD-0030,20,BDP-1001,PF-S402,"Room number, brushed steel, ground floor",9,ea,8.75
+BD-0030,30,BDP-1002,PF-S403,"Fire exit sign, luminous, ground floor",1,ea,14.20
+BD-0030,40,BDP-1003,PF-S404,"Floor plan in frame A3, ground floor",3,ea,38.60
+BD-0030,50,BDP-1004,PF-S405,"Glass film, strip 2 m, ground floor",2,ea,19.90
+BD-0030,60,BDP-1005,PF-S406,"Directory board, ground floor",11,ea,146.00
+BD-0030,70,BDP-1006,PF-S407,"Toilet sign, pair, ground floor",4,ea,17.30
+BD-0030,80,BDP-1007,PF-S408,"Lift sign, ground floor",7,ea,22.85
+BD-0030,90,BDP-1008,PF-S409,"Recycling label set, ground floor",7,ea,6.15
+BD-0030,100,BDP-1009,PF-S410,"Meeting room slider free/busy, ground floor",4,ea,24.50
+BD-0030,110,BDP-1010,PF-S411,"Kitchen notice, laminated, ground floor",11,ea,5.35
+BD-0030,120,BDP-1011,PF-S412,"Hanging sign, double sided, ground floor",2,ea,57.25
+BD-0030,130,BDP-1012,PF-S413,"Door sign 15 x 15 cm, first floor",3,ea,11.40
+BD-0030,140,BDP-1013,PF-S414,"Room number, brushed steel, first floor",1,ea,8.75
+BD-0030,150,BDP-1014,PF-S415,"Fire exit sign, luminous, first floor",9,ea,14.20
+BD-0030,160,BDP-1015,PF-S416,"Floor plan in frame A3, first floor",1,ea,38.60
+BD-0030,170,BDP-1016,PF-S417,"Glass film, strip 2 m, first floor",3,ea,19.90
+BD-0030,180,BDP-1017,PF-S418,"Directory board, first floor",2,ea,146.00
+BD-0030,190,BDP-1018,PF-S419,"Toilet sign, pair, first floor",11,ea,17.30
+BD-0030,200,BDP-1019,PF-S420,"Lift sign, first floor",4,ea,22.85
+BD-0030,210,BDP-1020,PF-S421,"Recycling label set, first floor",7,ea,6.15
+BD-0030,220,BDP-1021,PF-S422,"Meeting room slider free/busy, first floor",7,ea,24.50
+BD-0030,230,BDP-1022,PF-S423,"Kitchen notice, laminated, first floor",4,ea,5.35
+BD-0030,240,BDP-1023,PF-S424,"Hanging sign, double sided, first floor",11,ea,57.25
+BD-0030,250,BDP-1024,PF-S425,"Door sign 15 x 15 cm, second floor",2,ea,11.40
+BD-0030,260,BDP-1025,PF-S426,"Room number, brushed steel, second floor",3,ea,8.75
+BD-0030,270,BDP-1026,PF-S427,"Fire exit sign, luminous, second floor",1,ea,14.20
+BD-0030,280,BDP-1027,PF-S428,"Floor plan in frame A3, second floor",9,ea,38.60
+BD-0030,290,BDP-1028,PF-S429,"Glass film, strip 2 m, second floor",1,ea,19.90
+BD-0030,300,BDP-1029,PF-S430,"Directory board, second floor",3,ea,146.00
+BD-0030,310,BDP-1030,PF-S431,"Toilet sign, pair, second floor",2,ea,17.30
+BD-0030,320,BDP-1031,PF-S432,"Lift sign, second floor",11,ea,22.85
+BD-0030,330,BDP-1032,PF-S433,"Recycling label set, second floor",4,ea,6.15
+BD-0030,340,BDP-1033,PF-S434,"Meeting room slider free/busy, second floor",7,ea,24.50
+BD-0030,350,BDP-1034,PF-S435,"Kitchen notice, laminated, second floor",7,ea,5.35
+BD-0030,360,BDP-1035,PF-S436,"Hanging sign, double sided, second floor",4,ea,57.25
+BD-0030,370,BDP-1036,PF-S437,"Door sign 15 x 15 cm, third floor",11,ea,11.40
+BD-0030,380,BDP-1037,PF-S438,"Room number, brushed steel, third floor",2,ea,8.75
+BD-0030,390,BDP-1038,PF-S439,"Fire exit sign, luminous, third floor",3,ea,14.20
+BD-0030,400,BDP-1039,PF-S440,"Floor plan in frame A3, third floor",1,ea,38.60
+BD-0030,410,BDP-1040,PF-S441,"Glass film, strip 2 m, third floor",9,ea,19.90
+BD-0030,420,BDP-1041,PF-S442,"Directory board, third floor",1,ea,146.00
+BD-0030,430,BDP-1042,PF-S443,"Toilet sign, pair, third floor",3,ea,17.30
+BD-0030,440,BDP-1043,PF-S444,"Lift sign, third floor",2,ea,22.85
+BD-0030,450,BDP-1044,PF-S445,"Recycling label set, third floor",11,ea,6.15
+BD-0030,460,BDP-1045,PF-S446,"Meeting room slider free/busy, third floor",4,ea,24.50
+BD-0030,470,BDP-1046,PF-S447,"Kitchen notice, laminated, third floor",7,ea,5.35
+BD-0030,480,BDP-1047,PF-S448,"Hanging sign, double sided, third floor",7,ea,57.25
+BD-0030,490,BDP-1048,PF-S449,"Door sign 15 x 15 cm, fourth floor",4,ea,11.40
+BD-0030,500,BDP-1049,PF-S450,"Room number, brushed steel, fourth floor",11,ea,8.75
+BD-0030,510,BDP-1050,PF-S451,"Fire exit sign, luminous, fourth floor",2,ea,14.20
+BD-0030,520,BDP-1051,PF-S452,"Floor plan in frame A3, fourth floor",3,ea,38.60
+BD-0030,530,BDP-1052,PF-S453,"Glass film, strip 2 m, fourth floor",1,ea,19.90
+BD-0030,540,BDP-1053,PF-S454,"Directory board, fourth floor",9,ea,146.00
+BD-0030,550,BDP-1054,PF-S455,"Toilet sign, pair, fourth floor",1,ea,17.30
+BD-0030,560,BDP-1055,PF-S456,"Lift sign, fourth floor",3,ea,22.85
+BD-0030,570,BDP-1056,PF-S457,"Recycling label set, fourth floor",2,ea,6.15
+BD-0030,580,BDP-1057,PF-S458,"Meeting room slider free/busy, fourth floor",11,ea,24.50
+BD-0031,10,BDS-0002,MC4114,"Copier paper A3 80 gsm, white",3,ream,8.20
+BD-0031,20,BDS-0004,MC4128,"Lever arch file A4 75 mm, black",19,ea,2.60
+BD-0031,30,BDS-0006,MC4142,"Lever arch file A4 50 mm, black",17,ea,2.45
+BD-0031,40,BDS-0007,MC4149,"Suspension file foolscap, green",25,box,14.80
+BD-0031,50,BDS-0008,MC4156,Subject dividers 10-part,15,set,1.15
+BD-0031,60,BDS-0009,MC4163,"Punched pockets A4, 50 micron",15,box,4.35
+BD-0031,70,BDS-0013,MC4191,"Ballpoint pen medium, blue",25,box,5.90
+BD-0031,80,BDS-0014,MC4198,"Ballpoint pen medium, black",17,box,5.90
+BD-0031,90,BDS-0017,MC4219,"Highlighter, pink",19,ea,0.62
+BD-0031,100,BDS-0018,MC4226,"Whiteboard marker bullet tip, assorted",3,set,4.70
+BD-0031,110,BDS-0019,MC4233,Whiteboard cleaning spray 250 ml,25,ea,3.10
+BD-0031,120,BDS-0020,MC4240,Correction tape 5 mm x 8 m,29,ea,3.45
+BD-0031,130,BDS-0021,MC4247,Adhesive notes 76 x 76 mm,15,pack,4.95
+BD-0031,140,BDS-0022,MC4254,Adhesive notes 38 x 51 mm,11,pack,3.80
+BD-0031,150,BDS-0023,MC4261,Clear tape 19 mm x 33 m,17,roll,0.74
+BD-0031,160,BDS-0025,MC4275,Desk tape dispenser,5,ea,4.25
+BD-0031,170,BDS-0027,MC4289,"Staples 26/6, 5000",3,box,1.05
+BD-0031,180,BDS-0028,MC4296,"Paper clips 32 mm, 1000",11,box,2.20
+BD-0031,190,BDS-0029,MC4303,Fold-back clips 25 mm,29,box,1.95
+BD-0031,200,BDS-0030,MC4310,Scissors 210 mm,29,ea,2.85
+BD-0031,210,BDS-0031,MC4317,Steel ruler 300 mm,11,ea,1.70
+BD-0031,220,BDS-0034,MC4338,"Desk pad planner A2, 2027",3,ea,6.40
+BD-0031,230,BDS-0035,MC4345,Wall calendar 2027,5,ea,5.15
+BD-0031,240,BDS-0038,MC4366,"Paper towels Z-fold, 3000",17,case,16.90
+BD-0031,250,BDS-0039,MC4373,"Toilet tissue 2-ply, 36 rolls",11,case,13.75
+BD-0031,260,BDS-0040,MC4380,Washing-up liquid 1 litre,15,ea,1.85
+BD-0031,270,BDS-0041,MC4387,"Dishwasher tablets, 100",29,box,11.20
+BD-0031,280,BDS-0042,MC4394,Bin liners 80 litres,25,roll,3.65
+BD-0031,290,BDS-0043,MC4401,"Surface wipes, 200",3,tub,5.45
+BD-0031,300,BDS-0044,MC4408,"First aid refill, 20 persons",19,ea,12.60
+BD-0031,310,BDS-0045,MC4415,"Nitrile gloves size M, 100",17,box,6.85
+BD-0031,320,BDS-0047,MC4429,"Tea bags, 440",25,box,9.30
+BD-0031,330,BDS-0048,MC4436,Long-life milk 1 litre,15,ea,1.12
+BD-0031,340,BDS-0049,MC4443,Granulated sugar 1 kg,15,bag,1.28
+BD-0031,350,BDS-0050,MC4450,Oat biscuits 300 g,25,ea,1.65
+BD-0031,360,BDS-0051,MC4457,Style guide for business writing (book),17,ea,14.50
+BD-0031,370,BDS-0052,MC4464,UK road atlas 2027 (book),19,ea,12.25
+BD-0031,380,BDS-0053,MC4471,"Still water 500 ml, 24",3,case,4.80

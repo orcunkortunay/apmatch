@@ -1,0 +1,138 @@
+{% extends "base.html" %}
+{% block title %}{{ invoice.invoice_number if invoice and invoice.invoice_number else item.filename }}{% endblock %}
+{% block nav_queue %}aria-current="page"{% endblock %}
+{% block main %}
+{% set outcome = r.decision.outcome.value %}
+<p class="back"><a href="/c/{{ company }}">All invoices</a></p>
+{% if known %}<p class="notice" role="status">This exact file was already uploaded. Here is the earlier result.</p>{% endif %}
+<div class="head">
+  <div>
+    <h1>{{ r.vendor_name or 'Unknown vendor' }}</h1>
+    <p class="muted">
+      {% if invoice %}{{ 'Credit note' if invoice.doc_type == 'credit_note' else 'Invoice' }} {{ invoice.invoice_number or 'without a number' }}{% if invoice.invoice_date %}, {{ invoice.invoice_date|day }}{% endif %}{% if r.payment_due %}, due {{ r.payment_due|day }}{% endif %}{% if invoice.po_numbers %}, order {{ invoice.po_numbers|join(', ') }}{% endif %}{% else %}{{ item.filename }}{% endif %}
+    </p>
+  </div>
+  {% if invoice and invoice.gross_total is not none %}<p class="total">{{ invoice|signed }} <small>{{ invoice.currency or '' }}</small></p>{% endif %}
+</div>
+
+<div class="columns">
+<div class="left">
+  <section class="verdict {{ outcome }}">
+    <h2>{{ {'approve': 'Can be approved', 'review': 'Needs a closer look', 'reject': 'Do not pay'}[outcome] }}</h2>
+    {% if r.investigation %}
+    <p>{{ r.investigation.summary }}</p>
+    {% if r.investigation.likely_cause %}<p><strong>Likely cause:</strong> {{ r.investigation.likely_cause }}</p>{% endif %}
+    {% if r.investigation.escalate and r.investigation.escalation_reason %}<p><strong>Raised by the agent:</strong> {{ r.investigation.escalation_reason }}</p>{% endif %}
+    {% if r.investigation.next_steps %}<ul>{% for step in r.investigation.next_steps %}<li>{{ step }}</li>{% endfor %}</ul>{% endif %}
+    <p class="muted small">{% if r.investigation.author == 'llm' %}Written by the AI agent after {{ r.investigation.tool_calls|length }} lookup{{ 's' if r.investigation.tool_calls|length != 1 }} in orders, receipts, history and policies. The findings below come from fixed rules.{% else %}Written from fixed rules, without AI.{% if r.investigation.error %} The AI agent was not available: {{ r.investigation.error }}.{% endif %}{% endif %}</p>
+    {% else %}<p>{{ r.decision.reasons[0] }}</p>{% endif %}
+  </section>
+
+  {% if r.findings %}
+  <section>
+    <h2>Findings</h2>
+    <ul class="findings">
+    {% for level in ['block', 'review', 'info'] %}{% for f in r.findings if f.severity.value == level %}
+      <li class="{{ f.severity.value }}">
+        <h3>{{ f.title }}</h3>
+        <p>{{ f.message }}</p>
+        <p class="muted small">{{ {'block': 'Stops payment', 'review': 'Needs a person', 'info': 'For information'}[f.severity.value] }} · {{ f.owner|role }}</p>
+        {% if f.citation %}<details><summary>{{ f.citation.section }}</summary><p>{{ f.citation.text }}</p><p class="muted small">{{ f.citation.document }}</p></details>{% endif %}
+      </li>
+    {% endfor %}{% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  {% if lines %}
+  {% set receipts = lines|map('last')|rejectattr('received', 'none')|list|length %}
+  {% set span = 6 if receipts else 5 %}
+  <section>
+    <h2>Lines compared with the order</h2>
+    <div class="scroll">
+    <table class="lines">
+      <thead><tr><th>Item</th><th class="num">Invoiced</th><th class="num">Ordered</th>{% if receipts %}<th class="num">Received</th>{% endif %}<th class="num">Price</th><th class="num">Order price</th><th class="num">Total</th></tr></thead>
+      <tbody>
+      {% for line, m in lines %}
+      <tr {{ 'class=flagged' if line.line_no in flagged }}>
+        <td>{{ line.description }}<span class="muted small">{{ line.sku or '' }}{% if m.po_number %}{{ ', ' if line.sku }}{{ m.po_number }} line {{ m.po_line }}, by {{ m.method }}{% else %}{{ ', ' if line.sku }}no order line{% endif %}</span></td>
+        <td class="num">{{ line.quantity|qty }} {{ line.unit or '' }}{% if m.quantity_in_po_unit is not none and m.quantity_in_po_unit != line.quantity %}<span class="muted small">{{ m.quantity_in_po_unit|qty }} {{ m.po_unit or '' }}</span>{% endif %}{% if m.previously_invoiced %}<span class="muted small">{{ m.previously_invoiced|qty }} earlier</span>{% endif %}</td>
+        <td class="num">{{ m.ordered|qty }}</td>
+        {% if receipts %}<td class="num">{% if m.received is not none %}{{ m.received|qty }}{% else %}<span class="muted">n/a</span>{% endif %}</td>{% endif %}
+        <td class="num">{{ line.unit_price|money }}{% if m.price_in_po_unit is not none and m.price_in_po_unit != line.unit_price %}<span class="muted small">{{ m.price_in_po_unit|money }} / {{ m.po_unit }}</span>{% endif %}</td>
+        <td class="num">{{ m.po_price|money }}</td>
+        <td class="num">{{ line.line_total|money }}</td>
+      </tr>
+      {% endfor %}
+      </tbody>
+      <tfoot>
+        {% for c in invoice.charges %}<tr><td colspan="{{ span }}">{{ c.description }}</td><td class="num">{{ c.amount|money }}</td></tr>{% endfor %}
+        <tr><td colspan="{{ span }}">Net</td><td class="num">{{ invoice.net_total|money }}</td></tr>
+        <tr><td colspan="{{ span }}">Tax</td><td class="num">{{ invoice.tax_total|money }}</td></tr>
+        <tr class="sum"><td colspan="{{ span }}">Total</td><td class="num">{{ invoice.gross_total|money }}</td></tr>
+      </tfoot>
+    </table>
+    </div>
+  </section>
+  {% endif %}
+
+  {% if r.investigation and r.investigation.vendor_message and item.status != 'approved' %}
+  <section>
+    <h2>Draft for the vendor</h2>
+    <p class="muted small">Nothing is sent automatically.</p>
+    <pre id="draft">{{ r.investigation.vendor_message }}</pre>
+    <button type="button" onclick="navigator.clipboard.writeText(document.getElementById('draft').textContent).then(() => this.textContent = 'Copied')">Copy text</button>
+  </section>
+  {% endif %}
+
+  <section>
+    <h2>History</h2>
+    <ol class="events">
+    {% for e in events %}
+      <li><strong>{{ e.action|words|capitalize }}</strong> by {{ e.actor }}{% if e.detail.role %} ({{ e.detail.role|role }}){% endif %}<span class="muted small">{{ e.at.replace('T', ' ').replace('+00:00', ' UTC') }}</span>{% if e.detail.comment %}<p>{{ e.detail.comment }}</p>{% endif %}</li>
+    {% endfor %}
+    </ol>
+    <details><summary>Processing steps</summary><ul class="small">{% for t in r.trace %}<li>{{ t }}</li>{% endfor %}</ul></details>
+  </section>
+</div>
+
+<aside>
+  <section class="decision">
+    {% if item.status in ('open', 'on_hold') %}
+    <h2>Your decision</h2>
+    {% if item.status == 'on_hold' %}<p class="notice">On hold: {{ waiting_for }}</p>{% endif %}
+    {% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
+    <form method="post">
+      <label for="actor">Your name</label>
+      <input id="actor" name="actor" value="{{ form.actor or '' }}" autocomplete="name">
+      <label for="role">Your role</label>
+      <select id="role" name="role">{% for role in profile.approval.roles %}<option value="{{ role }}" {{ 'selected' if role == (form.role or needed) }}>{{ role|role }}</option>{% endfor %}</select>
+      <p class="muted small">Approval needs: {{ approver }}.</p>
+      <label for="comment">Comment</label>
+      <textarea id="comment" name="comment" rows="3">{{ form.comment or '' }}</textarea>
+      <div class="buttons">
+        <button name="action" value="approve" class="{{ 'primary' if outcome == 'approve' }}">Approve</button>
+        <button name="action" value="hold">Put on hold</button>
+        <button name="action" value="return">Return to vendor</button>
+        <button name="action" value="reject" class="{{ 'danger' if outcome == 'reject' }}">Reject</button>
+      </div>
+    </form>
+    <form method="post" action="/c/{{ company }}/invoices/{{ item.id }}/check" class="again">
+      <button>Check again</button>
+      <p class="muted small">Use this after a goods receipt was booked, or the order or vendor record was changed.</p>
+    </form>
+    {% else %}
+    <h2>{{ item.status|capitalize }}</h2>
+    <p>{{ (events|selectattr('action', 'equalto', item.status)|list|last).actor }} decided this.{% if exported %} It was exported on {{ exported[:10] }}.{% elif item.status == 'approved' %} It is part of the next export.{% endif %}</p>
+    {% endif %}
+  </section>
+  <section class="document">
+    <h2>Document</h2>
+    {% if item.filename.lower().endswith('.pdf') %}
+    <iframe src="/c/{{ company }}/invoices/{{ item.id }}/file#toolbar=0&navpanes=0&view=FitH" title="Original invoice"></iframe>
+    {% endif %}
+    <p><a href="/c/{{ company }}/invoices/{{ item.id }}/file" target="_blank">Open {{ item.filename }}</a></p>
+  </section>
+</aside>
+</div>
+{% endblock %}

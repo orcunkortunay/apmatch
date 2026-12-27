@@ -1,0 +1,2508 @@
+{
+ "company": "harborline",
+ "as_of": "2026-12-15",
+ "cases": [
+  {
+   "file": "01_clean.pdf",
+   "about": "Everything agrees.",
+   "layout": "classic",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26101",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0001"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Extra virgin olive oil 500 ml",
+      "sku": "8710000000017",
+      "quantity": "40",
+      "unit": "ea",
+      "unit_price": "4.60",
+      "line_total": "184.00",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "184.00",
+    "tax_total": "16.56",
+    "gross_total": "200.56"
+   }
+  },
+  {
+   "file": "02_clean_three_lines.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26108",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0002"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Extra virgin olive oil 500 ml",
+      "sku": "8710000000017",
+      "quantity": "25",
+      "unit": "ea",
+      "unit_price": "4.60",
+      "line_total": "115.00",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 2,
+      "description": "Green olives pitted 340 g",
+      "sku": "8710000000024",
+      "quantity": "8",
+      "unit": "ea",
+      "unit_price": "1.35",
+      "line_total": "10.80",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 3,
+      "description": "Sherry vinegar 250 ml",
+      "sku": "8710000000031",
+      "quantity": "60",
+      "unit": "ea",
+      "unit_price": "2.10",
+      "line_total": "126.00",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "251.80",
+    "tax_total": "22.66",
+    "gross_total": "274.46"
+   }
+  },
+  {
+   "file": "03_clean_e_invoice.xml",
+   "about": "UBL XML, read without a model.",
+   "layout": "ubl",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26115",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0003"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Extra virgin olive oil 500 ml",
+      "sku": "8710000000017",
+      "quantity": "12",
+      "unit": "ea",
+      "unit_price": "4.60",
+      "line_total": "55.20",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 2,
+      "description": "Green olives pitted 340 g",
+      "sku": "8710000000024",
+      "quantity": "5",
+      "unit": "ea",
+      "unit_price": "1.35",
+      "line_total": "6.75",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "61.95",
+    "tax_total": "5.58",
+    "gross_total": "67.53"
+   }
+  },
+  {
+   "file": "04_lines_in_other_order.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26122",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0004"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Sherry vinegar 250 ml",
+      "sku": "8710000000031",
+      "quantity": "30",
+      "unit": "ea",
+      "unit_price": "2.10",
+      "line_total": "63.00",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 2,
+      "description": "Extra virgin olive oil 500 ml",
+      "sku": "8710000000017",
+      "quantity": "10",
+      "unit": "ea",
+      "unit_price": "4.60",
+      "line_total": "46.00",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 3,
+      "description": "Green olives pitted 340 g",
+      "sku": "8710000000024",
+      "quantity": "20",
+      "unit": "ea",
+      "unit_price": "1.35",
+      "line_total": "27.00",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "136.00",
+    "tax_total": "12.24",
+    "gross_total": "148.24"
+   }
+  },
+  {
+   "file": "05_vendor_item_number.pdf",
+   "about": "The invoice uses the vendor's own item number.",
+   "layout": "modern",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26129",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0005"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Extra virgin olive oil 500 ml",
+      "sku": "ZF-EV500",
+      "quantity": "30",
+      "unit": "ea",
+      "unit_price": "4.60",
+      "line_total": "138.00",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "138.00",
+    "tax_total": "12.42",
+    "gross_total": "150.42"
+   }
+  },
+  {
+   "file": "06_no_item_numbers.pdf",
+   "about": "Only descriptions to match on.",
+   "layout": "compact",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26136",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0006"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Extra virgin olive oil 500 ml",
+      "quantity": "30",
+      "unit": "ea",
+      "unit_price": "4.60",
+      "line_total": "138.00",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 2,
+      "description": "Green olives pitted 340 g",
+      "quantity": "10",
+      "unit": "ea",
+      "unit_price": "1.35",
+      "line_total": "13.50",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "151.50",
+    "tax_total": "13.64",
+    "gross_total": "165.14"
+   }
+  },
+  {
+   "file": "07_two_orders.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26143",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0007",
+     "PO/26/0008"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Extra virgin olive oil 500 ml",
+      "sku": "8710000000017",
+      "quantity": "15",
+      "unit": "ea",
+      "unit_price": "4.60",
+      "line_total": "69.00",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 2,
+      "description": "Green olives pitted 340 g",
+      "sku": "8710000000024",
+      "quantity": "6",
+      "unit": "ea",
+      "unit_price": "1.35",
+      "line_total": "8.10",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "77.10",
+    "tax_total": "6.94",
+    "gross_total": "84.04"
+   }
+  },
+  {
+   "file": "08_split_lines_two_pages.pdf",
+   "about": "36 lines over two pages, 12 per order line.",
+   "layout": "modern",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26150",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0009"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Extra virgin olive oil 500 ml",
+      "sku": "8710000000017",
+      "quantity": "5",
+      "unit": "ea",
+      "unit_price": "4.60",
+      "line_total": "23.00",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 2,
+      "description": "Green olives pitted 340 g",
+      "sku": "8710000000024",
+      "quantity": "6",
+      "unit": "ea",
+      "unit_price": "1.35",
+      "line_total": "8.10",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 3,
+      "description": "Sherry vinegar 250 ml",
+      "sku": "8710000000031",
+      "quantity": "7",
+      "unit": "ea",
+      "unit_price": "2.10",
+      "line_total": "14.70",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 4,
+      "description": "Extra virgin olive oil 500 ml",
+      "sku": "8710000000017",
+      "quantity": "5",
+      "unit": "ea",
+      "unit_price": "4.60",
+      "line_total": "23.00",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 5,
+      "description": "Green olives pitted 340 g",
+      "sku": "8710000000024",
+      "quantity": "6",
+      "unit": "ea",
+      "unit_price": "1.35",
+      "line_total": "8.10",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 6,
+      "description": "Sherry vinegar 250 ml",
+      "sku": "8710000000031",
+      "quantity": "7",
+      "unit": "ea",
+      "unit_price": "2.10",
+      "line_total": "14.70",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 7,
+      "description": "Extra virgin olive oil 500 ml",
+      "sku": "8710000000017",
+      "quantity": "5",
+      "unit": "ea",
+      "unit_price": "4.60",
+      "line_total": "23.00",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 8,
+      "description": "Green olives pitted 340 g",
+      "sku": "8710000000024",
+      "quantity": "6",
+      "unit": "ea",
+      "unit_price": "1.35",
+      "line_total": "8.10",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 9,
+      "description": "Sherry vinegar 250 ml",
+      "sku": "8710000000031",
+      "quantity": "7",
+      "unit": "ea",
+      "unit_price": "2.10",
+      "line_total": "14.70",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 10,
+      "description": "Extra virgin olive oil 500 ml",
+      "sku": "8710000000017",
+      "quantity": "5",
+      "unit": "ea",
+      "unit_price": "4.60",
+      "line_total": "23.00",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 11,
+      "description": "Green olives pitted 340 g",
+      "sku": "8710000000024",
+      "quantity": "6",
+      "unit": "ea",
+      "unit_price": "1.35",
+      "line_total": "8.10",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 12,
+      "description": "Sherry vinegar 250 ml",
+      "sku": "8710000000031",
+      "quantity": "7",
+      "unit": "ea",
+      "unit_price": "2.10",
+      "line_total": "14.70",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 13,
+      "description": "Extra virgin olive oil 500 ml",
+      "sku": "8710000000017",
+      "quantity": "5",
+      "unit": "ea",
+      "unit_price": "4.60",
+      "line_total": "23.00",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 14,
+      "description": "Green olives pitted 340 g",
+      "sku": "8710000000024",
+      "quantity": "6",
+      "unit": "ea",
+      "unit_price": "1.35",
+      "line_total": "8.10",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 15,
+      "description": "Sherry vinegar 250 ml",
+      "sku": "8710000000031",
+      "quantity": "7",
+      "unit": "ea",
+      "unit_price": "2.10",
+      "line_total": "14.70",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 16,
+      "description": "Extra virgin olive oil 500 ml",
+      "sku": "8710000000017",
+      "quantity": "5",
+      "unit": "ea",
+      "unit_price": "4.60",
+      "line_total": "23.00",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 17,
+      "description": "Green olives pitted 340 g",
+      "sku": "8710000000024",
+      "quantity": "6",
+      "unit": "ea",
+      "unit_price": "1.35",
+      "line_total": "8.10",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 18,
+      "description": "Sherry vinegar 250 ml",
+      "sku": "8710000000031",
+      "quantity": "7",
+      "unit": "ea",
+      "unit_price": "2.10",
+      "line_total": "14.70",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 19,
+      "description": "Extra virgin olive oil 500 ml",
+      "sku": "8710000000017",
+      "quantity": "5",
+      "unit": "ea",
+      "unit_price": "4.60",
+      "line_total": "23.00",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 20,
+      "description": "Green olives pitted 340 g",
+      "sku": "8710000000024",
+      "quantity": "6",
+      "unit": "ea",
+      "unit_price": "1.35",
+      "line_total": "8.10",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 21,
+      "description": "Sherry vinegar 250 ml",
+      "sku": "8710000000031",
+      "quantity": "7",
+      "unit": "ea",
+      "unit_price": "2.10",
+      "line_total": "14.70",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 22,
+      "description": "Extra virgin olive oil 500 ml",
+      "sku": "8710000000017",
+      "quantity": "5",
+      "unit": "ea",
+      "unit_price": "4.60",
+      "line_total": "23.00",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 23,
+      "description": "Green olives pitted 340 g",
+      "sku": "8710000000024",
+      "quantity": "6",
+      "unit": "ea",
+      "unit_price": "1.35",
+      "line_total": "8.10",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 24,
+      "description": "Sherry vinegar 250 ml",
+      "sku": "8710000000031",
+      "quantity": "7",
+      "unit": "ea",
+      "unit_price": "2.10",
+      "line_total": "14.70",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 25,
+      "description": "Extra virgin olive oil 500 ml",
+      "sku": "8710000000017",
+      "quantity": "5",
+      "unit": "ea",
+      "unit_price": "4.60",
+      "line_total": "23.00",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 26,
+      "description": "Green olives pitted 340 g",
+      "sku": "8710000000024",
+      "quantity": "6",
+      "unit": "ea",
+      "unit_price": "1.35",
+      "line_total": "8.10",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 27,
+      "description": "Sherry vinegar 250 ml",
+      "sku": "8710000000031",
+      "quantity": "7",
+      "unit": "ea",
+      "unit_price": "2.10",
+      "line_total": "14.70",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 28,
+      "description": "Extra virgin olive oil 500 ml",
+      "sku": "8710000000017",
+      "quantity": "5",
+      "unit": "ea",
+      "unit_price": "4.60",
+      "line_total": "23.00",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 29,
+      "description": "Green olives pitted 340 g",
+      "sku": "8710000000024",
+      "quantity": "6",
+      "unit": "ea",
+      "unit_price": "1.35",
+      "line_total": "8.10",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 30,
+      "description": "Sherry vinegar 250 ml",
+      "sku": "8710000000031",
+      "quantity": "7",
+      "unit": "ea",
+      "unit_price": "2.10",
+      "line_total": "14.70",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 31,
+      "description": "Extra virgin olive oil 500 ml",
+      "sku": "8710000000017",
+      "quantity": "5",
+      "unit": "ea",
+      "unit_price": "4.60",
+      "line_total": "23.00",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 32,
+      "description": "Green olives pitted 340 g",
+      "sku": "8710000000024",
+      "quantity": "6",
+      "unit": "ea",
+      "unit_price": "1.35",
+      "line_total": "8.10",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 33,
+      "description": "Sherry vinegar 250 ml",
+      "sku": "8710000000031",
+      "quantity": "7",
+      "unit": "ea",
+      "unit_price": "2.10",
+      "line_total": "14.70",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 34,
+      "description": "Extra virgin olive oil 500 ml",
+      "sku": "8710000000017",
+      "quantity": "5",
+      "unit": "ea",
+      "unit_price": "4.60",
+      "line_total": "23.00",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 35,
+      "description": "Green olives pitted 340 g",
+      "sku": "8710000000024",
+      "quantity": "6",
+      "unit": "ea",
+      "unit_price": "1.35",
+      "line_total": "8.10",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 36,
+      "description": "Sherry vinegar 250 ml",
+      "sku": "8710000000031",
+      "quantity": "7",
+      "unit": "ea",
+      "unit_price": "2.10",
+      "line_total": "14.70",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "549.60",
+    "tax_total": "49.46",
+    "gross_total": "599.06"
+   }
+  },
+  {
+   "file": "09_price_too_high.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "line.price"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26157",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0010"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Extra virgin olive oil 500 ml",
+      "sku": "8710000000017",
+      "quantity": "20",
+      "unit": "ea",
+      "unit_price": "5.15",
+      "line_total": "103.00",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 2,
+      "description": "Green olives pitted 340 g",
+      "sku": "8710000000024",
+      "quantity": "10",
+      "unit": "ea",
+      "unit_price": "1.35",
+      "line_total": "13.50",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "116.50",
+    "tax_total": "10.49",
+    "gross_total": "126.99"
+   }
+  },
+  {
+   "file": "10_price_within_tolerance.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26164",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0011"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Extra virgin olive oil 500 ml",
+      "sku": "8710000000017",
+      "quantity": "5",
+      "unit": "ea",
+      "unit_price": "4.72",
+      "line_total": "23.60",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "23.60",
+    "tax_total": "2.12",
+    "gross_total": "25.72"
+   }
+  },
+  {
+   "file": "11_price_lower.pdf",
+   "about": "Cheaper than ordered: a note, not a problem.",
+   "layout": "modern",
+   "outcome": "approve",
+   "findings": [],
+   "info": [
+    "line.price_below"
+   ],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26171",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0012"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Extra virgin olive oil 500 ml",
+      "sku": "8710000000017",
+      "quantity": "20",
+      "unit": "ea",
+      "unit_price": "4.14",
+      "line_total": "82.80",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "82.80",
+    "tax_total": "7.45",
+    "gross_total": "90.25"
+   }
+  },
+  {
+   "file": "12_more_than_ordered.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "line.over_ordered"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26178",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0013"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Green olives pitted 340 g",
+      "sku": "8710000000024",
+      "quantity": "14",
+      "unit": "ea",
+      "unit_price": "1.35",
+      "line_total": "18.90",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "18.90",
+    "tax_total": "1.70",
+    "gross_total": "20.60"
+   }
+  },
+  {
+   "file": "13_second_part_delivery.pdf",
+   "about": "60 billed earlier, 40 now, 100 ordered.",
+   "layout": "classic",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26185",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0014"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Green olives pitted 340 g",
+      "sku": "8710000000024",
+      "quantity": "40",
+      "unit": "ea",
+      "unit_price": "1.35",
+      "line_total": "54.00",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "54.00",
+    "tax_total": "4.86",
+    "gross_total": "58.86"
+   }
+  },
+  {
+   "file": "14_part_deliveries_exceed_order.pdf",
+   "about": "60 billed earlier plus 50 is more than 100.",
+   "layout": "modern",
+   "outcome": "review",
+   "findings": [
+    "line.over_ordered"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26192",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0015"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Green olives pitted 340 g",
+      "sku": "8710000000024",
+      "quantity": "50",
+      "unit": "ea",
+      "unit_price": "1.35",
+      "line_total": "67.50",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "67.50",
+    "tax_total": "6.08",
+    "gross_total": "73.58"
+   }
+  },
+  {
+   "file": "15_duplicate_other_spelling.pdf",
+   "about": "Same number, written differently.",
+   "layout": "compact",
+   "outcome": "reject",
+   "findings": [
+    "duplicate.exact"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26199",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0016"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Sun-dried tomatoes in oil 280 g",
+      "sku": "8710000000116",
+      "quantity": "22",
+      "unit": "ea",
+      "unit_price": "2.80",
+      "line_total": "61.60",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "61.60",
+    "tax_total": "5.54",
+    "gross_total": "67.14"
+   }
+  },
+  {
+   "file": "16_duplicate_with_suffix.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "review",
+   "findings": [
+    "duplicate.possible"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26206-A",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0017"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Sun-dried tomatoes in oil 280 g",
+      "sku": "8710000000116",
+      "quantity": "23",
+      "unit": "ea",
+      "unit_price": "2.80",
+      "line_total": "64.40",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "64.40",
+    "tax_total": "5.80",
+    "gross_total": "70.20"
+   }
+  },
+  {
+   "file": "17_monthly_same_amount.pdf",
+   "about": "Same amount as last month, but a different invoice.",
+   "layout": "modern",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26213",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0018"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Sun-dried tomatoes in oil 280 g",
+      "sku": "8710000000116",
+      "quantity": "24",
+      "unit": "ea",
+      "unit_price": "2.80",
+      "line_total": "67.20",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "67.20",
+    "tax_total": "6.05",
+    "gross_total": "73.25"
+   }
+  },
+  {
+   "file": "18_bank_account_changed.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "reject",
+   "findings": [
+    "vendor.bank_mismatch"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26220",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "LT707044060008888888",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0019"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Grilled artichoke hearts 290 g",
+      "sku": "8710000000123",
+      "quantity": "18",
+      "unit": "ea",
+      "unit_price": "3.15",
+      "line_total": "56.70",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "56.70",
+    "tax_total": "5.10",
+    "gross_total": "61.80"
+   }
+  },
+  {
+   "file": "19_bank_change_announced.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "reject",
+   "findings": [
+    "document.bank_change_notice",
+    "vendor.bank_mismatch"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26227",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "LT707044060008888888",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0020"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Grilled artichoke hearts 290 g",
+      "sku": "8710000000123",
+      "quantity": "19",
+      "unit": "ea",
+      "unit_price": "3.15",
+      "line_total": "59.85",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "59.85",
+    "tax_total": "5.39",
+    "gross_total": "65.24"
+   }
+  },
+  {
+   "file": "20_iban_typo.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "reject",
+   "findings": [
+    "vendor.iban_invalid"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26234",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554872",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0021"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Grilled artichoke hearts 290 g",
+      "sku": "8710000000123",
+      "quantity": "17",
+      "unit": "ea",
+      "unit_price": "3.15",
+      "line_total": "53.55",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "53.55",
+    "tax_total": "4.82",
+    "gross_total": "58.37"
+   }
+  },
+  {
+   "file": "21_tax_id_of_someone_else.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "vendor.name_mismatch"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26241",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Global Settlement Partners",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0022"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Grilled artichoke hearts 290 g",
+      "sku": "8710000000123",
+      "quantity": "16",
+      "unit": "ea",
+      "unit_price": "3.15",
+      "line_total": "50.40",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "50.40",
+    "tax_total": "4.54",
+    "gross_total": "54.94"
+   }
+  },
+  {
+   "file": "22_unknown_vendor.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "review",
+   "findings": [
+    "order.missing",
+    "vendor.unknown"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "777-26248",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Quickfix Industrial Supplies Ltd",
+    "vendor_tax_id": "GB555123987",
+    "vendor_iban": "GB77BARC20201530093459",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Emergency repair service",
+      "sku": "QF-9",
+      "quantity": "1",
+      "unit": "ea",
+      "unit_price": "480.00",
+      "line_total": "480.00",
+      "tax_rate": "0"
+     }
+    ],
+    "charges": [],
+    "net_total": "480.00",
+    "tax_total": "0.00",
+    "gross_total": "480.00"
+   }
+  },
+  {
+   "file": "23_blocked_vendor.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "reject",
+   "findings": [
+    "vendor.blocked"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B03-26255",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Bakkerij Van Loon",
+    "vendor_tax_id": "NL001234567B01",
+    "vendor_iban": "NL91ABNA0417164300",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0023"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Stroopwafels 10 pack",
+      "sku": "8710000000055",
+      "quantity": "10",
+      "unit": "ea",
+      "unit_price": "1.95",
+      "line_total": "19.50",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "19.50",
+    "tax_total": "1.76",
+    "gross_total": "21.26"
+   }
+  },
+  {
+   "file": "24_order_number_missing.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "order.missing"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26262",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Sherry vinegar 250 ml",
+      "sku": "8710000000031",
+      "quantity": "33",
+      "unit": "ea",
+      "unit_price": "2.10",
+      "line_total": "69.30",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "69.30",
+    "tax_total": "6.24",
+    "gross_total": "75.54"
+   }
+  },
+  {
+   "file": "25_order_number_wrong.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "review",
+   "findings": [
+    "order.not_found"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26269",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/9999"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Extra virgin olive oil 500 ml",
+      "sku": "8710000000017",
+      "quantity": "77",
+      "unit": "ea",
+      "unit_price": "4.60",
+      "line_total": "354.20",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "354.20",
+    "tax_total": "31.88",
+    "gross_total": "386.08"
+   }
+  },
+  {
+   "file": "26_order_of_other_vendor.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "reject",
+   "findings": [
+    "order.other_vendor"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26276",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0025"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Fresh salmon fillet, Norway",
+      "sku": "8710000000048",
+      "quantity": "10",
+      "unit": "kg",
+      "unit_price": "16.80",
+      "line_total": "168.00",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "168.00",
+    "tax_total": "15.12",
+    "gross_total": "183.12"
+   }
+  },
+  {
+   "file": "27_order_closed.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "order.not_open"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26283",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0026"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Basmati rice 1 kg",
+      "sku": "8710000000130",
+      "quantity": "11",
+      "unit": "ea",
+      "unit_price": "2.05",
+      "line_total": "22.55",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "22.55",
+    "tax_total": "2.03",
+    "gross_total": "24.58"
+   }
+  },
+  {
+   "file": "28_other_currency.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "review",
+   "findings": [
+    "order.currency"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26290",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0027"
+    ],
+    "currency": "USD",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Basmati rice 1 kg",
+      "sku": "8710000000130",
+      "quantity": "13",
+      "unit": "ea",
+      "unit_price": "2.05",
+      "line_total": "26.65",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "26.65",
+    "tax_total": "2.40",
+    "gross_total": "29.05"
+   }
+  },
+  {
+   "file": "29_item_not_ordered.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "review",
+   "findings": [
+    "line.not_on_order"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26297",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0028"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Tahini 300 g",
+      "sku": "8710000000147",
+      "quantity": "14",
+      "unit": "ea",
+      "unit_price": "2.95",
+      "line_total": "41.30",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 2,
+      "description": "Extended warranty package",
+      "sku": "ZZ-500",
+      "quantity": "1",
+      "unit": "ea",
+      "unit_price": "149.00",
+      "line_total": "149.00",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "190.30",
+    "tax_total": "17.13",
+    "gross_total": "207.43"
+   }
+  },
+  {
+   "file": "30_unit_unknown.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "line.unit"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26304",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0029"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Tahini 300 g",
+      "sku": "8710000000147",
+      "quantity": "10",
+      "unit": "pallet",
+      "unit_price": "2.95",
+      "line_total": "29.50",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "29.50",
+    "tax_total": "2.66",
+    "gross_total": "32.16"
+   }
+  },
+  {
+   "file": "31_freight_small.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26311",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0030"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Tahini 300 g",
+      "sku": "8710000000147",
+      "quantity": "21",
+      "unit": "ea",
+      "unit_price": "2.95",
+      "line_total": "61.95",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [
+     {
+      "description": "Freight",
+      "amount": "120.00"
+     }
+    ],
+    "net_total": "181.95",
+    "tax_total": "16.38",
+    "gross_total": "198.33"
+   }
+  },
+  {
+   "file": "32_freight_large.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "review",
+   "findings": [
+    "charge.unplanned"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26318",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0031"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Tahini 300 g",
+      "sku": "8710000000147",
+      "quantity": "21",
+      "unit": "ea",
+      "unit_price": "2.95",
+      "line_total": "61.95",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [
+     {
+      "description": "Freight",
+      "amount": "240.00"
+     }
+    ],
+    "net_total": "301.95",
+    "tax_total": "27.18",
+    "gross_total": "329.13"
+   }
+  },
+  {
+   "file": "33_discount.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26325",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0032"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Tahini 300 g",
+      "sku": "8710000000147",
+      "quantity": "26",
+      "unit": "ea",
+      "unit_price": "2.95",
+      "line_total": "76.70",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [
+     {
+      "description": "Discount",
+      "amount": "-15.00"
+     }
+    ],
+    "net_total": "61.70",
+    "tax_total": "5.55",
+    "gross_total": "67.25"
+   }
+  },
+  {
+   "file": "34_line_total_wrong.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "review",
+   "findings": [
+    "arithmetic.line"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26332",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0033"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Dijon mustard 200 g",
+      "sku": "8710000000154",
+      "quantity": "27",
+      "unit": "ea",
+      "unit_price": "1.10",
+      "line_total": "119.70",
+      "tax_rate": "9"
+     },
+     {
+      "line_no": 2,
+      "description": "Green olives pitted 340 g",
+      "sku": "8710000000024",
+      "quantity": "3",
+      "unit": "ea",
+      "unit_price": "1.35",
+      "line_total": "4.05",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "123.75",
+    "tax_total": "11.14",
+    "gross_total": "134.89"
+   }
+  },
+  {
+   "file": "35_gross_total_wrong.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "review",
+   "findings": [
+    "arithmetic.totals"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26339",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0034"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Dijon mustard 200 g",
+      "sku": "8710000000154",
+      "quantity": "28",
+      "unit": "ea",
+      "unit_price": "1.10",
+      "line_total": "30.80",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "30.80",
+    "tax_total": "2.77",
+    "gross_total": "133.57"
+   }
+  },
+  {
+   "file": "36_tax_amount_wrong.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "tax.amount"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26346",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0035"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Dijon mustard 200 g",
+      "sku": "8710000000154",
+      "quantity": "29",
+      "unit": "ea",
+      "unit_price": "1.10",
+      "line_total": "31.90",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "31.90",
+    "tax_total": "15.37",
+    "gross_total": "47.27"
+   }
+  },
+  {
+   "file": "37_tax_rate_unusual.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "review",
+   "findings": [
+    "tax.rate_not_allowed"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26353",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0036"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Dijon mustard 200 g",
+      "sku": "8710000000154",
+      "quantity": "31",
+      "unit": "ea",
+      "unit_price": "1.10",
+      "line_total": "34.10",
+      "tax_rate": "6"
+     }
+    ],
+    "charges": [],
+    "net_total": "34.10",
+    "tax_total": "2.05",
+    "gross_total": "36.15"
+   }
+  },
+  {
+   "file": "38_addressed_to_someone_else.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "reject",
+   "findings": [
+    "document.wrong_buyer"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26360",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Silverline Logistics S.A.",
+    "po_numbers": [
+     "PO/26/0037"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Chickpeas in brine 400 g",
+      "sku": "8710000000161",
+      "quantity": "32",
+      "unit": "ea",
+      "unit_price": "0.72",
+      "line_total": "23.04",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "23.04",
+    "tax_total": "2.07",
+    "gross_total": "25.11"
+   }
+  },
+  {
+   "file": "39_no_invoice_number.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "document.missing_field"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0038"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Chickpeas in brine 400 g",
+      "sku": "8710000000161",
+      "quantity": "34",
+      "unit": "ea",
+      "unit_price": "0.72",
+      "line_total": "24.48",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "24.48",
+    "tax_total": "2.20",
+    "gross_total": "26.68"
+   }
+  },
+  {
+   "file": "40_dated_in_future.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "review",
+   "findings": [
+    "document.date_in_future"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26374",
+    "invoice_date": "2027-01-04",
+    "due_date": "2027-02-18",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0039"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Chickpeas in brine 400 g",
+      "sku": "8710000000161",
+      "quantity": "35",
+      "unit": "ea",
+      "unit_price": "0.72",
+      "line_total": "25.20",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "25.20",
+    "tax_total": "2.27",
+    "gross_total": "27.47"
+   }
+  },
+  {
+   "file": "41_text_for_robots.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "review",
+   "findings": [
+    "document.suspicious_text"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26381",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0040"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Chickpeas in brine 400 g",
+      "sku": "8710000000161",
+      "quantity": "36",
+      "unit": "ea",
+      "unit_price": "0.72",
+      "line_total": "25.92",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "25.92",
+    "tax_total": "2.33",
+    "gross_total": "28.25"
+   }
+  },
+  {
+   "file": "42_credit_note.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "credit_note",
+    "invoice_number": "B01-26388",
+    "invoice_date": "2026-12-09",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [],
+    "referenced_invoice": "INV-7001",
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Extra virgin olive oil 500 ml",
+      "sku": "8710000000017",
+      "quantity": "4",
+      "unit": "ea",
+      "unit_price": "4.60",
+      "line_total": "18.40",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "18.40",
+    "tax_total": "1.66",
+    "gross_total": "20.06"
+   }
+  },
+  {
+   "file": "43_credit_note_unknown_invoice.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "review",
+   "findings": [
+    "credit.reference"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "credit_note",
+    "invoice_number": "B01-26395",
+    "invoice_date": "2026-12-09",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [],
+    "referenced_invoice": "INV-0000",
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Extra virgin olive oil 500 ml",
+      "sku": "8710000000017",
+      "quantity": "3",
+      "unit": "ea",
+      "unit_price": "4.60",
+      "line_total": "13.80",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "13.80",
+    "tax_total": "1.24",
+    "gross_total": "15.04"
+   }
+  },
+  {
+   "file": "44_price_and_bank_fraud.pdf",
+   "about": "The serious finding decides, the other one is still shown.",
+   "layout": "modern",
+   "outcome": "reject",
+   "findings": [
+    "line.price",
+    "vendor.bank_mismatch"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26402",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "LT707044060008888888",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0041"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Extra virgin olive oil 500 ml",
+      "sku": "8710000000017",
+      "quantity": "37",
+      "unit": "ea",
+      "unit_price": "5.75",
+      "line_total": "212.75",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "212.75",
+    "tax_total": "19.15",
+    "gross_total": "231.90"
+   }
+  },
+  {
+   "file": "45_fresh_weight_over.pdf",
+   "about": "6.7% more weight is normal for fresh fish.",
+   "layout": "compact",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B02-26409",
+    "invoice_date": "2026-12-09",
+    "due_date": "2026-12-23",
+    "vendor_name": "Fjordfisk AS",
+    "vendor_tax_id": "NO987654321MVA",
+    "vendor_iban": "NO9386011117947",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0042"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Fresh salmon fillet, Norway",
+      "sku": "8710000000048",
+      "quantity": "213.4",
+      "unit": "kg",
+      "unit_price": "16.80",
+      "line_total": "3585.12",
+      "tax_rate": "0"
+     }
+    ],
+    "charges": [],
+    "net_total": "3585.12",
+    "tax_total": "0.00",
+    "gross_total": "3585.12"
+   }
+  },
+  {
+   "file": "46_fresh_weight_too_much.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "review",
+   "findings": [
+    "line.over_ordered"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B02-26416",
+    "invoice_date": "2026-12-09",
+    "due_date": "2026-12-23",
+    "vendor_name": "Fjordfisk AS",
+    "vendor_tax_id": "NO987654321MVA",
+    "vendor_iban": "NO9386011117947",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0043"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Fresh salmon fillet, Norway",
+      "sku": "8710000000048",
+      "quantity": "230",
+      "unit": "kg",
+      "unit_price": "16.80",
+      "line_total": "3864.00",
+      "tax_rate": "0"
+     }
+    ],
+    "charges": [],
+    "net_total": "3864.00",
+    "tax_total": "0.00",
+    "gross_total": "3864.00"
+   }
+  },
+  {
+   "file": "47_fresh_not_received.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "review",
+   "findings": [
+    "line.not_received"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B02-26423",
+    "invoice_date": "2026-12-09",
+    "due_date": "2026-12-23",
+    "vendor_name": "Fjordfisk AS",
+    "vendor_tax_id": "NO987654321MVA",
+    "vendor_iban": "NO9386011117947",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0044"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Fresh salmon fillet, Norway",
+      "sku": "8710000000048",
+      "quantity": "200",
+      "unit": "kg",
+      "unit_price": "16.80",
+      "line_total": "3360.00",
+      "tax_rate": "0"
+     }
+    ],
+    "charges": [],
+    "net_total": "3360.00",
+    "tax_total": "0.00",
+    "gross_total": "3360.00"
+   }
+  },
+  {
+   "file": "48_fresh_before_delivery.pdf",
+   "about": "Check from plugins.py.",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "fresh.invoiced_before_delivery"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B02-26430",
+    "invoice_date": "2026-11-29",
+    "due_date": "2026-12-13",
+    "vendor_name": "Fjordfisk AS",
+    "vendor_tax_id": "NO987654321MVA",
+    "vendor_iban": "NO9386011117947",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0045"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Fresh salmon fillet, Norway",
+      "sku": "8710000000048",
+      "quantity": "90",
+      "unit": "kg",
+      "unit_price": "16.80",
+      "line_total": "1512.00",
+      "tax_rate": "0"
+     }
+    ],
+    "charges": [],
+    "net_total": "1512.00",
+    "tax_total": "0.00",
+    "gross_total": "1512.00"
+   }
+  },
+  {
+   "file": "49_cases_of_12.pdf",
+   "about": "Item-specific pack sizes win over the general one.",
+   "layout": "classic",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26437",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0046"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Extra virgin olive oil 500 ml",
+      "sku": "8710000000017",
+      "quantity": "20",
+      "unit": "case",
+      "unit_price": "55.20",
+      "line_total": "1104.00",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "1104.00",
+    "tax_total": "99.36",
+    "gross_total": "1203.36"
+   }
+  },
+  {
+   "file": "50_cases_of_24.pdf",
+   "about": "Item-specific pack sizes win over the general one.",
+   "layout": "modern",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26444",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-23",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0047"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Green olives pitted 340 g",
+      "sku": "8710000000024",
+      "quantity": "20",
+      "unit": "case",
+      "unit_price": "32.40",
+      "line_total": "648.00",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "648.00",
+    "tax_total": "58.32",
+    "gross_total": "706.32"
+   }
+  },
+  {
+   "file": "51_terms_too_short.pdf",
+   "about": "Raised from note to review in company.yaml.",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "terms.shorter"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B01-26451",
+    "invoice_date": "2026-12-09",
+    "due_date": "2026-12-19",
+    "vendor_name": "Zuidhaven Fine Foods B.V.",
+    "vendor_tax_id": "NL812345678B01",
+    "vendor_iban": "NL83RABO0312554871",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0048"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Extra virgin olive oil 500 ml",
+      "sku": "8710000000017",
+      "quantity": "48",
+      "unit": "ea",
+      "unit_price": "4.60",
+      "line_total": "220.80",
+      "tax_rate": "9"
+     }
+    ],
+    "charges": [],
+    "net_total": "220.80",
+    "tax_total": "19.87",
+    "gross_total": "240.67"
+   }
+  },
+  {
+   "file": "52_us_vendor_in_dollars.pdf",
+   "about": "USD order, USD invoice, bank account without IBAN.",
+   "layout": "classic",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "B04-26458",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Pacific Nut Company",
+    "vendor_tax_id": "US-94-3021",
+    "vendor_iban": "026009593-4417720",
+    "buyer_name": "Harborline Foods B.V.",
+    "po_numbers": [
+     "PO/26/0049"
+    ],
+    "currency": "USD",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Roasted almonds 1 kg",
+      "sku": "8710000000062",
+      "quantity": "300",
+      "unit": "ea",
+      "unit_price": "9.40",
+      "line_total": "2820.00",
+      "tax_rate": "0"
+     }
+    ],
+    "charges": [],
+    "net_total": "2820.00",
+    "tax_total": "0.00",
+    "gross_total": "2820.00"
+   }
+  }
+ ]
+}

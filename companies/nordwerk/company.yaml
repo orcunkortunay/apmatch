@@ -1,0 +1,71 @@
+# Nordwerk: a machine builder with files in the style of SAP, simplified to one flat file per table.
+# See docs/ADAPTING.md for what a real SAP export needs.
+# Shows three-way matching, German number formats and different tolerances per material group.
+company:
+  id: nordwerk
+  name: Nordwerk Maschinenbau GmbH
+  legal_names: [Nordwerk Maschinenbau GmbH]
+  country: DE
+  base_currency: EUR
+  fx_rates: {USD: 0.92, GBP: 1.17}
+
+data:
+  connector: csv
+  location: data
+  delimiter: ";"
+  decimal_separator: ","
+  date_format: "%d.%m.%Y"
+  tables:
+    vendors:
+      source: LFA1.csv
+      columns: {vendor_id: LIFNR, name: NAME1, aliases: NAME2, tax_id: STCEG, ibans: IBAN, status: SPERR, category: KTOKK, payment_terms_days: ZTERM, email: SMTP_ADDR}
+      values: {status: {X: blocked, "-": active}}
+    orders:
+      source: EKKO.csv
+      columns: {po_number: EBELN, vendor_id: LIFNR, currency: WAERS, status: STATU, order_date: BEDAT, requester: ERNAM}
+      values: {status: {A: open, E: closed, L: cancelled}}
+    order_lines:
+      source: EKPO.csv
+      columns: {po_number: EBELN, line_no: EBELP, sku: MATNR, vendor_sku: IDNLF, description: TXZ01, quantity: MENGE, unit: MEINS, unit_price: NETPR}
+    receipts:
+      source: MSEG.csv
+      columns: {receipt_no: MBLNR, po_number: EBELN, po_line: EBELP, quantity: MENGE, received_on: BUDAT}
+    posted_invoices:
+      source: RSEG.csv
+      columns: {vendor_id: LIFNR, invoice_number: XBLNR, invoice_date: BLDAT, gross_total: RMWWR, currency: WAERS, po_number: EBELN, po_line: EBELP, quantity: MENGE}
+
+matching:
+  mode: three_way
+  unit_conversions:
+    - {from_unit: box, to_unit: ea, factor: 100, sku: NW-1001}
+
+tolerances:
+  price_pct: 2
+  price_abs: 50
+  quantity_pct: 0
+  charges_abs: 25
+
+tolerance_overrides:
+  - categories: [raw_material]   # metal prices move between order and delivery
+    set: {price_pct: 5, price_abs: 500}
+
+tax:
+  allowed_rates: [19, 7, 0]
+
+checks:
+  document.missing_field: {params: {also_require: [vendor_tax_id]}}   # house rule. By law, the German tax number would do too
+  vendor.bank_mismatch: {policy: "payments.md#Changed bank details"}
+  line.price: {policy: "purchasing.md#Price differences"}
+  line.not_received: {policy: "purchasing.md#Goods receipt"}
+
+approval:
+  levels:
+    - {up_to: 1000, role: team_lead}
+    - {up_to: 10000, role: head_of_department}
+    - {up_to: null, role: cfo}
+
+llm:
+  guidance: |
+    - Receiving books goods the next working day, so a receipt can be missing for one day.
+    - "EUR 50 per line" in the price policy means the total extra cost on one purchase order line.
+    - Vendor category raw_material has the price limits for raw material.

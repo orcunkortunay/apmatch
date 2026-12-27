@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block nav_queue %}aria-current="page"{% endblock %}
+{% block main %}
+<div class="head">
+  <div>
+    <h1>{% if show == 'done' %}Decided invoices{% elif waiting %}{{ waiting }} invoice{{ 's' if waiting != 1 }} waiting for you{% else %}Nothing is waiting{% endif %}</h1>
+    {% if show != 'done' and waiting %}
+    <p class="muted">{% set parts = [] %}{% for n, text in [(counts.reject, 'must not be paid yet'), (counts.review, 'need a closer look'), (counts.approve, 'can be approved')] if n %}{% set _ = parts.append(n ~ ' ' ~ text) %}{% endfor %}{{ parts|join(', ') }}.</p>
+    {% endif %}
+  </div>
+  <form class="upload" method="post" action="/c/{{ company }}/upload" enctype="multipart/form-data">
+    <label class="button primary" for="files">Add invoices</label>
+    <input id="files" type="file" name="files" accept=".pdf,.xml" multiple required onchange="this.form.classList.add('busy'); this.form.submit()">
+    <span class="working" role="status">Checking…</span>
+  </form>
+</div>
+{% if message %}<p class="notice" role="status">{{ message }}</p>{% endif %}
+<div class="tabs">
+  <a href="/c/{{ company }}" {{ 'aria-current=page' if show != 'done' }}>Waiting <span>{{ waiting }}</span></a>
+  <a href="/c/{{ company }}?show=done" {{ 'aria-current=page' if show == 'done' }}>Decided <span>{{ done }}</span></a>
+</div>
+{% if items %}
+<div class="scroll">
+<table class="queue">
+  <thead><tr><th>Recommendation</th><th>Vendor</th><th>Invoice</th><th class="num">Amount</th><th class="date">Due</th><th>Main reason</th><th>{{ 'Decision' if show == 'done' else 'Assigned to' }}</th></tr></thead>
+  <tbody>
+  {% for i in items %}
+  {% set inv = i.result.document.invoice if i.result.document else none %}
+  <tr>
+    <td><span class="tag {{ i.result.decision.outcome.value }}">{{ i.result.decision.outcome.label }}</span></td>
+    <td>{{ i.result.vendor_name or 'Unknown' }}</td>
+    <td><a class="row" href="/c/{{ company }}/invoices/{{ i.id }}">{{ inv.invoice_number if inv and inv.invoice_number else i.filename }}</a>{% if inv and inv.doc_type == 'credit_note' %}<span class="small muted">Credit note</span>{% endif %}</td>
+    <td class="num">{% if inv and inv.gross_total is not none %}{{ inv|signed }} {{ inv.currency or '' }}{% else %}-{% endif %}</td>
+    <td class="date">{{ i.result.payment_due|day if i.result.payment_due else '-' }}{% if show != 'done' and i.result.payment_due and i.result.payment_due < today %}<span class="small overdue">Overdue</span>{% endif %}</td>
+    <td class="reason">{% if i.id in holds %}<strong>On hold: {{ holds[i.id] }}</strong><br>{% endif %}{{ i.result.decision.reasons[0] }}{% if i.result.decision.reasons|length > 1 %} <span class="muted">+{{ i.result.decision.reasons|length - 1 }}</span>{% endif %}</td>
+    <td>{{ i.status|capitalize ~ (', exported' if i.id in exported else '') if show == 'done' else i.result.decision.assigned_to|role }}</td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% else %}
+<p class="empty">{% if show == 'done' %}Invoices appear here after someone has decided on them.{% else %}Add a PDF or an XML e-invoice to check it against {{ profile.company.name }}'s orders.{% endif %}</p>
+{% endif %}
+{% endblock %}

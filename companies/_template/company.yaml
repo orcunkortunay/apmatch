@@ -1,0 +1,44 @@
+# Start here for a new company. Only 'company', 'data' and 'approval' are required; the rest has defaults.
+# Check your work with: apmatch validate <id>
+company:
+  id: _template
+  name: Example Company Ltd
+  legal_names: [Example Company Ltd]    # every spelling that may appear as the invoiced party
+  # country: DE                         # two letters. Checks VAT on invoices from other countries
+  base_currency: EUR
+  fx_rates: {}                          # e.g. {USD: 0.92}: 1 USD = 0.92 EUR. Only for approval limits.
+
+data:
+  connector: csv                        # csv, sql, or 'my_module:MyConnector'
+  location: data
+  delimiter: ","
+  decimal_separator: "."
+  # date_format: "%d.%m.%Y"             # needed for formats such as 03/04/2026
+  tables:                               # columns: {our name: the column in your file}
+    vendors: {source: vendors.csv}      # vendor_id, name | aliases, tax_id, ibans, status, category, payment_terms_days, email
+    orders: {source: orders.csv}        # po_number, vendor_id, currency | status, order_date, requester, cost_center
+    order_lines: {source: order_lines.csv}   # po_number, line_no, description, quantity, unit_price | sku, vendor_sku, unit, receipt_required
+    receipts: {source: receipts.csv}    # receipt_no, po_number, po_line, quantity | received_on
+    posted_invoices: {source: posted_invoices.csv}   # vendor_id, invoice_number | invoice_date, gross_total, currency, po_number, po_line, quantity
+
+matching:
+  mode: three_way                       # two_way if you do not book goods receipts
+  unit_conversions: []                  # e.g. [{from_unit: box, to_unit: ea, factor: 100, sku: ABC-1}]
+
+tolerances:
+  price_pct: 0
+  # price_abs: 50                       # optional cap per line, in invoice currency
+  quantity_pct: 0                       # accepted above the ordered quantity
+  received_pct: 0                       # accepted above the received quantity
+  charges_abs: 0
+
+tax:
+  allowed_rates: []                     # e.g. [19, 7, 0]. Empty accepts any rate.
+
+checks: {}                              # e.g. {terms.shorter: {severity: review}, document.too_old: {enabled: false}}
+custom_rules: []                        # see docs/ADAPTING.md
+
+approval:
+  levels:
+    - {up_to: 1000, role: team_lead}
+    - {up_to: null, role: cfo}

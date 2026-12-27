@@ -1,0 +1,2481 @@
+{
+ "company": "nordwerk",
+ "as_of": "2026-12-15",
+ "cases": [
+  {
+   "file": "01_clean.pdf",
+   "about": "Everything agrees.",
+   "layout": "classic",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26101",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000001"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Gear motor 0.18 kW 400 V",
+      "sku": "NW-7100",
+      "quantity": "40",
+      "unit": "ea",
+      "unit_price": "184.00",
+      "line_total": "7360.00",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "7360.00",
+    "tax_total": "1398.40",
+    "gross_total": "8758.40"
+   }
+  },
+  {
+   "file": "02_clean_three_lines.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26108",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000002"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Gear motor 0.18 kW 400 V",
+      "sku": "NW-7100",
+      "quantity": "25",
+      "unit": "ea",
+      "unit_price": "184.00",
+      "line_total": "4600.00",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 2,
+      "description": "Deep groove ball bearing 6204-2RS",
+      "sku": "NW-2040",
+      "quantity": "8",
+      "unit": "ea",
+      "unit_price": "4.75",
+      "line_total": "38.00",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 3,
+      "description": "Shaft coupling 90 mm aluminium",
+      "sku": "NW-3300",
+      "quantity": "60",
+      "unit": "ea",
+      "unit_price": "62.40",
+      "line_total": "3744.00",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "8382.00",
+    "tax_total": "1592.58",
+    "gross_total": "9974.58"
+   }
+  },
+  {
+   "file": "03_clean_e_invoice.xml",
+   "about": "UBL XML, read without a model.",
+   "layout": "ubl",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26115",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000003"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Gear motor 0.18 kW 400 V",
+      "sku": "NW-7100",
+      "quantity": "12",
+      "unit": "ea",
+      "unit_price": "184.00",
+      "line_total": "2208.00",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 2,
+      "description": "Deep groove ball bearing 6204-2RS",
+      "sku": "NW-2040",
+      "quantity": "5",
+      "unit": "ea",
+      "unit_price": "4.75",
+      "line_total": "23.75",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "2231.75",
+    "tax_total": "424.03",
+    "gross_total": "2655.78"
+   }
+  },
+  {
+   "file": "04_lines_in_other_order.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26122",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000004"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Shaft coupling 90 mm aluminium",
+      "sku": "NW-3300",
+      "quantity": "30",
+      "unit": "ea",
+      "unit_price": "62.40",
+      "line_total": "1872.00",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 2,
+      "description": "Gear motor 0.18 kW 400 V",
+      "sku": "NW-7100",
+      "quantity": "10",
+      "unit": "ea",
+      "unit_price": "184.00",
+      "line_total": "1840.00",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 3,
+      "description": "Deep groove ball bearing 6204-2RS",
+      "sku": "NW-2040",
+      "quantity": "20",
+      "unit": "ea",
+      "unit_price": "4.75",
+      "line_total": "95.00",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "3807.00",
+    "tax_total": "723.33",
+    "gross_total": "4530.33"
+   }
+  },
+  {
+   "file": "05_vendor_item_number.pdf",
+   "about": "The invoice uses the vendor's own item number.",
+   "layout": "modern",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26129",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000005"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Gear motor 0.18 kW 400 V",
+      "sku": "HV-GM18",
+      "quantity": "30",
+      "unit": "ea",
+      "unit_price": "184.00",
+      "line_total": "5520.00",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "5520.00",
+    "tax_total": "1048.80",
+    "gross_total": "6568.80"
+   }
+  },
+  {
+   "file": "06_no_item_numbers.pdf",
+   "about": "Only descriptions to match on.",
+   "layout": "compact",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26136",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000006"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Gear motor 0.18 kW 400 V",
+      "quantity": "30",
+      "unit": "ea",
+      "unit_price": "184.00",
+      "line_total": "5520.00",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 2,
+      "description": "Deep groove ball bearing 6204-2RS",
+      "quantity": "10",
+      "unit": "ea",
+      "unit_price": "4.75",
+      "line_total": "47.50",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "5567.50",
+    "tax_total": "1057.83",
+    "gross_total": "6625.33"
+   }
+  },
+  {
+   "file": "07_two_orders.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26143",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000007",
+     "4500000008"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Gear motor 0.18 kW 400 V",
+      "sku": "NW-7100",
+      "quantity": "15",
+      "unit": "ea",
+      "unit_price": "184.00",
+      "line_total": "2760.00",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 2,
+      "description": "Deep groove ball bearing 6204-2RS",
+      "sku": "NW-2040",
+      "quantity": "6",
+      "unit": "ea",
+      "unit_price": "4.75",
+      "line_total": "28.50",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "2788.50",
+    "tax_total": "529.82",
+    "gross_total": "3318.32"
+   }
+  },
+  {
+   "file": "08_split_lines_two_pages.pdf",
+   "about": "36 lines over two pages, 12 per order line.",
+   "layout": "modern",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26150",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000009"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Gear motor 0.18 kW 400 V",
+      "sku": "NW-7100",
+      "quantity": "5",
+      "unit": "ea",
+      "unit_price": "184.00",
+      "line_total": "920.00",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 2,
+      "description": "Deep groove ball bearing 6204-2RS",
+      "sku": "NW-2040",
+      "quantity": "6",
+      "unit": "ea",
+      "unit_price": "4.75",
+      "line_total": "28.50",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 3,
+      "description": "Shaft coupling 90 mm aluminium",
+      "sku": "NW-3300",
+      "quantity": "7",
+      "unit": "ea",
+      "unit_price": "62.40",
+      "line_total": "436.80",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 4,
+      "description": "Gear motor 0.18 kW 400 V",
+      "sku": "NW-7100",
+      "quantity": "5",
+      "unit": "ea",
+      "unit_price": "184.00",
+      "line_total": "920.00",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 5,
+      "description": "Deep groove ball bearing 6204-2RS",
+      "sku": "NW-2040",
+      "quantity": "6",
+      "unit": "ea",
+      "unit_price": "4.75",
+      "line_total": "28.50",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 6,
+      "description": "Shaft coupling 90 mm aluminium",
+      "sku": "NW-3300",
+      "quantity": "7",
+      "unit": "ea",
+      "unit_price": "62.40",
+      "line_total": "436.80",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 7,
+      "description": "Gear motor 0.18 kW 400 V",
+      "sku": "NW-7100",
+      "quantity": "5",
+      "unit": "ea",
+      "unit_price": "184.00",
+      "line_total": "920.00",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 8,
+      "description": "Deep groove ball bearing 6204-2RS",
+      "sku": "NW-2040",
+      "quantity": "6",
+      "unit": "ea",
+      "unit_price": "4.75",
+      "line_total": "28.50",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 9,
+      "description": "Shaft coupling 90 mm aluminium",
+      "sku": "NW-3300",
+      "quantity": "7",
+      "unit": "ea",
+      "unit_price": "62.40",
+      "line_total": "436.80",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 10,
+      "description": "Gear motor 0.18 kW 400 V",
+      "sku": "NW-7100",
+      "quantity": "5",
+      "unit": "ea",
+      "unit_price": "184.00",
+      "line_total": "920.00",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 11,
+      "description": "Deep groove ball bearing 6204-2RS",
+      "sku": "NW-2040",
+      "quantity": "6",
+      "unit": "ea",
+      "unit_price": "4.75",
+      "line_total": "28.50",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 12,
+      "description": "Shaft coupling 90 mm aluminium",
+      "sku": "NW-3300",
+      "quantity": "7",
+      "unit": "ea",
+      "unit_price": "62.40",
+      "line_total": "436.80",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 13,
+      "description": "Gear motor 0.18 kW 400 V",
+      "sku": "NW-7100",
+      "quantity": "5",
+      "unit": "ea",
+      "unit_price": "184.00",
+      "line_total": "920.00",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 14,
+      "description": "Deep groove ball bearing 6204-2RS",
+      "sku": "NW-2040",
+      "quantity": "6",
+      "unit": "ea",
+      "unit_price": "4.75",
+      "line_total": "28.50",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 15,
+      "description": "Shaft coupling 90 mm aluminium",
+      "sku": "NW-3300",
+      "quantity": "7",
+      "unit": "ea",
+      "unit_price": "62.40",
+      "line_total": "436.80",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 16,
+      "description": "Gear motor 0.18 kW 400 V",
+      "sku": "NW-7100",
+      "quantity": "5",
+      "unit": "ea",
+      "unit_price": "184.00",
+      "line_total": "920.00",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 17,
+      "description": "Deep groove ball bearing 6204-2RS",
+      "sku": "NW-2040",
+      "quantity": "6",
+      "unit": "ea",
+      "unit_price": "4.75",
+      "line_total": "28.50",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 18,
+      "description": "Shaft coupling 90 mm aluminium",
+      "sku": "NW-3300",
+      "quantity": "7",
+      "unit": "ea",
+      "unit_price": "62.40",
+      "line_total": "436.80",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 19,
+      "description": "Gear motor 0.18 kW 400 V",
+      "sku": "NW-7100",
+      "quantity": "5",
+      "unit": "ea",
+      "unit_price": "184.00",
+      "line_total": "920.00",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 20,
+      "description": "Deep groove ball bearing 6204-2RS",
+      "sku": "NW-2040",
+      "quantity": "6",
+      "unit": "ea",
+      "unit_price": "4.75",
+      "line_total": "28.50",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 21,
+      "description": "Shaft coupling 90 mm aluminium",
+      "sku": "NW-3300",
+      "quantity": "7",
+      "unit": "ea",
+      "unit_price": "62.40",
+      "line_total": "436.80",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 22,
+      "description": "Gear motor 0.18 kW 400 V",
+      "sku": "NW-7100",
+      "quantity": "5",
+      "unit": "ea",
+      "unit_price": "184.00",
+      "line_total": "920.00",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 23,
+      "description": "Deep groove ball bearing 6204-2RS",
+      "sku": "NW-2040",
+      "quantity": "6",
+      "unit": "ea",
+      "unit_price": "4.75",
+      "line_total": "28.50",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 24,
+      "description": "Shaft coupling 90 mm aluminium",
+      "sku": "NW-3300",
+      "quantity": "7",
+      "unit": "ea",
+      "unit_price": "62.40",
+      "line_total": "436.80",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 25,
+      "description": "Gear motor 0.18 kW 400 V",
+      "sku": "NW-7100",
+      "quantity": "5",
+      "unit": "ea",
+      "unit_price": "184.00",
+      "line_total": "920.00",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 26,
+      "description": "Deep groove ball bearing 6204-2RS",
+      "sku": "NW-2040",
+      "quantity": "6",
+      "unit": "ea",
+      "unit_price": "4.75",
+      "line_total": "28.50",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 27,
+      "description": "Shaft coupling 90 mm aluminium",
+      "sku": "NW-3300",
+      "quantity": "7",
+      "unit": "ea",
+      "unit_price": "62.40",
+      "line_total": "436.80",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 28,
+      "description": "Gear motor 0.18 kW 400 V",
+      "sku": "NW-7100",
+      "quantity": "5",
+      "unit": "ea",
+      "unit_price": "184.00",
+      "line_total": "920.00",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 29,
+      "description": "Deep groove ball bearing 6204-2RS",
+      "sku": "NW-2040",
+      "quantity": "6",
+      "unit": "ea",
+      "unit_price": "4.75",
+      "line_total": "28.50",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 30,
+      "description": "Shaft coupling 90 mm aluminium",
+      "sku": "NW-3300",
+      "quantity": "7",
+      "unit": "ea",
+      "unit_price": "62.40",
+      "line_total": "436.80",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 31,
+      "description": "Gear motor 0.18 kW 400 V",
+      "sku": "NW-7100",
+      "quantity": "5",
+      "unit": "ea",
+      "unit_price": "184.00",
+      "line_total": "920.00",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 32,
+      "description": "Deep groove ball bearing 6204-2RS",
+      "sku": "NW-2040",
+      "quantity": "6",
+      "unit": "ea",
+      "unit_price": "4.75",
+      "line_total": "28.50",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 33,
+      "description": "Shaft coupling 90 mm aluminium",
+      "sku": "NW-3300",
+      "quantity": "7",
+      "unit": "ea",
+      "unit_price": "62.40",
+      "line_total": "436.80",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 34,
+      "description": "Gear motor 0.18 kW 400 V",
+      "sku": "NW-7100",
+      "quantity": "5",
+      "unit": "ea",
+      "unit_price": "184.00",
+      "line_total": "920.00",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 35,
+      "description": "Deep groove ball bearing 6204-2RS",
+      "sku": "NW-2040",
+      "quantity": "6",
+      "unit": "ea",
+      "unit_price": "4.75",
+      "line_total": "28.50",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 36,
+      "description": "Shaft coupling 90 mm aluminium",
+      "sku": "NW-3300",
+      "quantity": "7",
+      "unit": "ea",
+      "unit_price": "62.40",
+      "line_total": "436.80",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "16623.60",
+    "tax_total": "3158.48",
+    "gross_total": "19782.08"
+   }
+  },
+  {
+   "file": "09_price_too_high.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "line.price"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26157",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000010"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Gear motor 0.18 kW 400 V",
+      "sku": "NW-7100",
+      "quantity": "20",
+      "unit": "ea",
+      "unit_price": "206.08",
+      "line_total": "4121.60",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 2,
+      "description": "Deep groove ball bearing 6204-2RS",
+      "sku": "NW-2040",
+      "quantity": "10",
+      "unit": "ea",
+      "unit_price": "4.75",
+      "line_total": "47.50",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "4169.10",
+    "tax_total": "792.13",
+    "gross_total": "4961.23"
+   }
+  },
+  {
+   "file": "10_price_lower.pdf",
+   "about": "Cheaper than ordered: a note, not a problem.",
+   "layout": "classic",
+   "outcome": "approve",
+   "findings": [],
+   "info": [
+    "line.price_below"
+   ],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26164",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000011"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Gear motor 0.18 kW 400 V",
+      "sku": "NW-7100",
+      "quantity": "20",
+      "unit": "ea",
+      "unit_price": "165.60",
+      "line_total": "3312.00",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "3312.00",
+    "tax_total": "629.28",
+    "gross_total": "3941.28"
+   }
+  },
+  {
+   "file": "11_more_than_ordered.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "review",
+   "findings": [
+    "line.over_ordered"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26171",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000012"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Deep groove ball bearing 6204-2RS",
+      "sku": "NW-2040",
+      "quantity": "14",
+      "unit": "ea",
+      "unit_price": "4.75",
+      "line_total": "66.50",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "66.50",
+    "tax_total": "12.64",
+    "gross_total": "79.14"
+   }
+  },
+  {
+   "file": "12_second_part_delivery.pdf",
+   "about": "60 billed earlier, 40 now, 100 ordered.",
+   "layout": "compact",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26178",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000013"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Deep groove ball bearing 6204-2RS",
+      "sku": "NW-2040",
+      "quantity": "40",
+      "unit": "ea",
+      "unit_price": "4.75",
+      "line_total": "190.00",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "190.00",
+    "tax_total": "36.10",
+    "gross_total": "226.10"
+   }
+  },
+  {
+   "file": "13_part_deliveries_exceed_order.pdf",
+   "about": "60 billed earlier plus 50 is more than 100.",
+   "layout": "classic",
+   "outcome": "review",
+   "findings": [
+    "line.over_ordered"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26185",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000014"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Deep groove ball bearing 6204-2RS",
+      "sku": "NW-2040",
+      "quantity": "50",
+      "unit": "ea",
+      "unit_price": "4.75",
+      "line_total": "237.50",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "237.50",
+    "tax_total": "45.13",
+    "gross_total": "282.63"
+   }
+  },
+  {
+   "file": "14_duplicate_other_spelling.pdf",
+   "about": "Same number, written differently.",
+   "layout": "modern",
+   "outcome": "reject",
+   "findings": [
+    "duplicate.exact"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26192",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000015"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Planetary gearbox ratio 10:1",
+      "sku": "NW-7340",
+      "quantity": "22",
+      "unit": "ea",
+      "unit_price": "212.00",
+      "line_total": "4664.00",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "4664.00",
+    "tax_total": "886.16",
+    "gross_total": "5550.16"
+   }
+  },
+  {
+   "file": "15_duplicate_with_suffix.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "duplicate.possible"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26199-A",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000016"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Planetary gearbox ratio 10:1",
+      "sku": "NW-7340",
+      "quantity": "23",
+      "unit": "ea",
+      "unit_price": "212.00",
+      "line_total": "4876.00",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "4876.00",
+    "tax_total": "926.44",
+    "gross_total": "5802.44"
+   }
+  },
+  {
+   "file": "16_monthly_same_amount.pdf",
+   "about": "Same amount as last month, but a different invoice.",
+   "layout": "classic",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26206",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000017"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Planetary gearbox ratio 10:1",
+      "sku": "NW-7340",
+      "quantity": "24",
+      "unit": "ea",
+      "unit_price": "212.00",
+      "line_total": "5088.00",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "5088.00",
+    "tax_total": "966.72",
+    "gross_total": "6054.72"
+   }
+  },
+  {
+   "file": "17_bank_account_changed.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "reject",
+   "findings": [
+    "vendor.bank_mismatch"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26213",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "LT707044060008888888",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000018"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Linear guide rail 600 mm",
+      "sku": "NW-6120",
+      "quantity": "18",
+      "unit": "ea",
+      "unit_price": "96.50",
+      "line_total": "1737.00",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "1737.00",
+    "tax_total": "330.03",
+    "gross_total": "2067.03"
+   }
+  },
+  {
+   "file": "18_bank_change_announced.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "reject",
+   "findings": [
+    "document.bank_change_notice",
+    "vendor.bank_mismatch"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26220",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "LT707044060008888888",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000019"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Linear guide rail 600 mm",
+      "sku": "NW-6120",
+      "quantity": "19",
+      "unit": "ea",
+      "unit_price": "96.50",
+      "line_total": "1833.50",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "1833.50",
+    "tax_total": "348.37",
+    "gross_total": "2181.87"
+   }
+  },
+  {
+   "file": "19_iban_typo.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "reject",
+   "findings": [
+    "vendor.iban_invalid"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26227",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013001",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000020"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Linear guide rail 600 mm",
+      "sku": "NW-6120",
+      "quantity": "17",
+      "unit": "ea",
+      "unit_price": "96.50",
+      "line_total": "1640.50",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "1640.50",
+    "tax_total": "311.70",
+    "gross_total": "1952.20"
+   }
+  },
+  {
+   "file": "20_tax_id_of_someone_else.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "review",
+   "findings": [
+    "vendor.name_mismatch"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26234",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Global Settlement Partners",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000021"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Linear guide rail 600 mm",
+      "sku": "NW-6120",
+      "quantity": "16",
+      "unit": "ea",
+      "unit_price": "96.50",
+      "line_total": "1544.00",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "1544.00",
+    "tax_total": "293.36",
+    "gross_total": "1837.36"
+   }
+  },
+  {
+   "file": "21_unknown_vendor.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "order.missing",
+    "vendor.unknown"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "777-26241",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Quickfix Industrial Supplies Ltd",
+    "vendor_tax_id": "GB555123987",
+    "vendor_iban": "GB77BARC20201530093459",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Emergency repair service",
+      "sku": "QF-9",
+      "quantity": "1",
+      "unit": "ea",
+      "unit_price": "480.00",
+      "line_total": "480.00",
+      "tax_rate": "0"
+     }
+    ],
+    "charges": [],
+    "net_total": "480.00",
+    "tax_total": "0.00",
+    "gross_total": "480.00"
+   }
+  },
+  {
+   "file": "22_blocked_vendor.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "reject",
+   "findings": [
+    "vendor.blocked"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "030-26248",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Rapid Tooling s.r.o.",
+    "vendor_tax_id": "CZ12345678",
+    "vendor_iban": "CZ6508000000192000145399",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000022"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Milling cutter 12 mm carbide",
+      "sku": "NW-5000",
+      "quantity": "10",
+      "unit": "ea",
+      "unit_price": "38.00",
+      "line_total": "380.00",
+      "tax_rate": "0"
+     }
+    ],
+    "charges": [],
+    "net_total": "380.00",
+    "tax_total": "0.00",
+    "gross_total": "380.00"
+   }
+  },
+  {
+   "file": "23_order_number_missing.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "review",
+   "findings": [
+    "order.missing"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26255",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Shaft coupling 90 mm aluminium",
+      "sku": "NW-3300",
+      "quantity": "33",
+      "unit": "ea",
+      "unit_price": "62.40",
+      "line_total": "2059.20",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "2059.20",
+    "tax_total": "391.25",
+    "gross_total": "2450.45"
+   }
+  },
+  {
+   "file": "24_order_number_wrong.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "order.not_found"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26262",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500009999"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Gear motor 0.18 kW 400 V",
+      "sku": "NW-7100",
+      "quantity": "77",
+      "unit": "ea",
+      "unit_price": "184.00",
+      "line_total": "14168.00",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "14168.00",
+    "tax_total": "2691.92",
+    "gross_total": "16859.92"
+   }
+  },
+  {
+   "file": "25_order_of_other_vendor.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "reject",
+   "findings": [
+    "order.other_vendor"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26269",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000024"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Steel plate S355 10 mm",
+      "sku": "NW-9001",
+      "quantity": "10",
+      "unit": "kg",
+      "unit_price": "1.45",
+      "line_total": "14.50",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "14.50",
+    "tax_total": "2.76",
+    "gross_total": "17.26"
+   }
+  },
+  {
+   "file": "26_order_closed.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "review",
+   "findings": [
+    "order.not_open"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26276",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000025"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Pneumatic cylinder 50 x 200 mm",
+      "sku": "NW-6410",
+      "quantity": "11",
+      "unit": "ea",
+      "unit_price": "118.00",
+      "line_total": "1298.00",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "1298.00",
+    "tax_total": "246.62",
+    "gross_total": "1544.62"
+   }
+  },
+  {
+   "file": "27_other_currency.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "order.currency"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26283",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000026"
+    ],
+    "currency": "USD",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Pneumatic cylinder 50 x 200 mm",
+      "sku": "NW-6410",
+      "quantity": "13",
+      "unit": "ea",
+      "unit_price": "118.00",
+      "line_total": "1534.00",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "1534.00",
+    "tax_total": "291.46",
+    "gross_total": "1825.46"
+   }
+  },
+  {
+   "file": "28_item_not_ordered.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "review",
+   "findings": [
+    "line.not_on_order"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26290",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000027"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Proximity sensor M12 PNP",
+      "sku": "NW-4015",
+      "quantity": "14",
+      "unit": "ea",
+      "unit_price": "24.90",
+      "line_total": "348.60",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 2,
+      "description": "Extended warranty package",
+      "sku": "ZZ-500",
+      "quantity": "1",
+      "unit": "ea",
+      "unit_price": "149.00",
+      "line_total": "149.00",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "497.60",
+    "tax_total": "94.54",
+    "gross_total": "592.14"
+   }
+  },
+  {
+   "file": "29_unit_unknown.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "review",
+   "findings": [
+    "line.unit"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26297",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000028"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Proximity sensor M12 PNP",
+      "sku": "NW-4015",
+      "quantity": "10",
+      "unit": "pallet",
+      "unit_price": "24.90",
+      "line_total": "249.00",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "249.00",
+    "tax_total": "47.31",
+    "gross_total": "296.31"
+   }
+  },
+  {
+   "file": "30_freight_small.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26304",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000029"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Proximity sensor M12 PNP",
+      "sku": "NW-4015",
+      "quantity": "21",
+      "unit": "ea",
+      "unit_price": "24.90",
+      "line_total": "522.90",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [
+     {
+      "description": "Freight",
+      "amount": "18.00"
+     }
+    ],
+    "net_total": "540.90",
+    "tax_total": "102.77",
+    "gross_total": "643.67"
+   }
+  },
+  {
+   "file": "31_freight_large.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "review",
+   "findings": [
+    "charge.unplanned"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26311",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000030"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Proximity sensor M12 PNP",
+      "sku": "NW-4015",
+      "quantity": "21",
+      "unit": "ea",
+      "unit_price": "24.90",
+      "line_total": "522.90",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [
+     {
+      "description": "Freight",
+      "amount": "85.00"
+     }
+    ],
+    "net_total": "607.90",
+    "tax_total": "115.50",
+    "gross_total": "723.40"
+   }
+  },
+  {
+   "file": "32_discount.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26318",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000031"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Proximity sensor M12 PNP",
+      "sku": "NW-4015",
+      "quantity": "26",
+      "unit": "ea",
+      "unit_price": "24.90",
+      "line_total": "647.40",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [
+     {
+      "description": "Discount",
+      "amount": "-15.00"
+     }
+    ],
+    "net_total": "632.40",
+    "tax_total": "120.16",
+    "gross_total": "752.56"
+   }
+  },
+  {
+   "file": "33_line_total_wrong.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "arithmetic.line"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26325",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000032"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Servo motor 400 W",
+      "sku": "NW-7520",
+      "quantity": "27",
+      "unit": "ea",
+      "unit_price": "268.00",
+      "line_total": "7326.00",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 2,
+      "description": "Deep groove ball bearing 6204-2RS",
+      "sku": "NW-2040",
+      "quantity": "3",
+      "unit": "ea",
+      "unit_price": "4.75",
+      "line_total": "14.25",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "7340.25",
+    "tax_total": "1394.65",
+    "gross_total": "8734.90"
+   }
+  },
+  {
+   "file": "34_gross_total_wrong.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "review",
+   "findings": [
+    "arithmetic.totals"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26332",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000033"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Servo motor 400 W",
+      "sku": "NW-7520",
+      "quantity": "28",
+      "unit": "ea",
+      "unit_price": "268.00",
+      "line_total": "7504.00",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "7504.00",
+    "tax_total": "1425.76",
+    "gross_total": "9029.76"
+   }
+  },
+  {
+   "file": "35_tax_amount_wrong.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "review",
+   "findings": [
+    "tax.amount"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26339",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000034"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Servo motor 400 W",
+      "sku": "NW-7520",
+      "quantity": "29",
+      "unit": "ea",
+      "unit_price": "268.00",
+      "line_total": "7772.00",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "7772.00",
+    "tax_total": "1489.18",
+    "gross_total": "9261.18"
+   }
+  },
+  {
+   "file": "36_tax_rate_unusual.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "tax.rate_not_allowed"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26346",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000035"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Servo motor 400 W",
+      "sku": "NW-7520",
+      "quantity": "31",
+      "unit": "ea",
+      "unit_price": "268.00",
+      "line_total": "8308.00",
+      "tax_rate": "16"
+     }
+    ],
+    "charges": [],
+    "net_total": "8308.00",
+    "tax_total": "1329.28",
+    "gross_total": "9637.28"
+   }
+  },
+  {
+   "file": "37_addressed_to_someone_else.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "reject",
+   "findings": [
+    "document.wrong_buyer"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26353",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Silverline Logistics S.A.",
+    "po_numbers": [
+     "4500000036"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Pillow block bearing UCP 205",
+      "sku": "NW-2205",
+      "quantity": "32",
+      "unit": "ea",
+      "unit_price": "21.30",
+      "line_total": "681.60",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "681.60",
+    "tax_total": "129.50",
+    "gross_total": "811.10"
+   }
+  },
+  {
+   "file": "38_no_invoice_number.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "review",
+   "findings": [
+    "document.missing_field"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000037"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Pillow block bearing UCP 205",
+      "sku": "NW-2205",
+      "quantity": "34",
+      "unit": "ea",
+      "unit_price": "21.30",
+      "line_total": "724.20",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "724.20",
+    "tax_total": "137.60",
+    "gross_total": "861.80"
+   }
+  },
+  {
+   "file": "39_dated_in_future.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "document.date_in_future"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26367",
+    "invoice_date": "2027-01-04",
+    "due_date": "2027-02-03",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000038"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Pillow block bearing UCP 205",
+      "sku": "NW-2205",
+      "quantity": "35",
+      "unit": "ea",
+      "unit_price": "21.30",
+      "line_total": "745.50",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "745.50",
+    "tax_total": "141.65",
+    "gross_total": "887.15"
+   }
+  },
+  {
+   "file": "40_text_for_robots.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "review",
+   "findings": [
+    "document.suspicious_text"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26374",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000039"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Pillow block bearing UCP 205",
+      "sku": "NW-2205",
+      "quantity": "36",
+      "unit": "ea",
+      "unit_price": "21.30",
+      "line_total": "766.80",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "766.80",
+    "tax_total": "145.69",
+    "gross_total": "912.49"
+   }
+  },
+  {
+   "file": "41_credit_note.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "credit_note",
+    "invoice_number": "010-26381",
+    "invoice_date": "2026-12-09",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [],
+    "referenced_invoice": "INV-7001",
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Gear motor 0.18 kW 400 V",
+      "sku": "NW-7100",
+      "quantity": "4",
+      "unit": "ea",
+      "unit_price": "184.00",
+      "line_total": "736.00",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "736.00",
+    "tax_total": "139.84",
+    "gross_total": "875.84"
+   }
+  },
+  {
+   "file": "42_credit_note_unknown_invoice.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "credit.reference"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "credit_note",
+    "invoice_number": "010-26388",
+    "invoice_date": "2026-12-09",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [],
+    "referenced_invoice": "INV-0000",
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Gear motor 0.18 kW 400 V",
+      "sku": "NW-7100",
+      "quantity": "3",
+      "unit": "ea",
+      "unit_price": "184.00",
+      "line_total": "552.00",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "552.00",
+    "tax_total": "104.88",
+    "gross_total": "656.88"
+   }
+  },
+  {
+   "file": "43_price_and_bank_fraud.pdf",
+   "about": "The serious finding decides, the other one is still shown.",
+   "layout": "classic",
+   "outcome": "reject",
+   "findings": [
+    "line.price",
+    "vendor.bank_mismatch"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26395",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "LT707044060008888888",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000040"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Gear motor 0.18 kW 400 V",
+      "sku": "NW-7100",
+      "quantity": "37",
+      "unit": "ea",
+      "unit_price": "230.00",
+      "line_total": "8510.00",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "8510.00",
+    "tax_total": "1616.90",
+    "gross_total": "10126.90"
+   }
+  },
+  {
+   "file": "44_short_delivery.pdf",
+   "about": "100 invoiced, 90 arrived.",
+   "layout": "modern",
+   "outcome": "review",
+   "findings": [
+    "line.not_received"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26402",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000041"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Shaft coupling 90 mm aluminium",
+      "sku": "NW-3300",
+      "quantity": "100",
+      "unit": "ea",
+      "unit_price": "62.40",
+      "line_total": "6240.00",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "6240.00",
+    "tax_total": "1185.60",
+    "gross_total": "7425.60"
+   }
+  },
+  {
+   "file": "45_nothing_received.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "line.not_received"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26409",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000042"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Shaft coupling 90 mm aluminium",
+      "sku": "NW-3300",
+      "quantity": "12",
+      "unit": "ea",
+      "unit_price": "62.40",
+      "line_total": "748.80",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "748.80",
+    "tax_total": "142.27",
+    "gross_total": "891.07"
+   }
+  },
+  {
+   "file": "46_one_line_short.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "review",
+   "findings": [
+    "line.not_received"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26416",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000043"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Deep groove ball bearing 6204-2RS",
+      "sku": "NW-2040",
+      "quantity": "50",
+      "unit": "ea",
+      "unit_price": "4.75",
+      "line_total": "237.50",
+      "tax_rate": "19"
+     },
+     {
+      "line_no": 2,
+      "description": "Shaft coupling 90 mm aluminium",
+      "sku": "NW-3300",
+      "quantity": "5",
+      "unit": "ea",
+      "unit_price": "62.40",
+      "line_total": "312.00",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "549.50",
+    "tax_total": "104.41",
+    "gross_total": "653.91"
+   }
+  },
+  {
+   "file": "47_price_within_tolerance.pdf",
+   "about": "1.6% and EUR 10 above: inside both limits.",
+   "layout": "modern",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26423",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000044"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Shaft coupling 90 mm aluminium",
+      "sku": "NW-3300",
+      "quantity": "10",
+      "unit": "ea",
+      "unit_price": "63.40",
+      "line_total": "634.00",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "634.00",
+    "tax_total": "120.46",
+    "gross_total": "754.46"
+   }
+  },
+  {
+   "file": "48_small_percent_large_sum.pdf",
+   "about": "Only 1.6% above, but EUR 200 in total.",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "line.price"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26430",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000045"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Shaft coupling 90 mm aluminium",
+      "sku": "NW-3300",
+      "quantity": "200",
+      "unit": "ea",
+      "unit_price": "63.40",
+      "line_total": "12680.00",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "12680.00",
+    "tax_total": "2409.20",
+    "gross_total": "15089.20"
+   }
+  },
+  {
+   "file": "49_raw_material_tolerance.pdf",
+   "about": "4.1% above is fine for metal, by category override.",
+   "layout": "classic",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "020-26437",
+    "invoice_date": "2026-12-09",
+    "due_date": "2026-12-23",
+    "vendor_name": "Alpstahl AG",
+    "vendor_tax_id": "ATU12345678",
+    "vendor_iban": "AT611904300234573201",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000046"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Steel plate S355 10 mm",
+      "sku": "NW-9001",
+      "quantity": "5000",
+      "unit": "kg",
+      "unit_price": "1.51",
+      "line_total": "7550.00",
+      "tax_rate": "0"
+     }
+    ],
+    "charges": [],
+    "net_total": "7550.00",
+    "tax_total": "0.00",
+    "gross_total": "7550.00"
+   }
+  },
+  {
+   "file": "50_boxes_of_100.pdf",
+   "about": "10 boxes of 100 against 1,000 pieces.",
+   "layout": "modern",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26444",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000047"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Hexagon bolt M8x40 steel zinc plated",
+      "sku": "NW-1001",
+      "quantity": "10",
+      "unit": "box",
+      "unit_price": "38.00",
+      "line_total": "380.00",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "380.00",
+    "tax_total": "72.20",
+    "gross_total": "452.20"
+   }
+  },
+  {
+   "file": "51_similar_part.pdf",
+   "about": "M8x50 invoiced, M8x40 ordered.",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "line.uncertain_match"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "010-26451",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Hartmann Verbindungstechnik GmbH",
+    "vendor_tax_id": "DE811234567",
+    "vendor_iban": "DE89370400440532013000",
+    "buyer_name": "Nordwerk Maschinenbau GmbH",
+    "po_numbers": [
+     "4500000048"
+    ],
+    "currency": "EUR",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Hexagon bolt M8x50 steel zinc plated",
+      "quantity": "500",
+      "unit": "ea",
+      "unit_price": "0.38",
+      "line_total": "190.00",
+      "tax_rate": "19"
+     }
+    ],
+    "charges": [],
+    "net_total": "190.00",
+    "tax_total": "36.10",
+    "gross_total": "226.10"
+   }
+  }
+ ]
+}

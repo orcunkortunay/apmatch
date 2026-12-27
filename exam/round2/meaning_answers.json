@@ -1,0 +1,426 @@
+[
+ {
+  "id": 18,
+  "answers": {
+   "lines": [
+    {
+     "number": 15,
+     "order_line": null
+    }
+   ],
+   "charges": [],
+   "rules": []
+  }
+ },
+ {
+  "id": 28,
+  "answers": {
+   "lines": [],
+   "charges": [
+    {
+     "number": 1,
+     "order_line": null
+    },
+    {
+     "number": 2,
+     "order_line": null
+    },
+    {
+     "number": 3,
+     "order_line": null
+    }
+   ],
+   "rules": []
+  }
+ },
+ {
+  "id": 30,
+  "answers": {
+   "lines": [
+    {
+     "number": 39,
+     "order_line": 10
+    }
+   ],
+   "charges": [],
+   "rules": []
+  }
+ },
+ {
+  "id": 37,
+  "answers": {
+   "lines": [
+    {
+     "number": 1,
+     "order_line": 1
+    },
+    {
+     "number": 2,
+     "order_line": 1
+    },
+    {
+     "number": 3,
+     "order_line": 1
+    },
+    {
+     "number": 4,
+     "order_line": 1
+    },
+    {
+     "number": 5,
+     "order_line": 1
+    },
+    {
+     "number": 6,
+     "order_line": 1
+    },
+    {
+     "number": 7,
+     "order_line": 1
+    },
+    {
+     "number": 8,
+     "order_line": 1
+    },
+    {
+     "number": 9,
+     "order_line": 1
+    },
+    {
+     "number": 10,
+     "order_line": 1
+    },
+    {
+     "number": 11,
+     "order_line": 1
+    },
+    {
+     "number": 12,
+     "order_line": 1
+    },
+    {
+     "number": 13,
+     "order_line": 1
+    },
+    {
+     "number": 14,
+     "order_line": 1
+    },
+    {
+     "number": 15,
+     "order_line": 2
+    },
+    {
+     "number": 16,
+     "order_line": 2
+    },
+    {
+     "number": 17,
+     "order_line": 2
+    },
+    {
+     "number": 18,
+     "order_line": 2
+    },
+    {
+     "number": 19,
+     "order_line": 2
+    },
+    {
+     "number": 20,
+     "order_line": 2
+    },
+    {
+     "number": 21,
+     "order_line": 2
+    },
+    {
+     "number": 22,
+     "order_line": 2
+    },
+    {
+     "number": 23,
+     "order_line": 2
+    },
+    {
+     "number": 24,
+     "order_line": 2
+    },
+    {
+     "number": 25,
+     "order_line": 2
+    },
+    {
+     "number": 26,
+     "order_line": 2
+    },
+    {
+     "number": 27,
+     "order_line": 2
+    },
+    {
+     "number": 28,
+     "order_line": 2
+    }
+   ],
+   "charges": [],
+   "rules": []
+  }
+ },
+ {
+  "id": 38,
+  "answers": {
+   "lines": [],
+   "charges": [],
+   "rules": [
+    {
+     "number": 1,
+     "applies": false,
+     "reason": "All lines are services (rollout support, planning meetings, a licence inventory); no hardware is sold."
+    }
+   ]
+  }
+ },
+ {
+  "id": 40,
+  "answers": {
+   "lines": [],
+   "charges": [
+    {
+     "number": 1,
+     "order_line": null
+    }
+   ],
+   "rules": []
+  }
+ },
+ {
+  "id": 41,
+  "answers": {
+   "lines": [
+    {
+     "number": 1,
+     "order_line": 1
+    },
+    {
+     "number": 2,
+     "order_line": 2
+    },
+    {
+     "number": 3,
+     "order_line": 3
+    },
+    {
+     "number": 4,
+     "order_line": 1
+    },
+    {
+     "number": 5,
+     "order_line": 2
+    },
+    {
+     "number": 6,
+     "order_line": 3
+    },
+    {
+     "number": 7,
+     "order_line": 2
+    },
+    {
+     "number": 8,
+     "order_line": 3
+    },
+    {
+     "number": 9,
+     "order_line": 3
+    },
+    {
+     "number": 10,
+     "order_line": 2
+    },
+    {
+     "number": 11,
+     "order_line": 3
+    },
+    {
+     "number": 12,
+     "order_line": 1
+    },
+    {
+     "number": 13,
+     "order_line": 2
+    },
+    {
+     "number": 14,
+     "order_line": 3
+    },
+    {
+     "number": 15,
+     "order_line": 1
+    },
+    {
+     "number": 16,
+     "order_line": 2
+    },
+    {
+     "number": 17,
+     "order_line": 3
+    },
+    {
+     "number": 18,
+     "order_line": 3
+    },
+    {
+     "number": 19,
+     "order_line": 2
+    },
+    {
+     "number": 20,
+     "order_line": 3
+    },
+    {
+     "number": 21,
+     "order_line": 2
+    },
+    {
+     "number": 22,
+     "order_line": 3
+    },
+    {
+     "number": 23,
+     "order_line": 1
+    },
+    {
+     "number": 24,
+     "order_line": 2
+    },
+    {
+     "number": 25,
+     "order_line": 3
+    },
+    {
+     "number": 26,
+     "order_line": 1
+    },
+    {
+     "number": 27,
+     "order_line": 3
+    },
+    {
+     "number": 28,
+     "order_line": 2
+    },
+    {
+     "number": 29,
+     "order_line": 3
+    },
+    {
+     "number": 30,
+     "order_line": 2
+    },
+    {
+     "number": 31,
+     "order_line": 3
+    },
+    {
+     "number": 32,
+     "order_line": 2
+    },
+    {
+     "number": 33,
+     "order_line": 3
+    },
+    {
+     "number": 34,
+     "order_line": 1
+    },
+    {
+     "number": 35,
+     "order_line": 3
+    },
+    {
+     "number": 36,
+     "order_line": 1
+    },
+    {
+     "number": 37,
+     "order_line": 2
+    },
+    {
+     "number": 38,
+     "order_line": 3
+    },
+    {
+     "number": 39,
+     "order_line": 2
+    },
+    {
+     "number": 40,
+     "order_line": 3
+    },
+    {
+     "number": 41,
+     "order_line": 2
+    },
+    {
+     "number": 42,
+     "order_line": 3
+    },
+    {
+     "number": 43,
+     "order_line": 3
+    },
+    {
+     "number": 44,
+     "order_line": 3
+    }
+   ],
+   "charges": [],
+   "rules": []
+  }
+ },
+ {
+  "id": 60,
+  "answers": {
+   "lines": [
+    {
+     "number": 2,
+     "order_line": 2
+    }
+   ],
+   "charges": [],
+   "rules": []
+  }
+ },
+ {
+  "id": 67,
+  "answers": {
+   "lines": [],
+   "charges": [],
+   "rules": [
+    {
+     "number": 1,
+     "applies": true,
+     "reason": "One line sells a new 1U rack-mount test host, which is server hardware."
+    }
+   ]
+  }
+ },
+ {
+  "id": 75,
+  "answers": {
+   "lines": [],
+   "charges": [
+    {
+     "number": 1,
+     "order_line": null
+    },
+    {
+     "number": 2,
+     "order_line": null
+    }
+   ],
+   "rules": []
+  }
+ }
+]

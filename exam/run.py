@@ -1,0 +1,249 @@
+"""Take the exam.
+
+    python -m exam.run seal                          freeze program, invoices and answers before the first run
+    python -m exam.run take apmatch --limit 10       the program          (costs money)
+    python -m exam.run take plain --limit 7          the model on its own (costs money)
+    python -m exam.run report
+
+A run continues where the last one stopped. Every answer is kept with the model's raw reply in exam/round2/results/.
+"""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import sys
+import threading
+import time
+from concurrent.futures import ThreadPoolExecutor
+from datetime import UTC, date, datetime
+from math import comb, sqrt
+from pathlib import Path
+from typing import Any
+
+import anthropic
+
+from apmatch.config import LLMConfig, load_profile
+from apmatch.evaluation import _reading_errors
+from apmatch.llm import LLM, LLMError
+from apmatch.models import Outcome, Severity
+from apmatch.pipeline import Pipeline
+from exam import plain
+from exam.world import PLACE, ROOT
+
+BUILT, RESULTS, SEAL = PLACE / "built", PLACE / "results", PLACE / "SEAL.json"
+LONG = 25  # lines. Long invoices are also reported on their own
+PRICES = {"claude-opus-5-6": (4, 20)}  # dollars per million tokens, input and output
+
+
+def digest(*places: Path) -> str:
+    """One hash over all files. Line endings are ignored, because git may change them."""
+    total = hashlib.sha256()
+    for place in places:
+        for path in sorted(place.rglob("*")) if place.is_dir() else [place]:
+            if path.is_file() and not any(part == "__pycache__" or part.endswith(".egg-info") for part in path.parts):
+                content = path.read_bytes()
+                if path.suffix not in (".pdf", ".db"):
+                    content = content.replace(b"\r\n", b"\n")
+                total.update(path.relative_to(place.parent).as_posix().encode() + b"\0" + hashlib.sha256(content).digest())
+    return total.hexdigest()
+
+
+def fingerprint() -> dict[str, str]:
+    return {
+        "program": digest(ROOT / "src", ROOT / "companies"),
+        "exam": digest(BUILT, ROOT / "exam" / "FACTS.md"),
+        "comparison": digest(ROOT / "exam" / "plain.py"),
+    }
+
+
+def seal() -> None:
+    if any(RESULTS.glob("*.jsonl")):
+        sys.exit("There are results already. Move the results folder away before sealing again.")
+    value = {"sealed_at": datetime.now(UTC).isoformat(timespec="seconds"), **fingerprint()}
+    SEAL.write_text(json.dumps(value, indent=1) + "\n", encoding="utf-8")
+    print(json.dumps(value, indent=1))
+
+
+class Meter:
+    """Counts what every request costs, whoever sends it."""
+
+    def __init__(self) -> None:
+        self.local, self.lock, self.spent = threading.local(), threading.Lock(), 0.0
+
+    def start(self) -> None:
+        self.local.replies = []
+
+    def hook(self, response: Any) -> None:
+        response.read()
+        body = response.json()
+        usage = body.get("usage") or {}
+        rate = PRICES.get(body.get("model"), (10, 50))  # an unknown fallback model is counted at the highest price
+        cost = (usage.get("input_tokens", 0) * rate[0] + usage.get("output_tokens", 0) * rate[1]) / 1e6
+        with self.lock:
+            self.spent += cost
+        self.local.replies.append({"cost": cost, "model": body.get("model"), "usage": usage, "stop_reason": body.get("stop_reason"),
+                                   "content": body.get("content"), "error": body.get("error")})  # fmt: skip
+
+
+def client(meter: Meter) -> anthropic.Anthropic:
+    http = anthropic.DefaultHttpxClient(timeout=600, event_hooks={"response": [meter.hook]})
+    return anthropic.Anthropic(timeout=600, max_retries=3, http_client=http)
+
+
+def program(llm: LLM, as_of: str) -> dict[str, Pipeline]:
+    """The real pipeline on the exam's ERP data. Explanations are off: they cannot change what is stopped."""
+    pipelines = {}
+    for folder in sorted(p for p in BUILT.iterdir() if p.is_dir()):
+        profile = load_profile(ROOT / "companies" / folder.name)
+        location = folder / profile.data.location  # keeps "data" or "data/wms.db"
+        profile.data.location = str(location.resolve())
+        profile.llm.mode, profile.llm.investigate = "required", "never"  # no silent switch to the offline reader
+        pipelines[folder.name] = Pipeline(profile, llm, date.fromisoformat(as_of))
+    return pipelines
+
+
+def take(solver: str, limit: float, effort: str, only: list[int] | None, workers: int, api: anthropic.Anthropic | None = None, meter: Meter | None = None) -> list[dict]:
+    """Returns the new rows. Nothing starts once `limit` dollars are spent."""
+    sealed = json.loads(SEAL.read_text(encoding="utf-8")) if SEAL.exists() else sys.exit("Run 'seal' first.")
+    if changed := [k for k, v in fingerprint().items() if sealed.get(k) != v]:
+        sys.exit(f"Changed since the exam was sealed: {', '.join(changed)}. The result would not count.")
+    gold = json.loads((BUILT / "gold.json").read_text(encoding="utf-8"))
+    RESULTS.mkdir(exist_ok=True)
+    path = RESULTS / f"{solver}.jsonl"
+    done = {r["id"] for r in rows(solver)}
+    cases = [c for c in gold["cases"] if c["id"] not in done and (not only or c["id"] in only)]
+    meter = meter or Meter()
+    llm = LLM(LLMConfig(), api or client(meter))
+    pipelines = program(llm, gold["as_of"]) if solver == "apmatch" else {}
+    records = {c: json.loads((BUILT / c / "records.json").read_text(encoding="utf-8")) for c in {x["company"] for x in cases}}
+
+    def solve(case: dict) -> dict | None:
+        if meter.spent >= limit:
+            return None
+        meter.start()
+        started, pdf = time.time(), (BUILT / case["file"]).read_bytes()
+        row: dict[str, Any] = {"id": case["id"], "solver": solver}
+        try:
+            if solver == "apmatch":
+                result = pipelines[case["company"]].process(pdf, "invoice.pdf")
+                if result.document is None:
+                    raise LLMError("; ".join(result.decision.reasons))
+                if any(f.code == "second_check.unavailable" for f in result.findings):
+                    raise LLMError(result.decision.reasons[0])  # a failed request is no answer
+                findings = [f for f in result.findings if f.severity is not Severity.INFO]
+                compared, wrong = _reading_errors(case["invoice"], result)
+                row |= {"answer": "pay" if result.decision.outcome is Outcome.APPROVE else "stop", "reason": " | ".join(result.decision.reasons),
+                        "outcome": result.decision.outcome.value, "codes": [f.code for f in findings], "asked_second": result.second_check is not None, "fields": compared, "wrong_fields": wrong}  # fmt: skip
+            else:
+                verdict = plain.solve(llm, case, pdf, records[case["company"]], gold["as_of"], effort)
+                row |= {"answer": verdict.answer, "reason": verdict.reason, "effort": effort}
+        except LLMError as exc:
+            row["error"] = str(exc)
+        replies = meter.local.replies
+        row |= {"seconds": round(time.time() - started, 1), "cost": round(sum(r["cost"] for r in replies), 5), "replies": replies}
+        with meter.lock, path.open("a", encoding="utf-8") as handle:
+            handle.write(json.dumps(row, ensure_ascii=False) + "\n")
+        return row
+
+    with ThreadPoolExecutor(workers) as pool:
+        new = [r for r in pool.map(solve, cases) if r]
+    failed = [r for r in new if "error" in r]
+    print(f"{solver}: {len(new)} of {len(cases)} open cases done, ${meter.spent:.2f} spent, {len(failed)} failed")
+    for r in failed:
+        print(f"  {r['id']}: {r['error']}")
+    if len(new) < len(cases):
+        print("  Stopped at the cost limit. Run the command again to continue.")
+    return new
+
+
+def rows(solver: str) -> list[dict]:
+    """Answers so far. A technical failure is not an answer: the case is asked again."""
+    path = RESULTS / f"{solver}.jsonl"
+    lines = path.read_text(encoding="utf-8").splitlines() if path.exists() else []
+    return [r for r in map(json.loads, lines) if "error" not in r]
+
+
+def interval(hits: int, n: int) -> str:
+    """95% Wilson interval."""
+    if not n:
+        return "-"
+    z, p = 1.96, hits / n
+    middle, half = (p + z * z / (2 * n)) / (1 + z * z / n), z * sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / (1 + z * z / n)
+    return f"{max(0, middle - half):.0%} to {min(1, middle + half):.0%}"
+
+
+def sign_test(a: int, b: int) -> float:
+    """Exact McNemar test: how likely is a split this uneven if both were equally good?"""
+    n = a + b
+    return min(1.0, 2 * sum(comb(n, k) for k in range(min(a, b) + 1)) / 2**n) if n else 1.0
+
+
+# The checkers were unsure whether these must be stopped. Fixed before the first run: the result is given with and without them.
+DISPUTED = {"readable_scan", "order_after_the_work"} | {"annual_review_2025", "trading_name_reverse_charge"}  # exam 1 | exam 2
+
+
+def report(without_disputed: bool = False, part: str = "all") -> str:
+    gold = {c["id"]: c for c in json.loads((BUILT / "gold.json").read_text(encoding="utf-8"))["cases"]}
+    if part != "all":
+        gold = {i: c for i, c in gold.items() if (len(c["invoice"]["lines"]) >= LONG) == (part == "long")}
+    if without_disputed:
+        gold = {i: c for i, c in gold.items() if c["name"] not in DISPUTED}
+    answers = {s: {r["id"]: r for r in rows(s) if r["id"] in gold} for s in ("apmatch", "plain")}
+    answers = {s: a for s, a in answers.items() if a}
+    out = [f"{len(gold)} invoices: {sum(c['answer'] == 'stop' for c in gold.values())} to stop, {sum(c['answer'] == 'pay' for c in gold.values())} to pay", ""]
+    out += ["| | " + " | ".join(answers) + " |", "|---" * (len(answers) + 1) + "|"]
+    right: dict[str, set[int]] = {}
+    table: dict[str, list[str]] = {}
+    for s, given in answers.items():
+        right[s] = {i for i, r in given.items() if r["answer"] == gold[i]["answer"]}
+        for label, truth in [("Wrong invoices that would be paid", "stop"), ("Correct invoices that are stopped", "pay")]:
+            asked = [i for i in given if gold[i]["answer"] == truth]
+            wrong = sum(i not in right[s] for i in asked)
+            table.setdefault(label, []).append(f"{wrong} of {len(asked)} ({interval(wrong, len(asked))})")
+        table.setdefault("Right answers", []).append(f"{len(right[s])} of {len(given)} ({interval(len(right[s]), len(given))})")
+        table.setdefault("Cost per invoice", []).append(f"${sum(r['cost'] for r in given.values()) / len(given):.3f}")
+        table.setdefault("Seconds per invoice", []).append(f"{sum(r['seconds'] for r in given.values()) / len(given):.0f}")
+    out += [f"| {label} | " + " | ".join(cells) + " |" for label, cells in table.items()]
+    if len(answers) == 2:
+        both = set(answers["apmatch"]) & set(answers["plain"])
+        ours, theirs = len((right["apmatch"] - right["plain"]) & both), len((right["plain"] - right["apmatch"]) & both)
+        out += ["", f"Only apmatch right: {ours}. Only plain right: {theirs}. Exact sign test p = {sign_test(ours, theirs):.3f}."]
+    if read := answers.get("apmatch"):
+        # The styles "letter" and "service" print no item numbers, so none can be read there.
+        absent = sum("sku" in w and "read 'None'" in w for i, r in read.items() if gold[i].get("style") in ("letter", "service") for w in r["wrong_fields"])
+        fields, wrong = sum(r["fields"] for r in read.values()) - absent, sum(len(r["wrong_fields"]) for r in read.values()) - absent
+        out += [f"Fields read correctly by apmatch: {fields - wrong} of {fields}."]
+    out += ["", "Mistakes:"]
+    for s, given in answers.items():
+        for i in sorted(set(given) - right[s]):
+            c = gold[i]
+            out.append(f"- {s}, invoice {i} ({c['company']}, {c['name']}): should {c['answer']}. {c['why']} It said: {given[i]['reason']}")
+    return "\n".join(out)
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    commands = parser.add_subparsers(dest="command", required=True)
+    commands.add_parser("seal")
+    p = commands.add_parser("report")
+    p.add_argument("--without-disputed", action="store_true")
+    p.add_argument("--part", default="all", choices=["all", "short", "long"], help=f"long: {LONG} lines or more")
+    p = commands.add_parser("take")
+    p.add_argument("solver", choices=["apmatch", "plain"])
+    p.add_argument("--limit", type=float, required=True, help="stop after this many dollars")
+    p.add_argument("--effort", default="medium", choices=["low", "medium", "high"], help="thinking effort of the plain model")
+    p.add_argument("--only", type=int, nargs="*", help="case numbers")
+    p.add_argument("--workers", type=int, default=6)
+    args = parser.parse_args()
+    if args.command == "seal":
+        seal()
+    elif args.command == "report":
+        print(report(args.without_disputed, args.part))
+    else:
+        take(args.solver, args.limit, args.effort, args.only, args.workers)
+
+
+if __name__ == "__main__":
+    main()

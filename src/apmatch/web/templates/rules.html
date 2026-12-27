@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block title %}Rules{% endblock %}
+{% block nav_rules %}aria-current="page"{% endblock %}
+{% block main %}
+<h1>How invoices for {{ profile.company.name }} are checked</h1>
+<p class="muted">Set in <code>companies/{{ company }}/company.yaml</code>.</p>
+{% set t = profile.tolerances %}
+<div class="cards">
+  <section><h2>Comparison</h2><p>{{ 'Invoice, order and goods receipt' if profile.matching.mode == 'three_way' else 'Invoice and order. No goods receipts.' }}</p></section>
+  <section><h2>Tolerances</h2>
+    <dl>
+      <dt>Price</dt><dd>{{ t.price_pct|qty }}%{% if t.price_abs is not none %}, at most {{ t.price_abs|money }} per order line{% endif %}</dd>
+      <dt>Quantity</dt><dd>{{ t.quantity_pct|qty }}%</dd>
+      <dt>Extra charges</dt><dd>{{ t.charges_abs|money }}</dd>
+      {% for o in profile.tolerance_overrides %}<dt>{{ (o.categories + o.vendors)|join(', ')|role }}</dt><dd>{% for k, v in o.set.items() %}{{ k.replace('_pct', '').replace('_abs', '')|words }} {{ v|qty ~ '%' if k.endswith('_pct') else 'at most ' ~ (v|money) }}{{ ', ' if not loop.last }}{% endfor %}</dd>{% endfor %}
+    </dl></section>
+  <section><h2>Approval</h2>
+    <dl>{% for l in profile.approval.levels %}<dt>{{ 'Up to ' ~ (l.up_to|money) ~ ' ' ~ profile.company.base_currency if l.up_to is not none else 'Above that' }}</dt><dd>{{ l.role|role }}</dd>{% endfor %}</dl></section>
+</div>
+<h2>Checks</h2>
+<div class="scroll">
+<table>
+  <thead><tr><th>Check</th><th>Effect</th><th>Goes to</th><th>Code</th></tr></thead>
+  <tbody>
+  {% for rule in profile.custom_rules %}
+  <tr><td>{{ rule.message }}</td><td>{{ {'block': 'Stops payment', 'review': 'Needs a person', 'info': 'Note'}[rule.severity.value] }}</td><td>{{ rule.owner|role }}</td><td><code>custom.{{ rule.id }}</code></td></tr>
+  {% endfor %}
+  {% for code, spec in catalogue.items() %}
+  {% set s = profile.checks.get(code) %}
+  <tr><td>{{ spec.title }}</td><td>{% if s and not s.enabled %}Off{% else %}{{ {'block': 'Stops payment', 'review': 'Needs a person', 'info': 'Note'}[((s and s.severity) or spec.severity).value] }}{% endif %}</td><td>{{ ((s and s.owner) or spec.owner)|role }}</td><td><code>{{ code }}</code></td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+<h2>Policies</h2>
+{% for p in policies %}<details><summary>{{ p.section }}</summary><p>{{ p.text }}</p><p class="muted small">{{ p.document }}</p></details>{% endfor %}
+{% endblock %}

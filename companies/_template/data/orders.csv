@@ -1,0 +1,2 @@
+po_number,vendor_id,currency,status,order_date,requester,cost_center
+PO-1,V1,EUR,open,2026-11-02,j.doe,100

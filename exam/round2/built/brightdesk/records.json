@@ -1,0 +1,4341 @@
+{
+ "vendors": [
+  {
+   "vendor_id": "BV-3101",
+   "name": "Ashcombe Pell Advisory LLP",
+   "trading_name": "",
+   "tax_id": "GB418902742",
+   "bank_account": "GB46ASHC15542447716542",
+   "blocked": false,
+   "category": "consulting",
+   "payment_terms_days": 30
+  },
+  {
+   "vendor_id": "BV-3102",
+   "name": "Thornwick Data Consulting Ltd",
+   "trading_name": "",
+   "tax_id": "GB731654049",
+   "bank_account": "GB77THOR21989111770098",
+   "blocked": false,
+   "category": "consulting",
+   "payment_terms_days": 30
+  },
+  {
+   "vendor_id": "BV-3103",
+   "name": "Corvane Software Ltd",
+   "trading_name": "",
+   "tax_id": "IE3628471VH",
+   "bank_account": "IE78CORV12147142342931",
+   "blocked": false,
+   "category": "software",
+   "payment_terms_days": 30
+  },
+  {
+   "vendor_id": "BV-3104",
+   "name": "Studio Halbmond GmbH",
+   "trading_name": "",
+   "tax_id": "DE294738162",
+   "bank_account": "DE70142646978977537775",
+   "blocked": false,
+   "category": "design",
+   "payment_terms_days": 30
+  },
+  {
+   "vendor_id": "BV-3105",
+   "name": "Pennyfold Print & Design Ltd",
+   "trading_name": "",
+   "tax_id": "GB294771319",
+   "bank_account": "GB84PENN18905922373129",
+   "blocked": false,
+   "category": "design",
+   "payment_terms_days": 30
+  },
+  {
+   "vendor_id": "BV-3106",
+   "name": "Severnlight Energy Ltd",
+   "trading_name": "",
+   "tax_id": "GB805319642",
+   "bank_account": "GB76SEVE14389723683466",
+   "blocked": false,
+   "category": "utilities",
+   "payment_terms_days": 21
+  },
+  {
+   "vendor_id": "BV-3107",
+   "name": "Maplecourt Office Supplies Ltd",
+   "trading_name": "",
+   "tax_id": "GB662084146",
+   "bank_account": "GB84MAPL18563147855834",
+   "blocked": false,
+   "category": "office",
+   "payment_terms_days": 30
+  },
+  {
+   "vendor_id": "BV-3108",
+   "name": "Redfern Quay Consulting Ltd",
+   "trading_name": "Quayside Change Partners",
+   "tax_id": "GB357192830",
+   "bank_account": "GB67REDF13487432528998",
+   "blocked": true,
+   "category": "consulting",
+   "payment_terms_days": 30
+  }
+ ],
+ "orders": [
+  {
+   "po_number": "BD-0001",
+   "vendor_id": "BV-3102",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDC-0201",
+     "vendor_sku": "TDC-ENG",
+     "description": "Data engineer, warehouse migration",
+     "quantity": "12",
+     "unit": "day",
+     "unit_price": "680"
+    },
+    {
+     "line_no": 20,
+     "sku": "BDC-0202",
+     "vendor_sku": "TDC-TST",
+     "description": "Test analyst, warehouse migration",
+     "quantity": "5",
+     "unit": "day",
+     "unit_price": "540"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0002",
+   "vendor_id": "BV-3107",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDS-0001",
+     "vendor_sku": "MC4107",
+     "description": "Copier paper A4 80 gsm, white",
+     "quantity": "60",
+     "unit": "ream",
+     "unit_price": "3.95"
+    },
+    {
+     "line_no": 20,
+     "sku": "BDS-0005",
+     "vendor_sku": "MC4135",
+     "description": "Lever arch file A4 75 mm, blue",
+     "quantity": "24",
+     "unit": "ea",
+     "unit_price": "2.6"
+    },
+    {
+     "line_no": 30,
+     "sku": "BDS-0014",
+     "vendor_sku": "MC4198",
+     "description": "Ballpoint pen medium, black",
+     "quantity": "6",
+     "unit": "box",
+     "unit_price": "5.9"
+    },
+    {
+     "line_no": 40,
+     "sku": "BDS-0021",
+     "vendor_sku": "MC4247",
+     "description": "Adhesive notes 76 x 76 mm",
+     "quantity": "10",
+     "unit": "pack",
+     "unit_price": "4.95"
+    },
+    {
+     "line_no": 50,
+     "sku": "BDS-0036",
+     "vendor_sku": "MC4352",
+     "description": "Archive box 340 x 250 x 270 mm",
+     "quantity": "40",
+     "unit": "ea",
+     "unit_price": "2.1"
+    },
+    {
+     "line_no": 60,
+     "sku": "BDS-0042",
+     "vendor_sku": "MC4394",
+     "description": "Bin liners 80 litres",
+     "quantity": "12",
+     "unit": "roll",
+     "unit_price": "3.65"
+    },
+    {
+     "line_no": 70,
+     "sku": "BDS-0037",
+     "vendor_sku": "MC4359",
+     "description": "Hand soap 5 litres",
+     "quantity": "4",
+     "unit": "can",
+     "unit_price": "9.4"
+    },
+    {
+     "line_no": 80,
+     "sku": "BDS-0034",
+     "vendor_sku": "MC4338",
+     "description": "Desk pad planner A2, 2027",
+     "quantity": "18",
+     "unit": "ea",
+     "unit_price": "6.4"
+    },
+    {
+     "line_no": 90,
+     "sku": "BDS-0023",
+     "vendor_sku": "MC4261",
+     "description": "Clear tape 19 mm x 33 m",
+     "quantity": "36",
+     "unit": "roll",
+     "unit_price": "0.74"
+    },
+    {
+     "line_no": 100,
+     "sku": "BDS-0027",
+     "vendor_sku": "MC4289",
+     "description": "Staples 26/6, 5000",
+     "quantity": "12",
+     "unit": "box",
+     "unit_price": "1.05"
+    },
+    {
+     "line_no": 110,
+     "sku": "BDS-0008",
+     "vendor_sku": "MC4156",
+     "description": "Subject dividers 10-part",
+     "quantity": "24",
+     "unit": "set",
+     "unit_price": "1.15"
+    },
+    {
+     "line_no": 120,
+     "sku": "BDS-0009",
+     "vendor_sku": "MC4163",
+     "description": "Punched pockets A4, 50 micron",
+     "quantity": "9",
+     "unit": "box",
+     "unit_price": "4.35"
+    },
+    {
+     "line_no": 130,
+     "sku": "BDS-0003",
+     "vendor_sku": "MC4121",
+     "description": "Card A4 160 gsm, ivory",
+     "quantity": "7",
+     "unit": "pack",
+     "unit_price": "6.75"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0003",
+   "vendor_id": "BV-3104",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDD-0301",
+     "vendor_sku": "HM-KON",
+     "description": "Brand refresh, concept stage",
+     "quantity": "1",
+     "unit": "lump",
+     "unit_price": "4200"
+    },
+    {
+     "line_no": 20,
+     "sku": "BDD-0302",
+     "vendor_sku": "HM-ILL",
+     "description": "Illustration for annual report",
+     "quantity": "12",
+     "unit": "ea",
+     "unit_price": "310"
+    },
+    {
+     "line_no": 30,
+     "sku": "BDD-0303",
+     "vendor_sku": "HM-SAT",
+     "description": "Layout, double page",
+     "quantity": "30",
+     "unit": "ea",
+     "unit_price": "145"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0004",
+   "vendor_id": "BV-3101",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-09-07",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDC-0210",
+     "vendor_sku": "APA-RET",
+     "description": "Finance advisory retainer, October 2026",
+     "quantity": "1",
+     "unit": "month",
+     "unit_price": "2400"
+    },
+    {
+     "line_no": 20,
+     "sku": "BDC-0211",
+     "vendor_sku": "APA-RET",
+     "description": "Finance advisory retainer, November 2026",
+     "quantity": "1",
+     "unit": "month",
+     "unit_price": "2400"
+    },
+    {
+     "line_no": 30,
+     "sku": "BDC-0212",
+     "vendor_sku": "APA-RET",
+     "description": "Finance advisory retainer, December 2026",
+     "quantity": "1",
+     "unit": "month",
+     "unit_price": "2400"
+    },
+    {
+     "line_no": 40,
+     "sku": "BDC-0213",
+     "vendor_sku": "APA-RET",
+     "description": "Finance advisory retainer, January 2027",
+     "quantity": "1",
+     "unit": "month",
+     "unit_price": "2400"
+    },
+    {
+     "line_no": 50,
+     "sku": "BDC-0214",
+     "vendor_sku": "APA-RET",
+     "description": "Finance advisory retainer, February 2027",
+     "quantity": "1",
+     "unit": "month",
+     "unit_price": "2400"
+    },
+    {
+     "line_no": 60,
+     "sku": "BDC-0215",
+     "vendor_sku": "APA-RET",
+     "description": "Finance advisory retainer, March 2027",
+     "quantity": "1",
+     "unit": "month",
+     "unit_price": "2400"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0005",
+   "vendor_id": "BV-3103",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDL-0401",
+     "vendor_sku": "CV-CR-U",
+     "description": "Contract repository software, subscription Jan to Dec 2027, per user",
+     "quantity": "48",
+     "unit": "ea",
+     "unit_price": "105"
+    },
+    {
+     "line_no": 20,
+     "sku": "BDL-0402",
+     "vendor_sku": "CV-CR-S",
+     "description": "Contract repository, premium support Jan to Dec 2027",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "600"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0006",
+   "vendor_id": "BV-3102",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDC-0220",
+     "vendor_sku": "TDC-WS",
+     "description": "Process mapping workshop, Leeds",
+     "quantity": "4",
+     "unit": "day",
+     "unit_price": "720"
+    },
+    {
+     "line_no": 20,
+     "sku": "BDC-0221",
+     "vendor_sku": "TDC-TRV",
+     "description": "Travel to Leeds site at cost, at most GBP 600.00 in total",
+     "quantity": "1",
+     "unit": "lump",
+     "unit_price": "600"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0007",
+   "vendor_id": "BV-3105",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2025-11-03",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDP-0501",
+     "vendor_sku": "PF-AR25",
+     "description": "Annual review 2025, 48 pages, perfect bound",
+     "quantity": "600",
+     "unit": "ea",
+     "unit_price": "4.15"
+    },
+    {
+     "line_no": 20,
+     "sku": "BDP-0502",
+     "vendor_sku": "PF-ENV",
+     "description": "Mailing envelope for annual review, printed",
+     "quantity": "600",
+     "unit": "ea",
+     "unit_price": "0.36"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0008",
+   "vendor_id": "BV-3101",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDC-0230",
+     "vendor_sku": "APA-VAT",
+     "description": "VAT compliance review",
+     "quantity": "5",
+     "unit": "day",
+     "unit_price": "840"
+    },
+    {
+     "line_no": 20,
+     "sku": "BDC-0231",
+     "vendor_sku": "APA-REP",
+     "description": "Written findings report",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "1250"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0009",
+   "vendor_id": "BV-3102",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDC-0240",
+     "vendor_sku": "TDC-A1",
+     "description": "Laptop rollout: floor-walking support for staff",
+     "quantity": "60",
+     "unit": "hour",
+     "unit_price": "72"
+    },
+    {
+     "line_no": 20,
+     "sku": "BDC-0241",
+     "vendor_sku": "TDC-A2",
+     "description": "Server room decommissioning: planning meetings",
+     "quantity": "24",
+     "unit": "hour",
+     "unit_price": "88"
+    },
+    {
+     "line_no": 30,
+     "sku": "BDC-0242",
+     "vendor_sku": "TDC-A3",
+     "description": "Software licence inventory: interviews and summary",
+     "quantity": "30",
+     "unit": "hour",
+     "unit_price": "88"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0010",
+   "vendor_id": "BV-3105",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-16",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDP-0510",
+     "vendor_sku": "PF-BRO",
+     "description": "Service brochure A4, 16 pages",
+     "quantity": "1200",
+     "unit": "ea",
+     "unit_price": "1.36"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0011",
+   "vendor_id": "BV-3102",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDC-0250",
+     "vendor_sku": "TDC-SDE",
+     "description": "Senior data engineer",
+     "quantity": "15",
+     "unit": "day",
+     "unit_price": "620"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0012",
+   "vendor_id": "BV-3101",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-08-27",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDC-0251",
+     "vendor_sku": "APA-FSA",
+     "description": "Finance systems adviser",
+     "quantity": "160",
+     "unit": "hour",
+     "unit_price": "95"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0013",
+   "vendor_id": "BV-3102",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDC-0252",
+     "vendor_sku": "TDC-INS",
+     "description": "Insight Hub analytics application, 12-month user licence",
+     "quantity": "25",
+     "unit": "ea",
+     "unit_price": "248"
+    },
+    {
+     "line_no": 20,
+     "sku": "BDC-0253",
+     "vendor_sku": "TDC-ONB",
+     "description": "Onboarding session for analysts",
+     "quantity": "2",
+     "unit": "day",
+     "unit_price": "680"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0014",
+   "vendor_id": "BV-3105",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDP-0520",
+     "vendor_sku": "PF-FOL",
+     "description": "Presentation folder with pocket",
+     "quantity": "1500",
+     "unit": "ea",
+     "unit_price": "0.94"
+    },
+    {
+     "line_no": 20,
+     "sku": "BDP-0521",
+     "vendor_sku": "PF-CARD",
+     "description": "Compliment card, 300 gsm",
+     "quantity": "4000",
+     "unit": "ea",
+     "unit_price": "0.11"
+    },
+    {
+     "line_no": 30,
+     "sku": "BDP-0522",
+     "vendor_sku": "PF-L21",
+     "description": "Letterhead A4, 100 gsm",
+     "quantity": "6000",
+     "unit": "ea",
+     "unit_price": "0.07"
+    },
+    {
+     "line_no": 40,
+     "sku": "BDP-0523",
+     "vendor_sku": "PF-L22",
+     "description": "Business cards, sales team, 250 each",
+     "quantity": "14",
+     "unit": "ea",
+     "unit_price": "24.5"
+    },
+    {
+     "line_no": 50,
+     "sku": "BDP-0524",
+     "vendor_sku": "PF-L23",
+     "description": "Business cards, service team, 250 each",
+     "quantity": "9",
+     "unit": "ea",
+     "unit_price": "24.5"
+    },
+    {
+     "line_no": 60,
+     "sku": "BDP-0525",
+     "vendor_sku": "PF-L24",
+     "description": "Notepad A5 with logo",
+     "quantity": "350",
+     "unit": "ea",
+     "unit_price": "1.12"
+    },
+    {
+     "line_no": 70,
+     "sku": "BDP-0526",
+     "vendor_sku": "PF-L25",
+     "description": "Sticker sheet with logo",
+     "quantity": "800",
+     "unit": "ea",
+     "unit_price": "0.38"
+    },
+    {
+     "line_no": 80,
+     "sku": "BDP-0527",
+     "vendor_sku": "PF-L26",
+     "description": "Envelope C4 with logo",
+     "quantity": "2500",
+     "unit": "ea",
+     "unit_price": "0.16"
+    },
+    {
+     "line_no": 90,
+     "sku": "BDP-0528",
+     "vendor_sku": "PF-L27",
+     "description": "Certificate A4, embossed",
+     "quantity": "120",
+     "unit": "ea",
+     "unit_price": "1.9"
+    },
+    {
+     "line_no": 100,
+     "sku": "BDP-0529",
+     "vendor_sku": "PF-L28",
+     "description": "Name badge insert",
+     "quantity": "1000",
+     "unit": "ea",
+     "unit_price": "0.05"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0015",
+   "vendor_id": "BV-3107",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDS-0032",
+     "vendor_sku": "MC4324",
+     "description": "Notebook A5 ruled, hard cover",
+     "quantity": "60",
+     "unit": "ea",
+     "unit_price": "3.3"
+    },
+    {
+     "line_no": 20,
+     "sku": "BDS-0018",
+     "vendor_sku": "MC4226",
+     "description": "Whiteboard marker bullet tip, assorted",
+     "quantity": "15",
+     "unit": "set",
+     "unit_price": "4.7"
+    },
+    {
+     "line_no": 30,
+     "sku": "BDS-0035",
+     "vendor_sku": "MC4345",
+     "description": "Wall calendar 2027",
+     "quantity": "25",
+     "unit": "ea",
+     "unit_price": "5.15"
+    },
+    {
+     "line_no": 40,
+     "sku": "BDS-0002",
+     "vendor_sku": "MC4114",
+     "description": "Copier paper A3 80 gsm, white",
+     "quantity": "20",
+     "unit": "ream",
+     "unit_price": "8.2"
+    },
+    {
+     "line_no": 50,
+     "sku": "BDS-0026",
+     "vendor_sku": "MC4282",
+     "description": "Stapler half strip, metal",
+     "quantity": "8",
+     "unit": "ea",
+     "unit_price": "7.6"
+    },
+    {
+     "line_no": 60,
+     "sku": "BDS-0019",
+     "vendor_sku": "MC4233",
+     "description": "Whiteboard cleaning spray 250 ml",
+     "quantity": "11",
+     "unit": "ea",
+     "unit_price": "3.1"
+    },
+    {
+     "line_no": 70,
+     "sku": "BDS-0016",
+     "vendor_sku": "MC4212",
+     "description": "Highlighter, yellow",
+     "quantity": "45",
+     "unit": "ea",
+     "unit_price": "0.62"
+    },
+    {
+     "line_no": 80,
+     "sku": "BDS-0017",
+     "vendor_sku": "MC4219",
+     "description": "Highlighter, pink",
+     "quantity": "25",
+     "unit": "ea",
+     "unit_price": "0.62"
+    },
+    {
+     "line_no": 90,
+     "sku": "BDS-0015",
+     "vendor_sku": "MC4205",
+     "description": "Fineliner 0.4 mm, black",
+     "quantity": "70",
+     "unit": "ea",
+     "unit_price": "0.88"
+    },
+    {
+     "line_no": 100,
+     "sku": "BDS-0022",
+     "vendor_sku": "MC4254",
+     "description": "Adhesive notes 38 x 51 mm",
+     "quantity": "16",
+     "unit": "pack",
+     "unit_price": "3.8"
+    },
+    {
+     "line_no": 110,
+     "sku": "BDS-0030",
+     "vendor_sku": "MC4310",
+     "description": "Scissors 210 mm",
+     "quantity": "9",
+     "unit": "ea",
+     "unit_price": "2.85"
+    },
+    {
+     "line_no": 120,
+     "sku": "BDS-0031",
+     "vendor_sku": "MC4317",
+     "description": "Steel ruler 300 mm",
+     "quantity": "14",
+     "unit": "ea",
+     "unit_price": "1.7"
+    },
+    {
+     "line_no": 130,
+     "sku": "BDS-0025",
+     "vendor_sku": "MC4275",
+     "description": "Desk tape dispenser",
+     "quantity": "6",
+     "unit": "ea",
+     "unit_price": "4.25"
+    },
+    {
+     "line_no": 140,
+     "sku": "BDS-0029",
+     "vendor_sku": "MC4303",
+     "description": "Fold-back clips 25 mm",
+     "quantity": "22",
+     "unit": "box",
+     "unit_price": "1.95"
+    },
+    {
+     "line_no": 150,
+     "sku": "BDS-0028",
+     "vendor_sku": "MC4296",
+     "description": "Paper clips 32 mm, 1000",
+     "quantity": "13",
+     "unit": "box",
+     "unit_price": "2.2"
+    },
+    {
+     "line_no": 160,
+     "sku": "BDS-0033",
+     "vendor_sku": "MC4331",
+     "description": "Notebook A4 squared, wire bound",
+     "quantity": "48",
+     "unit": "ea",
+     "unit_price": "2.95"
+    },
+    {
+     "line_no": 170,
+     "sku": "BDS-0006",
+     "vendor_sku": "MC4142",
+     "description": "Lever arch file A4 50 mm, black",
+     "quantity": "32",
+     "unit": "ea",
+     "unit_price": "2.45"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0016",
+   "vendor_id": "BV-3104",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDD-0310",
+     "vendor_sku": "HM-ICO",
+     "description": "Icon set for customer portal",
+     "quantity": "2",
+     "unit": "set",
+     "unit_price": "980"
+    },
+    {
+     "line_no": 20,
+     "sku": "BDD-0311",
+     "vendor_sku": "HM-MOT",
+     "description": "Motion design, 15 seconds",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "1150"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0017",
+   "vendor_id": "BV-3103",
+   "currency": "USD",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDL-0410",
+     "vendor_sku": "CV-FORM",
+     "description": "Form builder software, annual plan, per editor",
+     "quantity": "30",
+     "unit": "ea",
+     "unit_price": "96"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0018",
+   "vendor_id": "BV-3105",
+   "currency": "GBP",
+   "status": "closed",
+   "order_date": "2026-09-21",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDP-0530",
+     "vendor_sku": "PF-ART",
+     "description": "Artwork and proofing",
+     "quantity": "10",
+     "unit": "day",
+     "unit_price": "390"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0019",
+   "vendor_id": "BV-3103",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDL-0411",
+     "vendor_sku": "CV-SIGN",
+     "description": "E-signature software, monthly plan, per user",
+     "quantity": "90",
+     "unit": "ea",
+     "unit_price": "14.5"
+    },
+    {
+     "line_no": 20,
+     "sku": "BDL-0412",
+     "vendor_sku": "CV-TPL",
+     "description": "Template pack for e-signature",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "120"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0020",
+   "vendor_id": "BV-3101",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDC-0260",
+     "vendor_sku": "APA-INT",
+     "description": "Internal controls assessment",
+     "quantity": "8",
+     "unit": "day",
+     "unit_price": "810"
+    },
+    {
+     "line_no": 20,
+     "sku": "BDC-0261",
+     "vendor_sku": "APA-TRN",
+     "description": "Controls training, half-day session",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "460"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0021",
+   "vendor_id": "BV-3108",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDC-0270",
+     "vendor_sku": "QCP-CM",
+     "description": "Change management coaching",
+     "quantity": "6",
+     "unit": "day",
+     "unit_price": "735"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0022",
+   "vendor_id": "BV-3107",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDS-0046",
+     "vendor_sku": "MC4422",
+     "description": "Ground coffee 1 kg",
+     "quantity": "30",
+     "unit": "bag",
+     "unit_price": "11.95"
+    },
+    {
+     "line_no": 20,
+     "sku": "BDS-0047",
+     "vendor_sku": "MC4429",
+     "description": "Tea bags, 440",
+     "quantity": "12",
+     "unit": "box",
+     "unit_price": "9.3"
+    },
+    {
+     "line_no": 30,
+     "sku": "BDS-0053",
+     "vendor_sku": "MC4471",
+     "description": "Still water 500 ml, 24",
+     "quantity": "40",
+     "unit": "case",
+     "unit_price": "4.8"
+    },
+    {
+     "line_no": 40,
+     "sku": "BDS-0038",
+     "vendor_sku": "MC4366",
+     "description": "Paper towels Z-fold, 3000",
+     "quantity": "10",
+     "unit": "case",
+     "unit_price": "16.9"
+    },
+    {
+     "line_no": 50,
+     "sku": "BDS-0041",
+     "vendor_sku": "MC4387",
+     "description": "Dishwasher tablets, 100",
+     "quantity": "6",
+     "unit": "box",
+     "unit_price": "11.2"
+    },
+    {
+     "line_no": 60,
+     "sku": "BDS-0043",
+     "vendor_sku": "MC4401",
+     "description": "Surface wipes, 200",
+     "quantity": "15",
+     "unit": "tub",
+     "unit_price": "5.45"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0023",
+   "vendor_id": "BV-3101",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-09-01",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDC-0280",
+     "vendor_sku": "APA-PRI",
+     "description": "Principal consultant",
+     "quantity": "6",
+     "unit": "day",
+     "unit_price": "960"
+    },
+    {
+     "line_no": 20,
+     "sku": "BDC-0281",
+     "vendor_sku": "APA-SEN",
+     "description": "Senior consultant",
+     "quantity": "14",
+     "unit": "day",
+     "unit_price": "760"
+    },
+    {
+     "line_no": 30,
+     "sku": "BDC-0282",
+     "vendor_sku": "APA-ANA",
+     "description": "Analyst",
+     "quantity": "22",
+     "unit": "day",
+     "unit_price": "520"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0024",
+   "vendor_id": "BV-3107",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-05",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDS-0001",
+     "vendor_sku": "MC4107",
+     "description": "Copier paper A4 80 gsm, white",
+     "quantity": "10",
+     "unit": "ream",
+     "unit_price": "3.95"
+    },
+    {
+     "line_no": 20,
+     "sku": "BDS-0003",
+     "vendor_sku": "MC4121",
+     "description": "Card A4 160 gsm, ivory",
+     "quantity": "45",
+     "unit": "pack",
+     "unit_price": "6.75"
+    },
+    {
+     "line_no": 30,
+     "sku": "BDS-0004",
+     "vendor_sku": "MC4128",
+     "description": "Lever arch file A4 75 mm, black",
+     "quantity": "35",
+     "unit": "ea",
+     "unit_price": "2.6"
+    },
+    {
+     "line_no": 40,
+     "sku": "BDS-0005",
+     "vendor_sku": "MC4135",
+     "description": "Lever arch file A4 75 mm, blue",
+     "quantity": "25",
+     "unit": "ea",
+     "unit_price": "2.6"
+    },
+    {
+     "line_no": 50,
+     "sku": "BDS-0007",
+     "vendor_sku": "MC4149",
+     "description": "Suspension file foolscap, green",
+     "quantity": "15",
+     "unit": "box",
+     "unit_price": "14.8"
+    },
+    {
+     "line_no": 60,
+     "sku": "BDS-0008",
+     "vendor_sku": "MC4156",
+     "description": "Subject dividers 10-part",
+     "quantity": "50",
+     "unit": "set",
+     "unit_price": "1.15"
+    },
+    {
+     "line_no": 70,
+     "sku": "BDS-0009",
+     "vendor_sku": "MC4163",
+     "description": "Punched pockets A4, 50 micron",
+     "quantity": "40",
+     "unit": "box",
+     "unit_price": "4.35"
+    },
+    {
+     "line_no": 80,
+     "sku": "BDS-0010",
+     "vendor_sku": "MC4170",
+     "description": "Envelope C5 window, white",
+     "quantity": "2000",
+     "unit": "ea",
+     "unit_price": "0.0385"
+    },
+    {
+     "line_no": 90,
+     "sku": "BDS-0011",
+     "vendor_sku": "MC4177",
+     "description": "Envelope DL plain, white",
+     "quantity": "2000",
+     "unit": "ea",
+     "unit_price": "0.0264"
+    },
+    {
+     "line_no": 100,
+     "sku": "BDS-0012",
+     "vendor_sku": "MC4184",
+     "description": "Envelope C4 board back",
+     "quantity": "2000",
+     "unit": "ea",
+     "unit_price": "0.0915"
+    },
+    {
+     "line_no": 110,
+     "sku": "BDS-0013",
+     "vendor_sku": "MC4191",
+     "description": "Ballpoint pen medium, blue",
+     "quantity": "45",
+     "unit": "box",
+     "unit_price": "5.9"
+    },
+    {
+     "line_no": 120,
+     "sku": "BDS-0015",
+     "vendor_sku": "MC4205",
+     "description": "Fineliner 0.4 mm, black",
+     "quantity": "35",
+     "unit": "ea",
+     "unit_price": "0.88"
+    },
+    {
+     "line_no": 130,
+     "sku": "BDS-0016",
+     "vendor_sku": "MC4212",
+     "description": "Highlighter, yellow",
+     "quantity": "25",
+     "unit": "ea",
+     "unit_price": "0.62"
+    },
+    {
+     "line_no": 140,
+     "sku": "BDS-0018",
+     "vendor_sku": "MC4226",
+     "description": "Whiteboard marker bullet tip, assorted",
+     "quantity": "15",
+     "unit": "set",
+     "unit_price": "4.7"
+    },
+    {
+     "line_no": 150,
+     "sku": "BDS-0019",
+     "vendor_sku": "MC4233",
+     "description": "Whiteboard cleaning spray 250 ml",
+     "quantity": "50",
+     "unit": "ea",
+     "unit_price": "3.1"
+    },
+    {
+     "line_no": 160,
+     "sku": "BDS-0020",
+     "vendor_sku": "MC4240",
+     "description": "Correction tape 5 mm x 8 m",
+     "quantity": "40",
+     "unit": "ea",
+     "unit_price": "3.45"
+    },
+    {
+     "line_no": 170,
+     "sku": "BDS-0021",
+     "vendor_sku": "MC4247",
+     "description": "Adhesive notes 76 x 76 mm",
+     "quantity": "30",
+     "unit": "pack",
+     "unit_price": "4.95"
+    },
+    {
+     "line_no": 180,
+     "sku": "BDS-0023",
+     "vendor_sku": "MC4261",
+     "description": "Clear tape 19 mm x 33 m",
+     "quantity": "20",
+     "unit": "roll",
+     "unit_price": "0.74"
+    },
+    {
+     "line_no": 190,
+     "sku": "BDS-0024",
+     "vendor_sku": "MC4268",
+     "description": "Packing tape 50 mm x 66 m, brown",
+     "quantity": "10",
+     "unit": "roll",
+     "unit_price": "1.32"
+    },
+    {
+     "line_no": 200,
+     "sku": "BDS-0026",
+     "vendor_sku": "MC4282",
+     "description": "Stapler half strip, metal",
+     "quantity": "45",
+     "unit": "ea",
+     "unit_price": "7.6"
+    },
+    {
+     "line_no": 210,
+     "sku": "BDS-0027",
+     "vendor_sku": "MC4289",
+     "description": "Staples 26/6, 5000",
+     "quantity": "35",
+     "unit": "box",
+     "unit_price": "1.05"
+    },
+    {
+     "line_no": 220,
+     "sku": "BDS-0029",
+     "vendor_sku": "MC4303",
+     "description": "Fold-back clips 25 mm",
+     "quantity": "25",
+     "unit": "box",
+     "unit_price": "1.95"
+    },
+    {
+     "line_no": 230,
+     "sku": "BDS-0030",
+     "vendor_sku": "MC4310",
+     "description": "Scissors 210 mm",
+     "quantity": "15",
+     "unit": "ea",
+     "unit_price": "2.85"
+    },
+    {
+     "line_no": 240,
+     "sku": "BDS-0032",
+     "vendor_sku": "MC4324",
+     "description": "Notebook A5 ruled, hard cover",
+     "quantity": "50",
+     "unit": "ea",
+     "unit_price": "3.3"
+    },
+    {
+     "line_no": 250,
+     "sku": "BDS-0033",
+     "vendor_sku": "MC4331",
+     "description": "Notebook A4 squared, wire bound",
+     "quantity": "40",
+     "unit": "ea",
+     "unit_price": "2.95"
+    },
+    {
+     "line_no": 260,
+     "sku": "BDS-0036",
+     "vendor_sku": "MC4352",
+     "description": "Archive box 340 x 250 x 270 mm",
+     "quantity": "30",
+     "unit": "ea",
+     "unit_price": "2.1"
+    },
+    {
+     "line_no": 270,
+     "sku": "BDS-0037",
+     "vendor_sku": "MC4359",
+     "description": "Hand soap 5 litres",
+     "quantity": "20",
+     "unit": "can",
+     "unit_price": "9.4"
+    },
+    {
+     "line_no": 280,
+     "sku": "BDS-0038",
+     "vendor_sku": "MC4366",
+     "description": "Paper towels Z-fold, 3000",
+     "quantity": "10",
+     "unit": "case",
+     "unit_price": "16.9"
+    },
+    {
+     "line_no": 290,
+     "sku": "BDS-0040",
+     "vendor_sku": "MC4380",
+     "description": "Washing-up liquid 1 litre",
+     "quantity": "45",
+     "unit": "ea",
+     "unit_price": "1.85"
+    },
+    {
+     "line_no": 300,
+     "sku": "BDS-0041",
+     "vendor_sku": "MC4387",
+     "description": "Dishwasher tablets, 100",
+     "quantity": "35",
+     "unit": "box",
+     "unit_price": "11.2"
+    },
+    {
+     "line_no": 310,
+     "sku": "BDS-0043",
+     "vendor_sku": "MC4401",
+     "description": "Surface wipes, 200",
+     "quantity": "25",
+     "unit": "tub",
+     "unit_price": "5.45"
+    },
+    {
+     "line_no": 320,
+     "sku": "BDS-0046",
+     "vendor_sku": "MC4422",
+     "description": "Ground coffee 1 kg",
+     "quantity": "15",
+     "unit": "bag",
+     "unit_price": "11.95"
+    },
+    {
+     "line_no": 330,
+     "sku": "BDS-0047",
+     "vendor_sku": "MC4429",
+     "description": "Tea bags, 440",
+     "quantity": "50",
+     "unit": "box",
+     "unit_price": "9.3"
+    },
+    {
+     "line_no": 340,
+     "sku": "BDS-0048",
+     "vendor_sku": "MC4436",
+     "description": "Long-life milk 1 litre",
+     "quantity": "40",
+     "unit": "ea",
+     "unit_price": "1.12"
+    },
+    {
+     "line_no": 350,
+     "sku": "BDS-0049",
+     "vendor_sku": "MC4443",
+     "description": "Granulated sugar 1 kg",
+     "quantity": "30",
+     "unit": "bag",
+     "unit_price": "1.28"
+    },
+    {
+     "line_no": 360,
+     "sku": "BDS-0050",
+     "vendor_sku": "MC4450",
+     "description": "Oat biscuits 300 g",
+     "quantity": "20",
+     "unit": "ea",
+     "unit_price": "1.65"
+    },
+    {
+     "line_no": 370,
+     "sku": "BDS-0051",
+     "vendor_sku": "MC4457",
+     "description": "Style guide for business writing (book)",
+     "quantity": "10",
+     "unit": "ea",
+     "unit_price": "14.5"
+    },
+    {
+     "line_no": 380,
+     "sku": "BDS-0052",
+     "vendor_sku": "MC4464",
+     "description": "UK road atlas 2027 (book)",
+     "quantity": "45",
+     "unit": "ea",
+     "unit_price": "12.25"
+    },
+    {
+     "line_no": 390,
+     "sku": "BDS-0053",
+     "vendor_sku": "MC4471",
+     "description": "Still water 500 ml, 24",
+     "quantity": "35",
+     "unit": "case",
+     "unit_price": "4.8"
+    },
+    {
+     "line_no": 400,
+     "sku": "BDS-0054",
+     "vendor_sku": "MC4478",
+     "description": "Chocolate assortment 750 g",
+     "quantity": "25",
+     "unit": "ea",
+     "unit_price": "8.35"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0025",
+   "vendor_id": "BV-3105",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDP-0800",
+     "vendor_sku": "PF-C610",
+     "description": "Flyer A5, 135 gsm, campaign Bath",
+     "quantity": "1000",
+     "unit": "ea",
+     "unit_price": "0.09"
+    },
+    {
+     "line_no": 20,
+     "sku": "BDP-0801",
+     "vendor_sku": "PF-C611",
+     "description": "Poster A2, 170 gsm, campaign Bath",
+     "quantity": "80",
+     "unit": "ea",
+     "unit_price": "1.45"
+    },
+    {
+     "line_no": 30,
+     "sku": "BDP-0802",
+     "vendor_sku": "PF-C612",
+     "description": "Roll-up banner 85 x 200 cm, campaign Bath",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "62"
+    },
+    {
+     "line_no": 40,
+     "sku": "BDP-0803",
+     "vendor_sku": "PF-C613",
+     "description": "Flyer A5, 135 gsm, campaign Derby",
+     "quantity": "3000",
+     "unit": "ea",
+     "unit_price": "0.09"
+    },
+    {
+     "line_no": 50,
+     "sku": "BDP-0804",
+     "vendor_sku": "PF-C614",
+     "description": "Poster A2, 170 gsm, campaign Derby",
+     "quantity": "80",
+     "unit": "ea",
+     "unit_price": "1.45"
+    },
+    {
+     "line_no": 60,
+     "sku": "BDP-0805",
+     "vendor_sku": "PF-C615",
+     "description": "Roll-up banner 85 x 200 cm, campaign Derby",
+     "quantity": "6",
+     "unit": "ea",
+     "unit_price": "62"
+    },
+    {
+     "line_no": 70,
+     "sku": "BDP-0806",
+     "vendor_sku": "PF-C616",
+     "description": "Flyer A5, 135 gsm, campaign Exeter",
+     "quantity": "3000",
+     "unit": "ea",
+     "unit_price": "0.09"
+    },
+    {
+     "line_no": 80,
+     "sku": "BDP-0807",
+     "vendor_sku": "PF-C617",
+     "description": "Poster A2, 170 gsm, campaign Exeter",
+     "quantity": "160",
+     "unit": "ea",
+     "unit_price": "1.45"
+    },
+    {
+     "line_no": 90,
+     "sku": "BDP-0808",
+     "vendor_sku": "PF-C618",
+     "description": "Roll-up banner 85 x 200 cm, campaign Exeter",
+     "quantity": "6",
+     "unit": "ea",
+     "unit_price": "62"
+    },
+    {
+     "line_no": 100,
+     "sku": "BDP-0809",
+     "vendor_sku": "PF-C619",
+     "description": "Flyer A5, 135 gsm, campaign Ipswich",
+     "quantity": "1000",
+     "unit": "ea",
+     "unit_price": "0.09"
+    },
+    {
+     "line_no": 110,
+     "sku": "BDP-0810",
+     "vendor_sku": "PF-C620",
+     "description": "Poster A2, 170 gsm, campaign Ipswich",
+     "quantity": "160",
+     "unit": "ea",
+     "unit_price": "1.45"
+    },
+    {
+     "line_no": 120,
+     "sku": "BDP-0811",
+     "vendor_sku": "PF-C621",
+     "description": "Roll-up banner 85 x 200 cm, campaign Ipswich",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "62"
+    },
+    {
+     "line_no": 130,
+     "sku": "BDP-0812",
+     "vendor_sku": "PF-C622",
+     "description": "Flyer A5, 135 gsm, campaign Lincoln",
+     "quantity": "1000",
+     "unit": "ea",
+     "unit_price": "0.09"
+    },
+    {
+     "line_no": 140,
+     "sku": "BDP-0813",
+     "vendor_sku": "PF-C623",
+     "description": "Poster A2, 170 gsm, campaign Lincoln",
+     "quantity": "80",
+     "unit": "ea",
+     "unit_price": "1.45"
+    },
+    {
+     "line_no": 150,
+     "sku": "BDP-0814",
+     "vendor_sku": "PF-C624",
+     "description": "Roll-up banner 85 x 200 cm, campaign Lincoln",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "62"
+    },
+    {
+     "line_no": 160,
+     "sku": "BDP-0815",
+     "vendor_sku": "PF-C625",
+     "description": "Flyer A5, 135 gsm, campaign Norwich",
+     "quantity": "3000",
+     "unit": "ea",
+     "unit_price": "0.09"
+    },
+    {
+     "line_no": 170,
+     "sku": "BDP-0816",
+     "vendor_sku": "PF-C626",
+     "description": "Poster A2, 170 gsm, campaign Norwich",
+     "quantity": "80",
+     "unit": "ea",
+     "unit_price": "1.45"
+    },
+    {
+     "line_no": 180,
+     "sku": "BDP-0817",
+     "vendor_sku": "PF-C627",
+     "description": "Roll-up banner 85 x 200 cm, campaign Norwich",
+     "quantity": "6",
+     "unit": "ea",
+     "unit_price": "62"
+    },
+    {
+     "line_no": 190,
+     "sku": "BDP-0818",
+     "vendor_sku": "PF-C628",
+     "description": "Flyer A5, 135 gsm, campaign Preston",
+     "quantity": "3000",
+     "unit": "ea",
+     "unit_price": "0.09"
+    },
+    {
+     "line_no": 200,
+     "sku": "BDP-0819",
+     "vendor_sku": "PF-C629",
+     "description": "Poster A2, 170 gsm, campaign Preston",
+     "quantity": "160",
+     "unit": "ea",
+     "unit_price": "1.45"
+    },
+    {
+     "line_no": 210,
+     "sku": "BDP-0820",
+     "vendor_sku": "PF-C630",
+     "description": "Roll-up banner 85 x 200 cm, campaign Preston",
+     "quantity": "6",
+     "unit": "ea",
+     "unit_price": "62"
+    },
+    {
+     "line_no": 220,
+     "sku": "BDP-0821",
+     "vendor_sku": "PF-C631",
+     "description": "Flyer A5, 135 gsm, campaign Truro",
+     "quantity": "1000",
+     "unit": "ea",
+     "unit_price": "0.09"
+    },
+    {
+     "line_no": 230,
+     "sku": "BDP-0822",
+     "vendor_sku": "PF-C632",
+     "description": "Poster A2, 170 gsm, campaign Truro",
+     "quantity": "160",
+     "unit": "ea",
+     "unit_price": "1.45"
+    },
+    {
+     "line_no": 240,
+     "sku": "BDP-0823",
+     "vendor_sku": "PF-C633",
+     "description": "Roll-up banner 85 x 200 cm, campaign Truro",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "62"
+    },
+    {
+     "line_no": 250,
+     "sku": "BDP-0824",
+     "vendor_sku": "PF-C634",
+     "description": "Flyer A5, 135 gsm, campaign Worcester",
+     "quantity": "1000",
+     "unit": "ea",
+     "unit_price": "0.09"
+    },
+    {
+     "line_no": 260,
+     "sku": "BDP-0825",
+     "vendor_sku": "PF-C635",
+     "description": "Poster A2, 170 gsm, campaign Worcester",
+     "quantity": "80",
+     "unit": "ea",
+     "unit_price": "1.45"
+    },
+    {
+     "line_no": 270,
+     "sku": "BDP-0826",
+     "vendor_sku": "PF-C636",
+     "description": "Roll-up banner 85 x 200 cm, campaign Worcester",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "62"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0026",
+   "vendor_id": "BV-3107",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDS-0001",
+     "vendor_sku": "MC4107",
+     "description": "Copier paper A4 80 gsm, white",
+     "quantity": "4",
+     "unit": "ream",
+     "unit_price": "3.95"
+    },
+    {
+     "line_no": 20,
+     "sku": "BDS-0002",
+     "vendor_sku": "MC4114",
+     "description": "Copier paper A3 80 gsm, white",
+     "quantity": "8",
+     "unit": "ream",
+     "unit_price": "8.2"
+    },
+    {
+     "line_no": 30,
+     "sku": "BDS-0003",
+     "vendor_sku": "MC4121",
+     "description": "Card A4 160 gsm, ivory",
+     "quantity": "18",
+     "unit": "pack",
+     "unit_price": "6.75"
+    },
+    {
+     "line_no": 40,
+     "sku": "BDS-0004",
+     "vendor_sku": "MC4128",
+     "description": "Lever arch file A4 75 mm, black",
+     "quantity": "34",
+     "unit": "ea",
+     "unit_price": "2.6"
+    },
+    {
+     "line_no": 50,
+     "sku": "BDS-0005",
+     "vendor_sku": "MC4135",
+     "description": "Lever arch file A4 75 mm, blue",
+     "quantity": "15",
+     "unit": "ea",
+     "unit_price": "2.6"
+    },
+    {
+     "line_no": 60,
+     "sku": "BDS-0006",
+     "vendor_sku": "MC4142",
+     "description": "Lever arch file A4 50 mm, black",
+     "quantity": "43",
+     "unit": "ea",
+     "unit_price": "2.45"
+    },
+    {
+     "line_no": 70,
+     "sku": "BDS-0007",
+     "vendor_sku": "MC4149",
+     "description": "Suspension file foolscap, green",
+     "quantity": "36",
+     "unit": "box",
+     "unit_price": "14.8"
+    },
+    {
+     "line_no": 80,
+     "sku": "BDS-0008",
+     "vendor_sku": "MC4156",
+     "description": "Subject dividers 10-part",
+     "quantity": "35",
+     "unit": "set",
+     "unit_price": "1.15"
+    },
+    {
+     "line_no": 90,
+     "sku": "BDS-0009",
+     "vendor_sku": "MC4163",
+     "description": "Punched pockets A4, 50 micron",
+     "quantity": "40",
+     "unit": "box",
+     "unit_price": "4.35"
+    },
+    {
+     "line_no": 100,
+     "sku": "BDS-0010",
+     "vendor_sku": "MC4170",
+     "description": "Envelope C5 window, white",
+     "quantity": "3000",
+     "unit": "ea",
+     "unit_price": "0.0385"
+    },
+    {
+     "line_no": 110,
+     "sku": "BDS-0011",
+     "vendor_sku": "MC4177",
+     "description": "Envelope DL plain, white",
+     "quantity": "3000",
+     "unit": "ea",
+     "unit_price": "0.0264"
+    },
+    {
+     "line_no": 120,
+     "sku": "BDS-0012",
+     "vendor_sku": "MC4184",
+     "description": "Envelope C4 board back",
+     "quantity": "3000",
+     "unit": "ea",
+     "unit_price": "0.0915"
+    },
+    {
+     "line_no": 130,
+     "sku": "BDS-0013",
+     "vendor_sku": "MC4191",
+     "description": "Ballpoint pen medium, blue",
+     "quantity": "38",
+     "unit": "box",
+     "unit_price": "5.9"
+    },
+    {
+     "line_no": 140,
+     "sku": "BDS-0014",
+     "vendor_sku": "MC4198",
+     "description": "Ballpoint pen medium, black",
+     "quantity": "32",
+     "unit": "box",
+     "unit_price": "5.9"
+    },
+    {
+     "line_no": 150,
+     "sku": "BDS-0015",
+     "vendor_sku": "MC4205",
+     "description": "Fineliner 0.4 mm, black",
+     "quantity": "32",
+     "unit": "ea",
+     "unit_price": "0.88"
+    },
+    {
+     "line_no": 160,
+     "sku": "BDS-0016",
+     "vendor_sku": "MC4212",
+     "description": "Highlighter, yellow",
+     "quantity": "38",
+     "unit": "ea",
+     "unit_price": "0.62"
+    },
+    {
+     "line_no": 170,
+     "sku": "BDS-0017",
+     "vendor_sku": "MC4219",
+     "description": "Highlighter, pink",
+     "quantity": "9",
+     "unit": "ea",
+     "unit_price": "0.62"
+    },
+    {
+     "line_no": 180,
+     "sku": "BDS-0018",
+     "vendor_sku": "MC4226",
+     "description": "Whiteboard marker bullet tip, assorted",
+     "quantity": "27",
+     "unit": "set",
+     "unit_price": "4.7"
+    },
+    {
+     "line_no": 190,
+     "sku": "BDS-0019",
+     "vendor_sku": "MC4233",
+     "description": "Whiteboard cleaning spray 250 ml",
+     "quantity": "10",
+     "unit": "ea",
+     "unit_price": "3.1"
+    },
+    {
+     "line_no": 200,
+     "sku": "BDS-0020",
+     "vendor_sku": "MC4240",
+     "description": "Correction tape 5 mm x 8 m",
+     "quantity": "35",
+     "unit": "ea",
+     "unit_price": "3.45"
+    },
+    {
+     "line_no": 210,
+     "sku": "BDS-0021",
+     "vendor_sku": "MC4247",
+     "description": "Adhesive notes 76 x 76 mm",
+     "quantity": "35",
+     "unit": "pack",
+     "unit_price": "4.95"
+    },
+    {
+     "line_no": 220,
+     "sku": "BDS-0022",
+     "vendor_sku": "MC4254",
+     "description": "Adhesive notes 38 x 51 mm",
+     "quantity": "36",
+     "unit": "pack",
+     "unit_price": "3.8"
+    },
+    {
+     "line_no": 230,
+     "sku": "BDS-0023",
+     "vendor_sku": "MC4261",
+     "description": "Clear tape 19 mm x 33 m",
+     "quantity": "43",
+     "unit": "roll",
+     "unit_price": "0.74"
+    },
+    {
+     "line_no": 240,
+     "sku": "BDS-0024",
+     "vendor_sku": "MC4268",
+     "description": "Packing tape 50 mm x 66 m, brown",
+     "quantity": "15",
+     "unit": "roll",
+     "unit_price": "1.32"
+    },
+    {
+     "line_no": 250,
+     "sku": "BDS-0026",
+     "vendor_sku": "MC4282",
+     "description": "Stapler half strip, metal",
+     "quantity": "34",
+     "unit": "ea",
+     "unit_price": "7.6"
+    },
+    {
+     "line_no": 260,
+     "sku": "BDS-0027",
+     "vendor_sku": "MC4289",
+     "description": "Staples 26/6, 5000",
+     "quantity": "18",
+     "unit": "box",
+     "unit_price": "1.05"
+    },
+    {
+     "line_no": 270,
+     "sku": "BDS-0028",
+     "vendor_sku": "MC4296",
+     "description": "Paper clips 32 mm, 1000",
+     "quantity": "8",
+     "unit": "box",
+     "unit_price": "2.2"
+    },
+    {
+     "line_no": 280,
+     "sku": "BDS-0029",
+     "vendor_sku": "MC4303",
+     "description": "Fold-back clips 25 mm",
+     "quantity": "4",
+     "unit": "box",
+     "unit_price": "1.95"
+    },
+    {
+     "line_no": 290,
+     "sku": "BDS-0030",
+     "vendor_sku": "MC4310",
+     "description": "Scissors 210 mm",
+     "quantity": "6",
+     "unit": "ea",
+     "unit_price": "2.85"
+    },
+    {
+     "line_no": 300,
+     "sku": "BDS-0032",
+     "vendor_sku": "MC4324",
+     "description": "Notebook A5 ruled, hard cover",
+     "quantity": "14",
+     "unit": "ea",
+     "unit_price": "3.3"
+    },
+    {
+     "line_no": 310,
+     "sku": "BDS-0033",
+     "vendor_sku": "MC4331",
+     "description": "Notebook A4 squared, wire bound",
+     "quantity": "28",
+     "unit": "ea",
+     "unit_price": "2.95"
+    },
+    {
+     "line_no": 320,
+     "sku": "BDS-0034",
+     "vendor_sku": "MC4338",
+     "description": "Desk pad planner A2, 2027",
+     "quantity": "7",
+     "unit": "ea",
+     "unit_price": "6.4"
+    },
+    {
+     "line_no": 330,
+     "sku": "BDS-0035",
+     "vendor_sku": "MC4345",
+     "description": "Wall calendar 2027",
+     "quantity": "33",
+     "unit": "ea",
+     "unit_price": "5.15"
+    },
+    {
+     "line_no": 340,
+     "sku": "BDS-0036",
+     "vendor_sku": "MC4352",
+     "description": "Archive box 340 x 250 x 270 mm",
+     "quantity": "24",
+     "unit": "ea",
+     "unit_price": "2.1"
+    },
+    {
+     "line_no": 350,
+     "sku": "BDS-0037",
+     "vendor_sku": "MC4359",
+     "description": "Hand soap 5 litres",
+     "quantity": "21",
+     "unit": "can",
+     "unit_price": "9.4"
+    },
+    {
+     "line_no": 360,
+     "sku": "BDS-0038",
+     "vendor_sku": "MC4366",
+     "description": "Paper towels Z-fold, 3000",
+     "quantity": "24",
+     "unit": "case",
+     "unit_price": "16.9"
+    },
+    {
+     "line_no": 370,
+     "sku": "BDS-0039",
+     "vendor_sku": "MC4373",
+     "description": "Toilet tissue 2-ply, 36 rolls",
+     "quantity": "33",
+     "unit": "case",
+     "unit_price": "13.75"
+    },
+    {
+     "line_no": 380,
+     "sku": "BDS-0040",
+     "vendor_sku": "MC4380",
+     "description": "Washing-up liquid 1 litre",
+     "quantity": "7",
+     "unit": "ea",
+     "unit_price": "1.85"
+    },
+    {
+     "line_no": 390,
+     "sku": "BDS-0041",
+     "vendor_sku": "MC4387",
+     "description": "Dishwasher tablets, 100",
+     "quantity": "28",
+     "unit": "box",
+     "unit_price": "11.2"
+    },
+    {
+     "line_no": 400,
+     "sku": "BDS-0042",
+     "vendor_sku": "MC4394",
+     "description": "Bin liners 80 litres",
+     "quantity": "14",
+     "unit": "roll",
+     "unit_price": "3.65"
+    },
+    {
+     "line_no": 410,
+     "sku": "BDS-0043",
+     "vendor_sku": "MC4401",
+     "description": "Surface wipes, 200",
+     "quantity": "6",
+     "unit": "tub",
+     "unit_price": "5.45"
+    },
+    {
+     "line_no": 420,
+     "sku": "BDS-0044",
+     "vendor_sku": "MC4408",
+     "description": "First aid refill, 20 persons",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "12.6"
+    },
+    {
+     "line_no": 430,
+     "sku": "BDS-0045",
+     "vendor_sku": "MC4415",
+     "description": "Nitrile gloves size M, 100",
+     "quantity": "8",
+     "unit": "box",
+     "unit_price": "6.85"
+    },
+    {
+     "line_no": 440,
+     "sku": "BDS-0046",
+     "vendor_sku": "MC4422",
+     "description": "Ground coffee 1 kg",
+     "quantity": "18",
+     "unit": "bag",
+     "unit_price": "11.95"
+    },
+    {
+     "line_no": 450,
+     "sku": "BDS-0047",
+     "vendor_sku": "MC4429",
+     "description": "Tea bags, 440",
+     "quantity": "34",
+     "unit": "box",
+     "unit_price": "9.3"
+    },
+    {
+     "line_no": 460,
+     "sku": "BDS-0048",
+     "vendor_sku": "MC4436",
+     "description": "Long-life milk 1 litre",
+     "quantity": "15",
+     "unit": "ea",
+     "unit_price": "1.12"
+    },
+    {
+     "line_no": 470,
+     "sku": "BDS-0049",
+     "vendor_sku": "MC4443",
+     "description": "Granulated sugar 1 kg",
+     "quantity": "43",
+     "unit": "bag",
+     "unit_price": "1.28"
+    },
+    {
+     "line_no": 480,
+     "sku": "BDS-0050",
+     "vendor_sku": "MC4450",
+     "description": "Oat biscuits 300 g",
+     "quantity": "36",
+     "unit": "ea",
+     "unit_price": "1.65"
+    },
+    {
+     "line_no": 490,
+     "sku": "BDS-0051",
+     "vendor_sku": "MC4457",
+     "description": "Style guide for business writing (book)",
+     "quantity": "35",
+     "unit": "ea",
+     "unit_price": "14.5"
+    },
+    {
+     "line_no": 500,
+     "sku": "BDS-0052",
+     "vendor_sku": "MC4464",
+     "description": "UK road atlas 2027 (book)",
+     "quantity": "40",
+     "unit": "ea",
+     "unit_price": "12.25"
+    },
+    {
+     "line_no": 510,
+     "sku": "BDS-0053",
+     "vendor_sku": "MC4471",
+     "description": "Still water 500 ml, 24",
+     "quantity": "10",
+     "unit": "case",
+     "unit_price": "4.8"
+    },
+    {
+     "line_no": 520,
+     "sku": "BDS-0054",
+     "vendor_sku": "MC4478",
+     "description": "Chocolate assortment 750 g",
+     "quantity": "27",
+     "unit": "ea",
+     "unit_price": "8.35"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0027",
+   "vendor_id": "BV-3102",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-09-14",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDC-0290",
+     "vendor_sku": "TDC-DE2",
+     "description": "Data engineer, claims reporting",
+     "quantity": "120",
+     "unit": "hour",
+     "unit_price": "84"
+    },
+    {
+     "line_no": 20,
+     "sku": "BDC-0291",
+     "vendor_sku": "TDC-TA2",
+     "description": "Test analyst, claims reporting",
+     "quantity": "90",
+     "unit": "hour",
+     "unit_price": "62"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0028",
+   "vendor_id": "BV-3105",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-09-08",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDP-0900",
+     "vendor_sku": "PF-R300",
+     "description": "Price list 8 pages, region North",
+     "quantity": "200",
+     "unit": "ea",
+     "unit_price": "0.42"
+    },
+    {
+     "line_no": 20,
+     "sku": "BDP-0901",
+     "vendor_sku": "PF-R303",
+     "description": "Price list 8 pages, region Midlands",
+     "quantity": "400",
+     "unit": "ea",
+     "unit_price": "0.42"
+    },
+    {
+     "line_no": 30,
+     "sku": "BDP-0902",
+     "vendor_sku": "PF-R306",
+     "description": "Price list 8 pages, region South East",
+     "quantity": "880",
+     "unit": "ea",
+     "unit_price": "0.42"
+    },
+    {
+     "line_no": 40,
+     "sku": "BDP-0903",
+     "vendor_sku": "PF-R309",
+     "description": "Price list 8 pages, region South West",
+     "quantity": "200",
+     "unit": "ea",
+     "unit_price": "0.42"
+    },
+    {
+     "line_no": 50,
+     "sku": "BDP-0904",
+     "vendor_sku": "PF-R312",
+     "description": "Price list 8 pages, region Wales",
+     "quantity": "520",
+     "unit": "ea",
+     "unit_price": "0.42"
+    },
+    {
+     "line_no": 60,
+     "sku": "BDP-0905",
+     "vendor_sku": "PF-R315",
+     "description": "Order pad, 50 sheets, region North",
+     "quantity": "400",
+     "unit": "ea",
+     "unit_price": "1.85"
+    },
+    {
+     "line_no": 70,
+     "sku": "BDP-0906",
+     "vendor_sku": "PF-R318",
+     "description": "Order pad, 50 sheets, region Midlands",
+     "quantity": "560",
+     "unit": "ea",
+     "unit_price": "1.85"
+    },
+    {
+     "line_no": 80,
+     "sku": "BDP-0907",
+     "vendor_sku": "PF-R321",
+     "description": "Order pad, 50 sheets, region South East",
+     "quantity": "280",
+     "unit": "ea",
+     "unit_price": "1.85"
+    },
+    {
+     "line_no": 90,
+     "sku": "BDP-0908",
+     "vendor_sku": "PF-R324",
+     "description": "Order pad, 50 sheets, region South West",
+     "quantity": "280",
+     "unit": "ea",
+     "unit_price": "1.85"
+    },
+    {
+     "line_no": 100,
+     "sku": "BDP-0909",
+     "vendor_sku": "PF-R327",
+     "description": "Order pad, 50 sheets, region Wales",
+     "quantity": "560",
+     "unit": "ea",
+     "unit_price": "1.85"
+    },
+    {
+     "line_no": 110,
+     "sku": "BDP-0910",
+     "vendor_sku": "PF-R330",
+     "description": "Product card A6, region North",
+     "quantity": "400",
+     "unit": "ea",
+     "unit_price": "0.12"
+    },
+    {
+     "line_no": 120,
+     "sku": "BDP-0911",
+     "vendor_sku": "PF-R333",
+     "description": "Product card A6, region Midlands",
+     "quantity": "520",
+     "unit": "ea",
+     "unit_price": "0.12"
+    },
+    {
+     "line_no": 130,
+     "sku": "BDP-0912",
+     "vendor_sku": "PF-R336",
+     "description": "Product card A6, region South East",
+     "quantity": "200",
+     "unit": "ea",
+     "unit_price": "0.12"
+    },
+    {
+     "line_no": 140,
+     "sku": "BDP-0913",
+     "vendor_sku": "PF-R339",
+     "description": "Product card A6, region South West",
+     "quantity": "800",
+     "unit": "ea",
+     "unit_price": "0.12"
+    },
+    {
+     "line_no": 150,
+     "sku": "BDP-0914",
+     "vendor_sku": "PF-R342",
+     "description": "Product card A6, region Wales",
+     "quantity": "400",
+     "unit": "ea",
+     "unit_price": "0.12"
+    },
+    {
+     "line_no": 160,
+     "sku": "BDP-0915",
+     "vendor_sku": "PF-R345",
+     "description": "Window sticker 20 cm, region North",
+     "quantity": "200",
+     "unit": "ea",
+     "unit_price": "0.67"
+    },
+    {
+     "line_no": 170,
+     "sku": "BDP-0916",
+     "vendor_sku": "PF-R348",
+     "description": "Window sticker 20 cm, region Midlands",
+     "quantity": "280",
+     "unit": "ea",
+     "unit_price": "0.67"
+    },
+    {
+     "line_no": 180,
+     "sku": "BDP-0917",
+     "vendor_sku": "PF-R351",
+     "description": "Window sticker 20 cm, region South East",
+     "quantity": "640",
+     "unit": "ea",
+     "unit_price": "0.67"
+    },
+    {
+     "line_no": 190,
+     "sku": "BDP-0918",
+     "vendor_sku": "PF-R354",
+     "description": "Window sticker 20 cm, region South West",
+     "quantity": "560",
+     "unit": "ea",
+     "unit_price": "0.67"
+    },
+    {
+     "line_no": 200,
+     "sku": "BDP-0919",
+     "vendor_sku": "PF-R357",
+     "description": "Window sticker 20 cm, region Wales",
+     "quantity": "760",
+     "unit": "ea",
+     "unit_price": "0.67"
+    },
+    {
+     "line_no": 210,
+     "sku": "BDP-0920",
+     "vendor_sku": "PF-R360",
+     "description": "Sample box, printed, region North",
+     "quantity": "520",
+     "unit": "ea",
+     "unit_price": "2.38"
+    },
+    {
+     "line_no": 220,
+     "sku": "BDP-0921",
+     "vendor_sku": "PF-R363",
+     "description": "Sample box, printed, region Midlands",
+     "quantity": "560",
+     "unit": "ea",
+     "unit_price": "2.38"
+    },
+    {
+     "line_no": 230,
+     "sku": "BDP-0922",
+     "vendor_sku": "PF-R366",
+     "description": "Sample box, printed, region South East",
+     "quantity": "880",
+     "unit": "ea",
+     "unit_price": "2.38"
+    },
+    {
+     "line_no": 240,
+     "sku": "BDP-0923",
+     "vendor_sku": "PF-R369",
+     "description": "Sample box, printed, region South West",
+     "quantity": "760",
+     "unit": "ea",
+     "unit_price": "2.38"
+    },
+    {
+     "line_no": 250,
+     "sku": "BDP-0924",
+     "vendor_sku": "PF-R372",
+     "description": "Sample box, printed, region Wales",
+     "quantity": "200",
+     "unit": "ea",
+     "unit_price": "2.38"
+    },
+    {
+     "line_no": 260,
+     "sku": "BDP-0925",
+     "vendor_sku": "PF-R375",
+     "description": "Loyalty card, plastic, region North",
+     "quantity": "640",
+     "unit": "ea",
+     "unit_price": "0.29"
+    },
+    {
+     "line_no": 270,
+     "sku": "BDP-0926",
+     "vendor_sku": "PF-R378",
+     "description": "Loyalty card, plastic, region Midlands",
+     "quantity": "640",
+     "unit": "ea",
+     "unit_price": "0.29"
+    },
+    {
+     "line_no": 280,
+     "sku": "BDP-0927",
+     "vendor_sku": "PF-R381",
+     "description": "Loyalty card, plastic, region South East",
+     "quantity": "200",
+     "unit": "ea",
+     "unit_price": "0.29"
+    },
+    {
+     "line_no": 290,
+     "sku": "BDP-0928",
+     "vendor_sku": "PF-R384",
+     "description": "Loyalty card, plastic, region South West",
+     "quantity": "760",
+     "unit": "ea",
+     "unit_price": "0.29"
+    },
+    {
+     "line_no": 300,
+     "sku": "BDP-0929",
+     "vendor_sku": "PF-R387",
+     "description": "Loyalty card, plastic, region Wales",
+     "quantity": "880",
+     "unit": "ea",
+     "unit_price": "0.29"
+    },
+    {
+     "line_no": 310,
+     "sku": "BDP-0930",
+     "vendor_sku": "PF-R390",
+     "description": "Shelf talker, all regions",
+     "quantity": "560",
+     "unit": "ea",
+     "unit_price": "0.51"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0029",
+   "vendor_id": "BV-3101",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-09-22",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDC-0300",
+     "vendor_sku": "APA-M01",
+     "description": "Office move: inventory of equipment",
+     "quantity": "3",
+     "unit": "day",
+     "unit_price": "760"
+    },
+    {
+     "line_no": 20,
+     "sku": "BDC-0301",
+     "vendor_sku": "APA-M02",
+     "description": "Office move: seating plan",
+     "quantity": "2",
+     "unit": "day",
+     "unit_price": "760"
+    },
+    {
+     "line_no": 30,
+     "sku": "BDC-0302",
+     "vendor_sku": "APA-M03",
+     "description": "Server migration: risk workshop",
+     "quantity": "1",
+     "unit": "day",
+     "unit_price": "960"
+    },
+    {
+     "line_no": 40,
+     "sku": "BDC-0303",
+     "vendor_sku": "APA-M04",
+     "description": "Server migration: runbook",
+     "quantity": "4",
+     "unit": "day",
+     "unit_price": "760"
+    },
+    {
+     "line_no": 50,
+     "sku": "BDC-0304",
+     "vendor_sku": "APA-M05",
+     "description": "Server migration: rehearsal",
+     "quantity": "2",
+     "unit": "day",
+     "unit_price": "760"
+    },
+    {
+     "line_no": 60,
+     "sku": "BDC-0305",
+     "vendor_sku": "APA-M06",
+     "description": "Server migration: weekend cutover support",
+     "quantity": "14",
+     "unit": "hour",
+     "unit_price": "110"
+    },
+    {
+     "line_no": 70,
+     "sku": "BDC-0306",
+     "vendor_sku": "APA-M07",
+     "description": "Network design review",
+     "quantity": "2",
+     "unit": "day",
+     "unit_price": "960"
+    },
+    {
+     "line_no": 80,
+     "sku": "BDC-0307",
+     "vendor_sku": "APA-M08",
+     "description": "Network cabling: tender documents",
+     "quantity": "3",
+     "unit": "day",
+     "unit_price": "760"
+    },
+    {
+     "line_no": 90,
+     "sku": "BDC-0308",
+     "vendor_sku": "APA-M09",
+     "description": "Network cabling: bid comparison",
+     "quantity": "2",
+     "unit": "day",
+     "unit_price": "520"
+    },
+    {
+     "line_no": 100,
+     "sku": "BDC-0309",
+     "vendor_sku": "APA-M10",
+     "description": "Meeting rooms: requirements",
+     "quantity": "3",
+     "unit": "day",
+     "unit_price": "520"
+    },
+    {
+     "line_no": 110,
+     "sku": "BDC-0310",
+     "vendor_sku": "APA-M11",
+     "description": "Meeting rooms: acceptance test",
+     "quantity": "11",
+     "unit": "hour",
+     "unit_price": "65"
+    },
+    {
+     "line_no": 120,
+     "sku": "BDC-0311",
+     "vendor_sku": "APA-M12",
+     "description": "Printer concept",
+     "quantity": "2",
+     "unit": "day",
+     "unit_price": "520"
+    },
+    {
+     "line_no": 130,
+     "sku": "BDC-0312",
+     "vendor_sku": "APA-M13",
+     "description": "Access control concept",
+     "quantity": "2",
+     "unit": "day",
+     "unit_price": "760"
+    },
+    {
+     "line_no": 140,
+     "sku": "BDC-0313",
+     "vendor_sku": "APA-M14",
+     "description": "Backup concept",
+     "quantity": "3",
+     "unit": "day",
+     "unit_price": "760"
+    },
+    {
+     "line_no": 150,
+     "sku": "BDC-0314",
+     "vendor_sku": "APA-M15",
+     "description": "Backup restore test, supervision",
+     "quantity": "9",
+     "unit": "hour",
+     "unit_price": "95"
+    },
+    {
+     "line_no": 160,
+     "sku": "BDC-0315",
+     "vendor_sku": "APA-M16",
+     "description": "Test host, new, 1U rack mount, 32 cores, 128 GB RAM, with rails",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "3150"
+    },
+    {
+     "line_no": 170,
+     "sku": "BDC-0316",
+     "vendor_sku": "APA-M17",
+     "description": "Telephone number porting, coordination",
+     "quantity": "17",
+     "unit": "hour",
+     "unit_price": "65"
+    },
+    {
+     "line_no": 180,
+     "sku": "BDC-0317",
+     "vendor_sku": "APA-M18",
+     "description": "Supplier meetings",
+     "quantity": "12",
+     "unit": "hour",
+     "unit_price": "95"
+    },
+    {
+     "line_no": 190,
+     "sku": "BDC-0318",
+     "vendor_sku": "APA-M19",
+     "description": "Data protection check",
+     "quantity": "1",
+     "unit": "day",
+     "unit_price": "960"
+    },
+    {
+     "line_no": 200,
+     "sku": "BDC-0319",
+     "vendor_sku": "APA-M20",
+     "description": "Budget tracking",
+     "quantity": "4",
+     "unit": "day",
+     "unit_price": "520"
+    },
+    {
+     "line_no": 210,
+     "sku": "BDC-0320",
+     "vendor_sku": "APA-M21",
+     "description": "Staff information evening",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "480"
+    },
+    {
+     "line_no": 220,
+     "sku": "BDC-0321",
+     "vendor_sku": "APA-M22",
+     "description": "Move weekend, floor managers",
+     "quantity": "36",
+     "unit": "hour",
+     "unit_price": "65"
+    },
+    {
+     "line_no": 230,
+     "sku": "BDC-0322",
+     "vendor_sku": "APA-M23",
+     "description": "Defects list and follow-up",
+     "quantity": "3",
+     "unit": "day",
+     "unit_price": "520"
+    },
+    {
+     "line_no": 240,
+     "sku": "BDC-0323",
+     "vendor_sku": "APA-M24",
+     "description": "Handover file",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "890"
+    },
+    {
+     "line_no": 250,
+     "sku": "BDC-0324",
+     "vendor_sku": "APA-M25",
+     "description": "Lessons learned session",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "640"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0030",
+   "vendor_id": "BV-3105",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDP-1000",
+     "vendor_sku": "PF-S401",
+     "description": "Door sign 15 x 15 cm, ground floor",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "11.4"
+    },
+    {
+     "line_no": 20,
+     "sku": "BDP-1001",
+     "vendor_sku": "PF-S402",
+     "description": "Room number, brushed steel, ground floor",
+     "quantity": "9",
+     "unit": "ea",
+     "unit_price": "8.75"
+    },
+    {
+     "line_no": 30,
+     "sku": "BDP-1002",
+     "vendor_sku": "PF-S403",
+     "description": "Fire exit sign, luminous, ground floor",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "14.2"
+    },
+    {
+     "line_no": 40,
+     "sku": "BDP-1003",
+     "vendor_sku": "PF-S404",
+     "description": "Floor plan in frame A3, ground floor",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "38.6"
+    },
+    {
+     "line_no": 50,
+     "sku": "BDP-1004",
+     "vendor_sku": "PF-S405",
+     "description": "Glass film, strip 2 m, ground floor",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "19.9"
+    },
+    {
+     "line_no": 60,
+     "sku": "BDP-1005",
+     "vendor_sku": "PF-S406",
+     "description": "Directory board, ground floor",
+     "quantity": "11",
+     "unit": "ea",
+     "unit_price": "146"
+    },
+    {
+     "line_no": 70,
+     "sku": "BDP-1006",
+     "vendor_sku": "PF-S407",
+     "description": "Toilet sign, pair, ground floor",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "17.3"
+    },
+    {
+     "line_no": 80,
+     "sku": "BDP-1007",
+     "vendor_sku": "PF-S408",
+     "description": "Lift sign, ground floor",
+     "quantity": "7",
+     "unit": "ea",
+     "unit_price": "22.85"
+    },
+    {
+     "line_no": 90,
+     "sku": "BDP-1008",
+     "vendor_sku": "PF-S409",
+     "description": "Recycling label set, ground floor",
+     "quantity": "7",
+     "unit": "ea",
+     "unit_price": "6.15"
+    },
+    {
+     "line_no": 100,
+     "sku": "BDP-1009",
+     "vendor_sku": "PF-S410",
+     "description": "Meeting room slider free/busy, ground floor",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "24.5"
+    },
+    {
+     "line_no": 110,
+     "sku": "BDP-1010",
+     "vendor_sku": "PF-S411",
+     "description": "Kitchen notice, laminated, ground floor",
+     "quantity": "11",
+     "unit": "ea",
+     "unit_price": "5.35"
+    },
+    {
+     "line_no": 120,
+     "sku": "BDP-1011",
+     "vendor_sku": "PF-S412",
+     "description": "Hanging sign, double sided, ground floor",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "57.25"
+    },
+    {
+     "line_no": 130,
+     "sku": "BDP-1012",
+     "vendor_sku": "PF-S413",
+     "description": "Door sign 15 x 15 cm, first floor",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "11.4"
+    },
+    {
+     "line_no": 140,
+     "sku": "BDP-1013",
+     "vendor_sku": "PF-S414",
+     "description": "Room number, brushed steel, first floor",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "8.75"
+    },
+    {
+     "line_no": 150,
+     "sku": "BDP-1014",
+     "vendor_sku": "PF-S415",
+     "description": "Fire exit sign, luminous, first floor",
+     "quantity": "9",
+     "unit": "ea",
+     "unit_price": "14.2"
+    },
+    {
+     "line_no": 160,
+     "sku": "BDP-1015",
+     "vendor_sku": "PF-S416",
+     "description": "Floor plan in frame A3, first floor",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "38.6"
+    },
+    {
+     "line_no": 170,
+     "sku": "BDP-1016",
+     "vendor_sku": "PF-S417",
+     "description": "Glass film, strip 2 m, first floor",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "19.9"
+    },
+    {
+     "line_no": 180,
+     "sku": "BDP-1017",
+     "vendor_sku": "PF-S418",
+     "description": "Directory board, first floor",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "146"
+    },
+    {
+     "line_no": 190,
+     "sku": "BDP-1018",
+     "vendor_sku": "PF-S419",
+     "description": "Toilet sign, pair, first floor",
+     "quantity": "11",
+     "unit": "ea",
+     "unit_price": "17.3"
+    },
+    {
+     "line_no": 200,
+     "sku": "BDP-1019",
+     "vendor_sku": "PF-S420",
+     "description": "Lift sign, first floor",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "22.85"
+    },
+    {
+     "line_no": 210,
+     "sku": "BDP-1020",
+     "vendor_sku": "PF-S421",
+     "description": "Recycling label set, first floor",
+     "quantity": "7",
+     "unit": "ea",
+     "unit_price": "6.15"
+    },
+    {
+     "line_no": 220,
+     "sku": "BDP-1021",
+     "vendor_sku": "PF-S422",
+     "description": "Meeting room slider free/busy, first floor",
+     "quantity": "7",
+     "unit": "ea",
+     "unit_price": "24.5"
+    },
+    {
+     "line_no": 230,
+     "sku": "BDP-1022",
+     "vendor_sku": "PF-S423",
+     "description": "Kitchen notice, laminated, first floor",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "5.35"
+    },
+    {
+     "line_no": 240,
+     "sku": "BDP-1023",
+     "vendor_sku": "PF-S424",
+     "description": "Hanging sign, double sided, first floor",
+     "quantity": "11",
+     "unit": "ea",
+     "unit_price": "57.25"
+    },
+    {
+     "line_no": 250,
+     "sku": "BDP-1024",
+     "vendor_sku": "PF-S425",
+     "description": "Door sign 15 x 15 cm, second floor",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "11.4"
+    },
+    {
+     "line_no": 260,
+     "sku": "BDP-1025",
+     "vendor_sku": "PF-S426",
+     "description": "Room number, brushed steel, second floor",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "8.75"
+    },
+    {
+     "line_no": 270,
+     "sku": "BDP-1026",
+     "vendor_sku": "PF-S427",
+     "description": "Fire exit sign, luminous, second floor",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "14.2"
+    },
+    {
+     "line_no": 280,
+     "sku": "BDP-1027",
+     "vendor_sku": "PF-S428",
+     "description": "Floor plan in frame A3, second floor",
+     "quantity": "9",
+     "unit": "ea",
+     "unit_price": "38.6"
+    },
+    {
+     "line_no": 290,
+     "sku": "BDP-1028",
+     "vendor_sku": "PF-S429",
+     "description": "Glass film, strip 2 m, second floor",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "19.9"
+    },
+    {
+     "line_no": 300,
+     "sku": "BDP-1029",
+     "vendor_sku": "PF-S430",
+     "description": "Directory board, second floor",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "146"
+    },
+    {
+     "line_no": 310,
+     "sku": "BDP-1030",
+     "vendor_sku": "PF-S431",
+     "description": "Toilet sign, pair, second floor",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "17.3"
+    },
+    {
+     "line_no": 320,
+     "sku": "BDP-1031",
+     "vendor_sku": "PF-S432",
+     "description": "Lift sign, second floor",
+     "quantity": "11",
+     "unit": "ea",
+     "unit_price": "22.85"
+    },
+    {
+     "line_no": 330,
+     "sku": "BDP-1032",
+     "vendor_sku": "PF-S433",
+     "description": "Recycling label set, second floor",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "6.15"
+    },
+    {
+     "line_no": 340,
+     "sku": "BDP-1033",
+     "vendor_sku": "PF-S434",
+     "description": "Meeting room slider free/busy, second floor",
+     "quantity": "7",
+     "unit": "ea",
+     "unit_price": "24.5"
+    },
+    {
+     "line_no": 350,
+     "sku": "BDP-1034",
+     "vendor_sku": "PF-S435",
+     "description": "Kitchen notice, laminated, second floor",
+     "quantity": "7",
+     "unit": "ea",
+     "unit_price": "5.35"
+    },
+    {
+     "line_no": 360,
+     "sku": "BDP-1035",
+     "vendor_sku": "PF-S436",
+     "description": "Hanging sign, double sided, second floor",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "57.25"
+    },
+    {
+     "line_no": 370,
+     "sku": "BDP-1036",
+     "vendor_sku": "PF-S437",
+     "description": "Door sign 15 x 15 cm, third floor",
+     "quantity": "11",
+     "unit": "ea",
+     "unit_price": "11.4"
+    },
+    {
+     "line_no": 380,
+     "sku": "BDP-1037",
+     "vendor_sku": "PF-S438",
+     "description": "Room number, brushed steel, third floor",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "8.75"
+    },
+    {
+     "line_no": 390,
+     "sku": "BDP-1038",
+     "vendor_sku": "PF-S439",
+     "description": "Fire exit sign, luminous, third floor",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "14.2"
+    },
+    {
+     "line_no": 400,
+     "sku": "BDP-1039",
+     "vendor_sku": "PF-S440",
+     "description": "Floor plan in frame A3, third floor",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "38.6"
+    },
+    {
+     "line_no": 410,
+     "sku": "BDP-1040",
+     "vendor_sku": "PF-S441",
+     "description": "Glass film, strip 2 m, third floor",
+     "quantity": "9",
+     "unit": "ea",
+     "unit_price": "19.9"
+    },
+    {
+     "line_no": 420,
+     "sku": "BDP-1041",
+     "vendor_sku": "PF-S442",
+     "description": "Directory board, third floor",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "146"
+    },
+    {
+     "line_no": 430,
+     "sku": "BDP-1042",
+     "vendor_sku": "PF-S443",
+     "description": "Toilet sign, pair, third floor",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "17.3"
+    },
+    {
+     "line_no": 440,
+     "sku": "BDP-1043",
+     "vendor_sku": "PF-S444",
+     "description": "Lift sign, third floor",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "22.85"
+    },
+    {
+     "line_no": 450,
+     "sku": "BDP-1044",
+     "vendor_sku": "PF-S445",
+     "description": "Recycling label set, third floor",
+     "quantity": "11",
+     "unit": "ea",
+     "unit_price": "6.15"
+    },
+    {
+     "line_no": 460,
+     "sku": "BDP-1045",
+     "vendor_sku": "PF-S446",
+     "description": "Meeting room slider free/busy, third floor",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "24.5"
+    },
+    {
+     "line_no": 470,
+     "sku": "BDP-1046",
+     "vendor_sku": "PF-S447",
+     "description": "Kitchen notice, laminated, third floor",
+     "quantity": "7",
+     "unit": "ea",
+     "unit_price": "5.35"
+    },
+    {
+     "line_no": 480,
+     "sku": "BDP-1047",
+     "vendor_sku": "PF-S448",
+     "description": "Hanging sign, double sided, third floor",
+     "quantity": "7",
+     "unit": "ea",
+     "unit_price": "57.25"
+    },
+    {
+     "line_no": 490,
+     "sku": "BDP-1048",
+     "vendor_sku": "PF-S449",
+     "description": "Door sign 15 x 15 cm, fourth floor",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "11.4"
+    },
+    {
+     "line_no": 500,
+     "sku": "BDP-1049",
+     "vendor_sku": "PF-S450",
+     "description": "Room number, brushed steel, fourth floor",
+     "quantity": "11",
+     "unit": "ea",
+     "unit_price": "8.75"
+    },
+    {
+     "line_no": 510,
+     "sku": "BDP-1050",
+     "vendor_sku": "PF-S451",
+     "description": "Fire exit sign, luminous, fourth floor",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "14.2"
+    },
+    {
+     "line_no": 520,
+     "sku": "BDP-1051",
+     "vendor_sku": "PF-S452",
+     "description": "Floor plan in frame A3, fourth floor",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "38.6"
+    },
+    {
+     "line_no": 530,
+     "sku": "BDP-1052",
+     "vendor_sku": "PF-S453",
+     "description": "Glass film, strip 2 m, fourth floor",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "19.9"
+    },
+    {
+     "line_no": 540,
+     "sku": "BDP-1053",
+     "vendor_sku": "PF-S454",
+     "description": "Directory board, fourth floor",
+     "quantity": "9",
+     "unit": "ea",
+     "unit_price": "146"
+    },
+    {
+     "line_no": 550,
+     "sku": "BDP-1054",
+     "vendor_sku": "PF-S455",
+     "description": "Toilet sign, pair, fourth floor",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "17.3"
+    },
+    {
+     "line_no": 560,
+     "sku": "BDP-1055",
+     "vendor_sku": "PF-S456",
+     "description": "Lift sign, fourth floor",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "22.85"
+    },
+    {
+     "line_no": 570,
+     "sku": "BDP-1056",
+     "vendor_sku": "PF-S457",
+     "description": "Recycling label set, fourth floor",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "6.15"
+    },
+    {
+     "line_no": 580,
+     "sku": "BDP-1057",
+     "vendor_sku": "PF-S458",
+     "description": "Meeting room slider free/busy, fourth floor",
+     "quantity": "11",
+     "unit": "ea",
+     "unit_price": "24.5"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0031",
+   "vendor_id": "BV-3107",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "BDS-0002",
+     "vendor_sku": "MC4114",
+     "description": "Copier paper A3 80 gsm, white",
+     "quantity": "3",
+     "unit": "ream",
+     "unit_price": "8.2"
+    },
+    {
+     "line_no": 20,
+     "sku": "BDS-0004",
+     "vendor_sku": "MC4128",
+     "description": "Lever arch file A4 75 mm, black",
+     "quantity": "19",
+     "unit": "ea",
+     "unit_price": "2.6"
+    },
+    {
+     "line_no": 30,
+     "sku": "BDS-0006",
+     "vendor_sku": "MC4142",
+     "description": "Lever arch file A4 50 mm, black",
+     "quantity": "17",
+     "unit": "ea",
+     "unit_price": "2.45"
+    },
+    {
+     "line_no": 40,
+     "sku": "BDS-0007",
+     "vendor_sku": "MC4149",
+     "description": "Suspension file foolscap, green",
+     "quantity": "25",
+     "unit": "box",
+     "unit_price": "14.8"
+    },
+    {
+     "line_no": 50,
+     "sku": "BDS-0008",
+     "vendor_sku": "MC4156",
+     "description": "Subject dividers 10-part",
+     "quantity": "15",
+     "unit": "set",
+     "unit_price": "1.15"
+    },
+    {
+     "line_no": 60,
+     "sku": "BDS-0009",
+     "vendor_sku": "MC4163",
+     "description": "Punched pockets A4, 50 micron",
+     "quantity": "15",
+     "unit": "box",
+     "unit_price": "4.35"
+    },
+    {
+     "line_no": 70,
+     "sku": "BDS-0013",
+     "vendor_sku": "MC4191",
+     "description": "Ballpoint pen medium, blue",
+     "quantity": "25",
+     "unit": "box",
+     "unit_price": "5.9"
+    },
+    {
+     "line_no": 80,
+     "sku": "BDS-0014",
+     "vendor_sku": "MC4198",
+     "description": "Ballpoint pen medium, black",
+     "quantity": "17",
+     "unit": "box",
+     "unit_price": "5.9"
+    },
+    {
+     "line_no": 90,
+     "sku": "BDS-0017",
+     "vendor_sku": "MC4219",
+     "description": "Highlighter, pink",
+     "quantity": "19",
+     "unit": "ea",
+     "unit_price": "0.62"
+    },
+    {
+     "line_no": 100,
+     "sku": "BDS-0018",
+     "vendor_sku": "MC4226",
+     "description": "Whiteboard marker bullet tip, assorted",
+     "quantity": "3",
+     "unit": "set",
+     "unit_price": "4.7"
+    },
+    {
+     "line_no": 110,
+     "sku": "BDS-0019",
+     "vendor_sku": "MC4233",
+     "description": "Whiteboard cleaning spray 250 ml",
+     "quantity": "25",
+     "unit": "ea",
+     "unit_price": "3.1"
+    },
+    {
+     "line_no": 120,
+     "sku": "BDS-0020",
+     "vendor_sku": "MC4240",
+     "description": "Correction tape 5 mm x 8 m",
+     "quantity": "29",
+     "unit": "ea",
+     "unit_price": "3.45"
+    },
+    {
+     "line_no": 130,
+     "sku": "BDS-0021",
+     "vendor_sku": "MC4247",
+     "description": "Adhesive notes 76 x 76 mm",
+     "quantity": "15",
+     "unit": "pack",
+     "unit_price": "4.95"
+    },
+    {
+     "line_no": 140,
+     "sku": "BDS-0022",
+     "vendor_sku": "MC4254",
+     "description": "Adhesive notes 38 x 51 mm",
+     "quantity": "11",
+     "unit": "pack",
+     "unit_price": "3.8"
+    },
+    {
+     "line_no": 150,
+     "sku": "BDS-0023",
+     "vendor_sku": "MC4261",
+     "description": "Clear tape 19 mm x 33 m",
+     "quantity": "17",
+     "unit": "roll",
+     "unit_price": "0.74"
+    },
+    {
+     "line_no": 160,
+     "sku": "BDS-0025",
+     "vendor_sku": "MC4275",
+     "description": "Desk tape dispenser",
+     "quantity": "5",
+     "unit": "ea",
+     "unit_price": "4.25"
+    },
+    {
+     "line_no": 170,
+     "sku": "BDS-0027",
+     "vendor_sku": "MC4289",
+     "description": "Staples 26/6, 5000",
+     "quantity": "3",
+     "unit": "box",
+     "unit_price": "1.05"
+    },
+    {
+     "line_no": 180,
+     "sku": "BDS-0028",
+     "vendor_sku": "MC4296",
+     "description": "Paper clips 32 mm, 1000",
+     "quantity": "11",
+     "unit": "box",
+     "unit_price": "2.2"
+    },
+    {
+     "line_no": 190,
+     "sku": "BDS-0029",
+     "vendor_sku": "MC4303",
+     "description": "Fold-back clips 25 mm",
+     "quantity": "29",
+     "unit": "box",
+     "unit_price": "1.95"
+    },
+    {
+     "line_no": 200,
+     "sku": "BDS-0030",
+     "vendor_sku": "MC4310",
+     "description": "Scissors 210 mm",
+     "quantity": "29",
+     "unit": "ea",
+     "unit_price": "2.85"
+    },
+    {
+     "line_no": 210,
+     "sku": "BDS-0031",
+     "vendor_sku": "MC4317",
+     "description": "Steel ruler 300 mm",
+     "quantity": "11",
+     "unit": "ea",
+     "unit_price": "1.7"
+    },
+    {
+     "line_no": 220,
+     "sku": "BDS-0034",
+     "vendor_sku": "MC4338",
+     "description": "Desk pad planner A2, 2027",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "6.4"
+    },
+    {
+     "line_no": 230,
+     "sku": "BDS-0035",
+     "vendor_sku": "MC4345",
+     "description": "Wall calendar 2027",
+     "quantity": "5",
+     "unit": "ea",
+     "unit_price": "5.15"
+    },
+    {
+     "line_no": 240,
+     "sku": "BDS-0038",
+     "vendor_sku": "MC4366",
+     "description": "Paper towels Z-fold, 3000",
+     "quantity": "17",
+     "unit": "case",
+     "unit_price": "16.9"
+    },
+    {
+     "line_no": 250,
+     "sku": "BDS-0039",
+     "vendor_sku": "MC4373",
+     "description": "Toilet tissue 2-ply, 36 rolls",
+     "quantity": "11",
+     "unit": "case",
+     "unit_price": "13.75"
+    },
+    {
+     "line_no": 260,
+     "sku": "BDS-0040",
+     "vendor_sku": "MC4380",
+     "description": "Washing-up liquid 1 litre",
+     "quantity": "15",
+     "unit": "ea",
+     "unit_price": "1.85"
+    },
+    {
+     "line_no": 270,
+     "sku": "BDS-0041",
+     "vendor_sku": "MC4387",
+     "description": "Dishwasher tablets, 100",
+     "quantity": "29",
+     "unit": "box",
+     "unit_price": "11.2"
+    },
+    {
+     "line_no": 280,
+     "sku": "BDS-0042",
+     "vendor_sku": "MC4394",
+     "description": "Bin liners 80 litres",
+     "quantity": "25",
+     "unit": "roll",
+     "unit_price": "3.65"
+    },
+    {
+     "line_no": 290,
+     "sku": "BDS-0043",
+     "vendor_sku": "MC4401",
+     "description": "Surface wipes, 200",
+     "quantity": "3",
+     "unit": "tub",
+     "unit_price": "5.45"
+    },
+    {
+     "line_no": 300,
+     "sku": "BDS-0044",
+     "vendor_sku": "MC4408",
+     "description": "First aid refill, 20 persons",
+     "quantity": "19",
+     "unit": "ea",
+     "unit_price": "12.6"
+    },
+    {
+     "line_no": 310,
+     "sku": "BDS-0045",
+     "vendor_sku": "MC4415",
+     "description": "Nitrile gloves size M, 100",
+     "quantity": "17",
+     "unit": "box",
+     "unit_price": "6.85"
+    },
+    {
+     "line_no": 320,
+     "sku": "BDS-0047",
+     "vendor_sku": "MC4429",
+     "description": "Tea bags, 440",
+     "quantity": "25",
+     "unit": "box",
+     "unit_price": "9.3"
+    },
+    {
+     "line_no": 330,
+     "sku": "BDS-0048",
+     "vendor_sku": "MC4436",
+     "description": "Long-life milk 1 litre",
+     "quantity": "15",
+     "unit": "ea",
+     "unit_price": "1.12"
+    },
+    {
+     "line_no": 340,
+     "sku": "BDS-0049",
+     "vendor_sku": "MC4443",
+     "description": "Granulated sugar 1 kg",
+     "quantity": "15",
+     "unit": "bag",
+     "unit_price": "1.28"
+    },
+    {
+     "line_no": 350,
+     "sku": "BDS-0050",
+     "vendor_sku": "MC4450",
+     "description": "Oat biscuits 300 g",
+     "quantity": "25",
+     "unit": "ea",
+     "unit_price": "1.65"
+    },
+    {
+     "line_no": 360,
+     "sku": "BDS-0051",
+     "vendor_sku": "MC4457",
+     "description": "Style guide for business writing (book)",
+     "quantity": "17",
+     "unit": "ea",
+     "unit_price": "14.5"
+    },
+    {
+     "line_no": 370,
+     "sku": "BDS-0052",
+     "vendor_sku": "MC4464",
+     "description": "UK road atlas 2027 (book)",
+     "quantity": "19",
+     "unit": "ea",
+     "unit_price": "12.25"
+    },
+    {
+     "line_no": 380,
+     "sku": "BDS-0053",
+     "vendor_sku": "MC4471",
+     "description": "Still water 500 ml, 24",
+     "quantity": "3",
+     "unit": "case",
+     "unit_price": "4.8"
+    }
+   ]
+  }
+ ],
+ "earlier_invoices": [
+  {
+   "vendor_id": "BV-3101",
+   "invoice_number": "APA/26/0868",
+   "invoice_date": "2026-10-30",
+   "gross_total": "2880",
+   "currency": "GBP",
+   "po_number": "BD-0004",
+   "po_line": 10,
+   "quantity": "1"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5512",
+   "invoice_date": "2026-11-12",
+   "gross_total": "1958.4",
+   "currency": "GBP",
+   "po_number": "BD-0010",
+   "po_line": 10,
+   "quantity": "1200"
+  },
+  {
+   "vendor_id": "BV-3101",
+   "invoice_number": "APA/26/0802",
+   "invoice_date": "2026-09-30",
+   "gross_total": "7296",
+   "currency": "GBP",
+   "po_number": "BD-0012",
+   "po_line": 10,
+   "quantity": "64"
+  },
+  {
+   "vendor_id": "BV-3101",
+   "invoice_number": "APA/26/0869",
+   "invoice_date": "2026-10-30",
+   "gross_total": "5472",
+   "currency": "GBP",
+   "po_number": "BD-0012",
+   "po_line": 10,
+   "quantity": "48"
+  },
+  {
+   "vendor_id": "BV-3106",
+   "invoice_number": "SL-88214",
+   "invoice_date": "2026-11-04",
+   "gross_total": "3820.5",
+   "currency": "GBP",
+   "po_number": "",
+   "po_line": "",
+   "quantity": ""
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5470",
+   "invoice_date": "2026-10-23",
+   "gross_total": "2808",
+   "currency": "GBP",
+   "po_number": "BD-0018",
+   "po_line": 10,
+   "quantity": "6"
+  },
+  {
+   "vendor_id": "BV-3101",
+   "invoice_number": "APA/26/0871",
+   "invoice_date": "2026-10-30",
+   "gross_total": "9696",
+   "currency": "GBP",
+   "po_number": "BD-0023",
+   "po_line": 10,
+   "quantity": "2"
+  },
+  {
+   "vendor_id": "BV-3101",
+   "invoice_number": "APA/26/0871",
+   "invoice_date": "2026-10-30",
+   "gross_total": "9696",
+   "currency": "GBP",
+   "po_number": "BD-0023",
+   "po_line": 20,
+   "quantity": "4"
+  },
+  {
+   "vendor_id": "BV-3101",
+   "invoice_number": "APA/26/0871",
+   "invoice_date": "2026-10-30",
+   "gross_total": "9696",
+   "currency": "GBP",
+   "po_number": "BD-0023",
+   "po_line": 30,
+   "quantity": "6"
+  },
+  {
+   "vendor_id": "BV-3107",
+   "invoice_number": "MC 26/4290",
+   "invoice_date": "2026-10-27",
+   "gross_total": "704.22",
+   "currency": "GBP",
+   "po_number": "BD-0024",
+   "po_line": 10,
+   "quantity": "4"
+  },
+  {
+   "vendor_id": "BV-3107",
+   "invoice_number": "MC 26/4290",
+   "invoice_date": "2026-10-27",
+   "gross_total": "704.22",
+   "currency": "GBP",
+   "po_number": "BD-0024",
+   "po_line": 40,
+   "quantity": "10"
+  },
+  {
+   "vendor_id": "BV-3107",
+   "invoice_number": "MC 26/4290",
+   "invoice_date": "2026-10-27",
+   "gross_total": "704.22",
+   "currency": "GBP",
+   "po_number": "BD-0024",
+   "po_line": 70,
+   "quantity": "16"
+  },
+  {
+   "vendor_id": "BV-3107",
+   "invoice_number": "MC 26/4290",
+   "invoice_date": "2026-10-27",
+   "gross_total": "704.22",
+   "currency": "GBP",
+   "po_number": "BD-0024",
+   "po_line": 100,
+   "quantity": "800"
+  },
+  {
+   "vendor_id": "BV-3107",
+   "invoice_number": "MC 26/4290",
+   "invoice_date": "2026-10-27",
+   "gross_total": "704.22",
+   "currency": "GBP",
+   "po_number": "BD-0024",
+   "po_line": 130,
+   "quantity": "10"
+  },
+  {
+   "vendor_id": "BV-3107",
+   "invoice_number": "MC 26/4290",
+   "invoice_date": "2026-10-27",
+   "gross_total": "704.22",
+   "currency": "GBP",
+   "po_number": "BD-0024",
+   "po_line": 160,
+   "quantity": "16"
+  },
+  {
+   "vendor_id": "BV-3107",
+   "invoice_number": "MC 26/4290",
+   "invoice_date": "2026-10-27",
+   "gross_total": "704.22",
+   "currency": "GBP",
+   "po_number": "BD-0024",
+   "po_line": 190,
+   "quantity": "4"
+  },
+  {
+   "vendor_id": "BV-3107",
+   "invoice_number": "MC 26/4290",
+   "invoice_date": "2026-10-27",
+   "gross_total": "704.22",
+   "currency": "GBP",
+   "po_number": "BD-0024",
+   "po_line": 220,
+   "quantity": "10"
+  },
+  {
+   "vendor_id": "BV-3107",
+   "invoice_number": "MC 26/4290",
+   "invoice_date": "2026-10-27",
+   "gross_total": "704.22",
+   "currency": "GBP",
+   "po_number": "BD-0024",
+   "po_line": 250,
+   "quantity": "16"
+  },
+  {
+   "vendor_id": "BV-3107",
+   "invoice_number": "MC 26/4290",
+   "invoice_date": "2026-10-27",
+   "gross_total": "704.22",
+   "currency": "GBP",
+   "po_number": "BD-0024",
+   "po_line": 280,
+   "quantity": "4"
+  },
+  {
+   "vendor_id": "BV-3107",
+   "invoice_number": "MC 26/4290",
+   "invoice_date": "2026-10-27",
+   "gross_total": "704.22",
+   "currency": "GBP",
+   "po_number": "BD-0024",
+   "po_line": 310,
+   "quantity": "10"
+  },
+  {
+   "vendor_id": "BV-3107",
+   "invoice_number": "MC 26/4290",
+   "invoice_date": "2026-10-27",
+   "gross_total": "704.22",
+   "currency": "GBP",
+   "po_number": "BD-0024",
+   "po_line": 340,
+   "quantity": "16"
+  },
+  {
+   "vendor_id": "BV-3107",
+   "invoice_number": "MC 26/4290",
+   "invoice_date": "2026-10-27",
+   "gross_total": "704.22",
+   "currency": "GBP",
+   "po_number": "BD-0024",
+   "po_line": 370,
+   "quantity": "4"
+  },
+  {
+   "vendor_id": "BV-3107",
+   "invoice_number": "MC 26/4290",
+   "invoice_date": "2026-10-27",
+   "gross_total": "704.22",
+   "currency": "GBP",
+   "po_number": "BD-0024",
+   "po_line": 400,
+   "quantity": "10"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 10,
+   "quantity": "80"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 20,
+   "quantity": "160"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 30,
+   "quantity": "352"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 40,
+   "quantity": "80"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 50,
+   "quantity": "208"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 60,
+   "quantity": "160"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 70,
+   "quantity": "224"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 80,
+   "quantity": "112"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 90,
+   "quantity": "112"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 100,
+   "quantity": "224"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 110,
+   "quantity": "160"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 120,
+   "quantity": "208"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 130,
+   "quantity": "80"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 140,
+   "quantity": "320"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 150,
+   "quantity": "160"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 160,
+   "quantity": "80"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 170,
+   "quantity": "112"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 180,
+   "quantity": "256"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 190,
+   "quantity": "224"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 200,
+   "quantity": "304"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 210,
+   "quantity": "208"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 220,
+   "quantity": "224"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 230,
+   "quantity": "352"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 240,
+   "quantity": "304"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 250,
+   "quantity": "80"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 260,
+   "quantity": "256"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 270,
+   "quantity": "256"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 280,
+   "quantity": "80"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 290,
+   "quantity": "304"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 300,
+   "quantity": "352"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5431",
+   "invoice_date": "2026-10-02",
+   "gross_total": "7116.1",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 310,
+   "quantity": "224"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5498",
+   "invoice_date": "2026-11-03",
+   "gross_total": "2225.04",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 20,
+   "quantity": "100"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5498",
+   "invoice_date": "2026-11-03",
+   "gross_total": "2225.04",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 40,
+   "quantity": "50"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5498",
+   "invoice_date": "2026-11-03",
+   "gross_total": "2225.04",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 60,
+   "quantity": "100"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5498",
+   "invoice_date": "2026-11-03",
+   "gross_total": "2225.04",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 80,
+   "quantity": "70"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5498",
+   "invoice_date": "2026-11-03",
+   "gross_total": "2225.04",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 100,
+   "quantity": "140"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5498",
+   "invoice_date": "2026-11-03",
+   "gross_total": "2225.04",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 120,
+   "quantity": "130"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5498",
+   "invoice_date": "2026-11-03",
+   "gross_total": "2225.04",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 140,
+   "quantity": "200"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5498",
+   "invoice_date": "2026-11-03",
+   "gross_total": "2225.04",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 160,
+   "quantity": "50"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5498",
+   "invoice_date": "2026-11-03",
+   "gross_total": "2225.04",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 180,
+   "quantity": "160"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5498",
+   "invoice_date": "2026-11-03",
+   "gross_total": "2225.04",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 200,
+   "quantity": "190"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5498",
+   "invoice_date": "2026-11-03",
+   "gross_total": "2225.04",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 220,
+   "quantity": "140"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5498",
+   "invoice_date": "2026-11-03",
+   "gross_total": "2225.04",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 240,
+   "quantity": "190"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5498",
+   "invoice_date": "2026-11-03",
+   "gross_total": "2225.04",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 260,
+   "quantity": "160"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5498",
+   "invoice_date": "2026-11-03",
+   "gross_total": "2225.04",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 280,
+   "quantity": "50"
+  },
+  {
+   "vendor_id": "BV-3105",
+   "invoice_number": "PF-5498",
+   "invoice_date": "2026-11-03",
+   "gross_total": "2225.04",
+   "currency": "GBP",
+   "po_number": "BD-0028",
+   "po_line": 300,
+   "quantity": "220"
+  }
+ ]
+}

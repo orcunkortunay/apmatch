@@ -1,0 +1,66 @@
+# Harborline: a food importer whose data sits in an SQL database.
+# Shows the SQL connector, several currencies, case/each conversions and weight tolerance for fresh goods.
+company:
+  id: harborline
+  name: Harborline Foods B.V.
+  legal_names: [Harborline Foods B.V.]
+  country: NL
+  base_currency: EUR
+  fx_rates: {USD: 0.92, GBP: 1.17}
+
+data:
+  connector: sql
+  location: data/wms.db
+  tables:
+    vendors:
+      source: |
+        SELECT s.supplier_code AS vendor_id, s.display_name AS name, s.trade_name AS aliases, s.vat_no AS tax_id,
+               group_concat(b.iban, '|') AS ibans, s.is_blocked AS status, s.product_group AS category,
+               s.net_days AS payment_terms_days, s.contact_email AS email
+        FROM supplier s LEFT JOIN supplier_bank b ON b.supplier_code = s.supplier_code
+        GROUP BY s.supplier_code
+      values: {status: {"0": active, "1": blocked}}
+    orders:
+      source: SELECT po_ref AS po_number, supplier_code AS vendor_id, ccy AS currency, state AS status, created AS order_date FROM po_header
+      values: {status: {OPEN: open, DONE: closed, VOID: cancelled}}
+    order_lines:
+      source: SELECT po_ref AS po_number, pos AS line_no, ean AS sku, supplier_item AS vendor_sku, name AS description, qty AS quantity, uom AS unit, price AS unit_price FROM po_line
+    receipts:
+      source: SELECT grn AS receipt_no, po_ref AS po_number, pos AS po_line, qty_accepted AS quantity, booked AS received_on FROM goods_in WHERE status = 'accepted'
+    posted_invoices:
+      source: SELECT supplier_code AS vendor_id, doc_no AS invoice_number, doc_date AS invoice_date, gross AS gross_total, ccy AS currency, po_ref AS po_number, pos AS po_line, qty AS quantity FROM ap_ledger
+
+matching:
+  mode: three_way
+  unit_conversions:
+    - {from_unit: case, to_unit: ea, factor: 12}
+    - {from_unit: case, to_unit: ea, factor: 24, sku: "8710000000024"}
+
+tolerances:
+  price_pct: 3
+  charges_abs: 150
+  rounding_abs: 0.05
+
+tolerance_overrides:
+  - categories: [fresh]          # fresh goods are sold by weight, which is never exact
+    set: {quantity_pct: 10, price_pct: 3}
+
+tax:
+  allowed_rates: [9, 21, 0]
+
+checks:
+  terms.shorter: {severity: review}   # cash flow matters here, so this is not only a note
+  document.scanned: {severity: info}  # a readable scan is fine here, an unreadable one still stops
+  document.too_old: {params: {max_days: 180}}
+
+approval:
+  levels:
+    - {up_to: 5000, role: finance_team_lead}   # not the buyer, who placed the order
+    - {up_to: 50000, role: finance_manager}
+    - {up_to: null, role: managing_director}
+
+llm:
+  guidance: |
+    - A scan that can be read is no reason to stop. Only an unreadable one needs a manual check.
+    - Only accepted goods are in the receipts.
+    - Only the vendor category "fresh" counts as fresh goods.

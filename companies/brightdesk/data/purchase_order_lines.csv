@@ -1,0 +1,56 @@
+PurchaseOrder,Line,ItemCode,SupplierCode,Details,Qty,Per,UnitCost
+BD-0001,10,SVC-SEN,NG-SEN,"Senior consultant, data platform project",40,h,125.00
+BD-0002,10,SVC-SEN,NG-SEN,"Senior consultant, data platform project",25,h,125.00
+BD-0002,20,SVC-ANA,NG-ANA,"Business analyst, data platform project",8,h,85.00
+BD-0002,30,SVC-WKS,NG-WKS,Workshop facilitation on site,60,h,140.00
+BD-0003,10,SVC-SEN,NG-SEN,"Senior consultant, data platform project",12,h,125.00
+BD-0003,20,SVC-ANA,NG-ANA,"Business analyst, data platform project",5,h,85.00
+BD-0004,10,SVC-SEN,NG-SEN,"Senior consultant, data platform project",10,h,125.00
+BD-0004,20,SVC-ANA,NG-ANA,"Business analyst, data platform project",20,h,85.00
+BD-0004,30,SVC-WKS,NG-WKS,Workshop facilitation on site,30,h,140.00
+BD-0005,10,SVC-SEN,NG-SEN,"Senior consultant, data platform project",30,h,125.00
+BD-0006,10,SVC-SEN,NG-SEN,"Senior consultant, data platform project",30,h,125.00
+BD-0006,20,SVC-ANA,NG-ANA,"Business analyst, data platform project",10,h,85.00
+BD-0007,10,SVC-SEN,NG-SEN,"Senior consultant, data platform project",15,h,125.00
+BD-0008,10,SVC-ANA,NG-ANA,"Business analyst, data platform project",6,h,85.00
+BD-0009,10,SVC-SEN,NG-SEN,"Senior consultant, data platform project",60,h,125.00
+BD-0009,20,SVC-ANA,NG-ANA,"Business analyst, data platform project",72,h,85.00
+BD-0009,30,SVC-WKS,NG-WKS,Workshop facilitation on site,84,h,140.00
+BD-0010,10,SVC-SEN,NG-SEN,"Senior consultant, data platform project",20,h,125.00
+BD-0010,20,SVC-ANA,NG-ANA,"Business analyst, data platform project",10,h,85.00
+BD-0011,10,SVC-SEN,NG-SEN,"Senior consultant, data platform project",20,h,125.00
+BD-0012,10,SVC-ANA,NG-ANA,"Business analyst, data platform project",10,h,85.00
+BD-0013,10,SVC-ANA,NG-ANA,"Business analyst, data platform project",100,h,85.00
+BD-0014,10,SVC-ANA,NG-ANA,"Business analyst, data platform project",100,h,85.00
+BD-0015,10,SVC-ARC,NG-ARC,"Solution architect, integration design",22,h,150.00
+BD-0016,10,SVC-ARC,NG-ARC,"Solution architect, integration design",23,h,150.00
+BD-0017,10,SVC-ARC,NG-ARC,"Solution architect, integration design",24,h,150.00
+BD-0018,10,SVC-PMO,NG-PMO,"Project manager, CRM rollout",18,h,115.00
+BD-0019,10,SVC-PMO,NG-PMO,"Project manager, CRM rollout",19,h,115.00
+BD-0020,10,SVC-PMO,NG-PMO,"Project manager, CRM rollout",17,h,115.00
+BD-0021,10,SVC-PMO,NG-PMO,"Project manager, CRM rollout",16,h,115.00
+BD-0022,10,DS-LOGO,PP-1,Brand illustration set,10,ea,950.00
+BD-0023,10,SVC-WKS,NG-WKS,Workshop facilitation on site,33,h,140.00
+BD-0024,10,SW-CRM,CH-CRM-B,CRM Business licence per user,10,month,48.00
+BD-0025,10,SVC-SEC,NG-SEC,"Security consultant, access review",11,h,135.00
+BD-0026,10,SVC-SEC,NG-SEC,"Security consultant, access review",13,h,135.00
+BD-0027,10,SVC-TST,NG-TST,"Test analyst, release testing",14,h,78.00
+BD-0028,10,SVC-TST,NG-TST,"Test analyst, release testing",10,h,78.00
+BD-0029,10,SVC-TST,NG-TST,"Test analyst, release testing",21,h,78.00
+BD-0030,10,SVC-TST,NG-TST,"Test analyst, release testing",26,h,78.00
+BD-0031,10,SVC-COA,NG-COA,"Agile coach, product teams",27,h,120.00
+BD-0031,20,SVC-ANA,NG-ANA,"Business analyst, data platform project",3,h,85.00
+BD-0032,10,SVC-COA,NG-COA,"Agile coach, product teams",28,h,120.00
+BD-0033,10,SVC-COA,NG-COA,"Agile coach, product teams",29,h,120.00
+BD-0034,10,SVC-COA,NG-COA,"Agile coach, product teams",31,h,120.00
+BD-0035,10,SVC-UXR,NG-UXR,"UX researcher, customer interviews",32,h,95.00
+BD-0036,10,SVC-UXR,NG-UXR,"UX researcher, customer interviews",34,h,95.00
+BD-0037,10,SVC-UXR,NG-UXR,"UX researcher, customer interviews",35,h,95.00
+BD-0038,10,SVC-UXR,NG-UXR,"UX researcher, customer interviews",36,h,95.00
+BD-0039,10,SVC-SEN,NG-SEN,"Senior consultant, data platform project",37,h,125.00
+BD-0040,10,SVC-SEN,NG-SEN,"Senior consultant, data platform project",80,h,125.00
+BD-0041,10,SVC-SEN,NG-SEN,"Senior consultant, data platform project",40,h,125.00
+BD-0042,10,SW-CRM,CH-CRM-B,CRM Business licence per user,60,month,48.00
+BD-0043,10,SW-CRM,CH-CRM-B,CRM Business licence per user,200,month,48.00
+BD-0044,10,HW-1,,Laptop 14 inch for project team,2,ea,1100.00
+BD-0045,10,SVC-SEN,NG-SEN,"Senior consultant, data platform project",16,h,125.00

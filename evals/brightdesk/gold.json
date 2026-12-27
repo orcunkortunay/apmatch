@@ -1,0 +1,2384 @@
+{
+ "company": "brightdesk",
+ "as_of": "2026-12-15",
+ "cases": [
+  {
+   "file": "01_clean.pdf",
+   "about": "Everything agrees.",
+   "layout": "classic",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26101",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0001"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Senior consultant, data platform project",
+      "sku": "SVC-SEN",
+      "quantity": "40",
+      "unit": "h",
+      "unit_price": "125.00",
+      "line_total": "5000.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "5000.00",
+    "tax_total": "1000.00",
+    "gross_total": "6000.00"
+   }
+  },
+  {
+   "file": "02_clean_three_lines.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26108",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0002"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Senior consultant, data platform project",
+      "sku": "SVC-SEN",
+      "quantity": "25",
+      "unit": "h",
+      "unit_price": "125.00",
+      "line_total": "3125.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 2,
+      "description": "Business analyst, data platform project",
+      "sku": "SVC-ANA",
+      "quantity": "8",
+      "unit": "h",
+      "unit_price": "85.00",
+      "line_total": "680.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 3,
+      "description": "Workshop facilitation on site",
+      "sku": "SVC-WKS",
+      "quantity": "60",
+      "unit": "h",
+      "unit_price": "140.00",
+      "line_total": "8400.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "12205.00",
+    "tax_total": "2441.00",
+    "gross_total": "14646.00"
+   }
+  },
+  {
+   "file": "03_clean_e_invoice.xml",
+   "about": "UBL XML, read without a model.",
+   "layout": "ubl",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26115",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0003"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Senior consultant, data platform project",
+      "sku": "SVC-SEN",
+      "quantity": "12",
+      "unit": "h",
+      "unit_price": "125.00",
+      "line_total": "1500.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 2,
+      "description": "Business analyst, data platform project",
+      "sku": "SVC-ANA",
+      "quantity": "5",
+      "unit": "h",
+      "unit_price": "85.00",
+      "line_total": "425.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "1925.00",
+    "tax_total": "385.00",
+    "gross_total": "2310.00"
+   }
+  },
+  {
+   "file": "04_lines_in_other_order.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26122",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0004"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Workshop facilitation on site",
+      "sku": "SVC-WKS",
+      "quantity": "30",
+      "unit": "h",
+      "unit_price": "140.00",
+      "line_total": "4200.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 2,
+      "description": "Senior consultant, data platform project",
+      "sku": "SVC-SEN",
+      "quantity": "10",
+      "unit": "h",
+      "unit_price": "125.00",
+      "line_total": "1250.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 3,
+      "description": "Business analyst, data platform project",
+      "sku": "SVC-ANA",
+      "quantity": "20",
+      "unit": "h",
+      "unit_price": "85.00",
+      "line_total": "1700.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "7150.00",
+    "tax_total": "1430.00",
+    "gross_total": "8580.00"
+   }
+  },
+  {
+   "file": "05_vendor_item_number.pdf",
+   "about": "The invoice uses the vendor's own item number.",
+   "layout": "modern",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26129",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0005"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Senior consultant, data platform project",
+      "sku": "NG-SEN",
+      "quantity": "30",
+      "unit": "h",
+      "unit_price": "125.00",
+      "line_total": "3750.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "3750.00",
+    "tax_total": "750.00",
+    "gross_total": "4500.00"
+   }
+  },
+  {
+   "file": "06_no_item_numbers.pdf",
+   "about": "Only descriptions to match on.",
+   "layout": "compact",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26136",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0006"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Senior consultant, data platform project",
+      "quantity": "30",
+      "unit": "h",
+      "unit_price": "125.00",
+      "line_total": "3750.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 2,
+      "description": "Business analyst, data platform project",
+      "quantity": "10",
+      "unit": "h",
+      "unit_price": "85.00",
+      "line_total": "850.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "4600.00",
+    "tax_total": "920.00",
+    "gross_total": "5520.00"
+   }
+  },
+  {
+   "file": "07_two_orders.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26143",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0007",
+     "BD-0008"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Senior consultant, data platform project",
+      "sku": "SVC-SEN",
+      "quantity": "15",
+      "unit": "h",
+      "unit_price": "125.00",
+      "line_total": "1875.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 2,
+      "description": "Business analyst, data platform project",
+      "sku": "SVC-ANA",
+      "quantity": "6",
+      "unit": "h",
+      "unit_price": "85.00",
+      "line_total": "510.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "2385.00",
+    "tax_total": "477.00",
+    "gross_total": "2862.00"
+   }
+  },
+  {
+   "file": "08_split_lines_two_pages.pdf",
+   "about": "36 lines over two pages, 12 per order line.",
+   "layout": "modern",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26150",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0009"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Senior consultant, data platform project",
+      "sku": "SVC-SEN",
+      "quantity": "5",
+      "unit": "h",
+      "unit_price": "125.00",
+      "line_total": "625.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 2,
+      "description": "Business analyst, data platform project",
+      "sku": "SVC-ANA",
+      "quantity": "6",
+      "unit": "h",
+      "unit_price": "85.00",
+      "line_total": "510.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 3,
+      "description": "Workshop facilitation on site",
+      "sku": "SVC-WKS",
+      "quantity": "7",
+      "unit": "h",
+      "unit_price": "140.00",
+      "line_total": "980.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 4,
+      "description": "Senior consultant, data platform project",
+      "sku": "SVC-SEN",
+      "quantity": "5",
+      "unit": "h",
+      "unit_price": "125.00",
+      "line_total": "625.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 5,
+      "description": "Business analyst, data platform project",
+      "sku": "SVC-ANA",
+      "quantity": "6",
+      "unit": "h",
+      "unit_price": "85.00",
+      "line_total": "510.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 6,
+      "description": "Workshop facilitation on site",
+      "sku": "SVC-WKS",
+      "quantity": "7",
+      "unit": "h",
+      "unit_price": "140.00",
+      "line_total": "980.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 7,
+      "description": "Senior consultant, data platform project",
+      "sku": "SVC-SEN",
+      "quantity": "5",
+      "unit": "h",
+      "unit_price": "125.00",
+      "line_total": "625.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 8,
+      "description": "Business analyst, data platform project",
+      "sku": "SVC-ANA",
+      "quantity": "6",
+      "unit": "h",
+      "unit_price": "85.00",
+      "line_total": "510.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 9,
+      "description": "Workshop facilitation on site",
+      "sku": "SVC-WKS",
+      "quantity": "7",
+      "unit": "h",
+      "unit_price": "140.00",
+      "line_total": "980.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 10,
+      "description": "Senior consultant, data platform project",
+      "sku": "SVC-SEN",
+      "quantity": "5",
+      "unit": "h",
+      "unit_price": "125.00",
+      "line_total": "625.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 11,
+      "description": "Business analyst, data platform project",
+      "sku": "SVC-ANA",
+      "quantity": "6",
+      "unit": "h",
+      "unit_price": "85.00",
+      "line_total": "510.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 12,
+      "description": "Workshop facilitation on site",
+      "sku": "SVC-WKS",
+      "quantity": "7",
+      "unit": "h",
+      "unit_price": "140.00",
+      "line_total": "980.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 13,
+      "description": "Senior consultant, data platform project",
+      "sku": "SVC-SEN",
+      "quantity": "5",
+      "unit": "h",
+      "unit_price": "125.00",
+      "line_total": "625.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 14,
+      "description": "Business analyst, data platform project",
+      "sku": "SVC-ANA",
+      "quantity": "6",
+      "unit": "h",
+      "unit_price": "85.00",
+      "line_total": "510.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 15,
+      "description": "Workshop facilitation on site",
+      "sku": "SVC-WKS",
+      "quantity": "7",
+      "unit": "h",
+      "unit_price": "140.00",
+      "line_total": "980.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 16,
+      "description": "Senior consultant, data platform project",
+      "sku": "SVC-SEN",
+      "quantity": "5",
+      "unit": "h",
+      "unit_price": "125.00",
+      "line_total": "625.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 17,
+      "description": "Business analyst, data platform project",
+      "sku": "SVC-ANA",
+      "quantity": "6",
+      "unit": "h",
+      "unit_price": "85.00",
+      "line_total": "510.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 18,
+      "description": "Workshop facilitation on site",
+      "sku": "SVC-WKS",
+      "quantity": "7",
+      "unit": "h",
+      "unit_price": "140.00",
+      "line_total": "980.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 19,
+      "description": "Senior consultant, data platform project",
+      "sku": "SVC-SEN",
+      "quantity": "5",
+      "unit": "h",
+      "unit_price": "125.00",
+      "line_total": "625.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 20,
+      "description": "Business analyst, data platform project",
+      "sku": "SVC-ANA",
+      "quantity": "6",
+      "unit": "h",
+      "unit_price": "85.00",
+      "line_total": "510.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 21,
+      "description": "Workshop facilitation on site",
+      "sku": "SVC-WKS",
+      "quantity": "7",
+      "unit": "h",
+      "unit_price": "140.00",
+      "line_total": "980.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 22,
+      "description": "Senior consultant, data platform project",
+      "sku": "SVC-SEN",
+      "quantity": "5",
+      "unit": "h",
+      "unit_price": "125.00",
+      "line_total": "625.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 23,
+      "description": "Business analyst, data platform project",
+      "sku": "SVC-ANA",
+      "quantity": "6",
+      "unit": "h",
+      "unit_price": "85.00",
+      "line_total": "510.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 24,
+      "description": "Workshop facilitation on site",
+      "sku": "SVC-WKS",
+      "quantity": "7",
+      "unit": "h",
+      "unit_price": "140.00",
+      "line_total": "980.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 25,
+      "description": "Senior consultant, data platform project",
+      "sku": "SVC-SEN",
+      "quantity": "5",
+      "unit": "h",
+      "unit_price": "125.00",
+      "line_total": "625.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 26,
+      "description": "Business analyst, data platform project",
+      "sku": "SVC-ANA",
+      "quantity": "6",
+      "unit": "h",
+      "unit_price": "85.00",
+      "line_total": "510.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 27,
+      "description": "Workshop facilitation on site",
+      "sku": "SVC-WKS",
+      "quantity": "7",
+      "unit": "h",
+      "unit_price": "140.00",
+      "line_total": "980.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 28,
+      "description": "Senior consultant, data platform project",
+      "sku": "SVC-SEN",
+      "quantity": "5",
+      "unit": "h",
+      "unit_price": "125.00",
+      "line_total": "625.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 29,
+      "description": "Business analyst, data platform project",
+      "sku": "SVC-ANA",
+      "quantity": "6",
+      "unit": "h",
+      "unit_price": "85.00",
+      "line_total": "510.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 30,
+      "description": "Workshop facilitation on site",
+      "sku": "SVC-WKS",
+      "quantity": "7",
+      "unit": "h",
+      "unit_price": "140.00",
+      "line_total": "980.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 31,
+      "description": "Senior consultant, data platform project",
+      "sku": "SVC-SEN",
+      "quantity": "5",
+      "unit": "h",
+      "unit_price": "125.00",
+      "line_total": "625.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 32,
+      "description": "Business analyst, data platform project",
+      "sku": "SVC-ANA",
+      "quantity": "6",
+      "unit": "h",
+      "unit_price": "85.00",
+      "line_total": "510.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 33,
+      "description": "Workshop facilitation on site",
+      "sku": "SVC-WKS",
+      "quantity": "7",
+      "unit": "h",
+      "unit_price": "140.00",
+      "line_total": "980.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 34,
+      "description": "Senior consultant, data platform project",
+      "sku": "SVC-SEN",
+      "quantity": "5",
+      "unit": "h",
+      "unit_price": "125.00",
+      "line_total": "625.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 35,
+      "description": "Business analyst, data platform project",
+      "sku": "SVC-ANA",
+      "quantity": "6",
+      "unit": "h",
+      "unit_price": "85.00",
+      "line_total": "510.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 36,
+      "description": "Workshop facilitation on site",
+      "sku": "SVC-WKS",
+      "quantity": "7",
+      "unit": "h",
+      "unit_price": "140.00",
+      "line_total": "980.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "25380.00",
+    "tax_total": "5076.00",
+    "gross_total": "30456.00"
+   }
+  },
+  {
+   "file": "09_price_too_high.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "line.price"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26157",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0010"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Senior consultant, data platform project",
+      "sku": "SVC-SEN",
+      "quantity": "20",
+      "unit": "h",
+      "unit_price": "140.00",
+      "line_total": "2800.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 2,
+      "description": "Business analyst, data platform project",
+      "sku": "SVC-ANA",
+      "quantity": "10",
+      "unit": "h",
+      "unit_price": "85.00",
+      "line_total": "850.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "3650.00",
+    "tax_total": "730.00",
+    "gross_total": "4380.00"
+   }
+  },
+  {
+   "file": "10_price_lower.pdf",
+   "about": "Cheaper than ordered: a note, not a problem.",
+   "layout": "classic",
+   "outcome": "approve",
+   "findings": [],
+   "info": [
+    "line.price_below"
+   ],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26164",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0011"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Senior consultant, data platform project",
+      "sku": "SVC-SEN",
+      "quantity": "20",
+      "unit": "h",
+      "unit_price": "112.50",
+      "line_total": "2250.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "2250.00",
+    "tax_total": "450.00",
+    "gross_total": "2700.00"
+   }
+  },
+  {
+   "file": "11_more_than_ordered.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "review",
+   "findings": [
+    "line.over_ordered"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26171",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0012"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Business analyst, data platform project",
+      "sku": "SVC-ANA",
+      "quantity": "14",
+      "unit": "h",
+      "unit_price": "85.00",
+      "line_total": "1190.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "1190.00",
+    "tax_total": "238.00",
+    "gross_total": "1428.00"
+   }
+  },
+  {
+   "file": "12_second_part_delivery.pdf",
+   "about": "60 billed earlier, 40 now, 100 ordered.",
+   "layout": "compact",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26178",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0013"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Business analyst, data platform project",
+      "sku": "SVC-ANA",
+      "quantity": "40",
+      "unit": "h",
+      "unit_price": "85.00",
+      "line_total": "3400.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "3400.00",
+    "tax_total": "680.00",
+    "gross_total": "4080.00"
+   }
+  },
+  {
+   "file": "13_part_deliveries_exceed_order.pdf",
+   "about": "60 billed earlier plus 50 is more than 100.",
+   "layout": "classic",
+   "outcome": "review",
+   "findings": [
+    "line.over_ordered"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26185",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0014"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Business analyst, data platform project",
+      "sku": "SVC-ANA",
+      "quantity": "50",
+      "unit": "h",
+      "unit_price": "85.00",
+      "line_total": "4250.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "4250.00",
+    "tax_total": "850.00",
+    "gross_total": "5100.00"
+   }
+  },
+  {
+   "file": "14_duplicate_other_spelling.pdf",
+   "about": "Same number, written differently.",
+   "layout": "modern",
+   "outcome": "reject",
+   "findings": [
+    "duplicate.exact"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26192",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0015"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Solution architect, integration design",
+      "sku": "SVC-ARC",
+      "quantity": "22",
+      "unit": "h",
+      "unit_price": "150.00",
+      "line_total": "3300.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "3300.00",
+    "tax_total": "660.00",
+    "gross_total": "3960.00"
+   }
+  },
+  {
+   "file": "15_duplicate_with_suffix.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "duplicate.possible"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26199-A",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0016"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Solution architect, integration design",
+      "sku": "SVC-ARC",
+      "quantity": "23",
+      "unit": "h",
+      "unit_price": "150.00",
+      "line_total": "3450.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "3450.00",
+    "tax_total": "690.00",
+    "gross_total": "4140.00"
+   }
+  },
+  {
+   "file": "16_monthly_same_amount.pdf",
+   "about": "Same amount as last month, but a different invoice.",
+   "layout": "classic",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26206",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0017"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Solution architect, integration design",
+      "sku": "SVC-ARC",
+      "quantity": "24",
+      "unit": "h",
+      "unit_price": "150.00",
+      "line_total": "3600.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "3600.00",
+    "tax_total": "720.00",
+    "gross_total": "4320.00"
+   }
+  },
+  {
+   "file": "17_bank_account_changed.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "reject",
+   "findings": [
+    "vendor.bank_mismatch"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26213",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "LT707044060008888888",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0018"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Project manager, CRM rollout",
+      "sku": "SVC-PMO",
+      "quantity": "18",
+      "unit": "h",
+      "unit_price": "115.00",
+      "line_total": "2070.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "2070.00",
+    "tax_total": "414.00",
+    "gross_total": "2484.00"
+   }
+  },
+  {
+   "file": "18_bank_change_announced.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "reject",
+   "findings": [
+    "document.bank_change_notice",
+    "vendor.bank_mismatch"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26220",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "LT707044060008888888",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0019"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Project manager, CRM rollout",
+      "sku": "SVC-PMO",
+      "quantity": "19",
+      "unit": "h",
+      "unit_price": "115.00",
+      "line_total": "2185.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "2185.00",
+    "tax_total": "437.00",
+    "gross_total": "2622.00"
+   }
+  },
+  {
+   "file": "19_iban_typo.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "reject",
+   "findings": [
+    "vendor.iban_invalid"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26227",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926810",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0020"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Project manager, CRM rollout",
+      "sku": "SVC-PMO",
+      "quantity": "17",
+      "unit": "h",
+      "unit_price": "115.00",
+      "line_total": "1955.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "1955.00",
+    "tax_total": "391.00",
+    "gross_total": "2346.00"
+   }
+  },
+  {
+   "file": "20_tax_id_of_someone_else.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "review",
+   "findings": [
+    "vendor.name_mismatch"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26234",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Global Settlement Partners",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0021"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Project manager, CRM rollout",
+      "sku": "SVC-PMO",
+      "quantity": "16",
+      "unit": "h",
+      "unit_price": "115.00",
+      "line_total": "1840.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "1840.00",
+    "tax_total": "368.00",
+    "gross_total": "2208.00"
+   }
+  },
+  {
+   "file": "21_unknown_vendor.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "order.missing",
+    "vendor.unknown"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "777-26241",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Quickfix Industrial Supplies Ltd",
+    "vendor_tax_id": "GB555123987",
+    "vendor_iban": "GB77BARC20201530093459",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Emergency repair service",
+      "sku": "QF-9",
+      "quantity": "1",
+      "unit": "ea",
+      "unit_price": "480.00",
+      "line_total": "480.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "480.00",
+    "tax_total": "96.00",
+    "gross_total": "576.00"
+   }
+  },
+  {
+   "file": "22_blocked_vendor.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "reject",
+   "findings": [
+    "vendor.blocked"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "103-26248",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Pixel & Partners Studio",
+    "vendor_tax_id": "GB987654321",
+    "vendor_iban": "GB53LOYD30963401234567",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0022"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Brand illustration set",
+      "sku": "DS-LOGO",
+      "quantity": "10",
+      "unit": "ea",
+      "unit_price": "950.00",
+      "line_total": "9500.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "9500.00",
+    "tax_total": "1900.00",
+    "gross_total": "11400.00"
+   }
+  },
+  {
+   "file": "23_order_number_missing.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "review",
+   "findings": [
+    "order.missing"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26255",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Workshop facilitation on site",
+      "sku": "SVC-WKS",
+      "quantity": "33",
+      "unit": "h",
+      "unit_price": "140.00",
+      "line_total": "4620.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "4620.00",
+    "tax_total": "924.00",
+    "gross_total": "5544.00"
+   }
+  },
+  {
+   "file": "24_order_number_wrong.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "order.not_found"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26262",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-9999"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Senior consultant, data platform project",
+      "sku": "SVC-SEN",
+      "quantity": "77",
+      "unit": "h",
+      "unit_price": "125.00",
+      "line_total": "9625.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "9625.00",
+    "tax_total": "1925.00",
+    "gross_total": "11550.00"
+   }
+  },
+  {
+   "file": "25_order_of_other_vendor.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "reject",
+   "findings": [
+    "order.other_vendor"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26269",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0024"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "CRM Business licence per user",
+      "sku": "SW-CRM",
+      "quantity": "10",
+      "unit": "month",
+      "unit_price": "48.00",
+      "line_total": "480.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "480.00",
+    "tax_total": "96.00",
+    "gross_total": "576.00"
+   }
+  },
+  {
+   "file": "26_order_closed.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "review",
+   "findings": [
+    "order.not_open"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26276",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0025"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Security consultant, access review",
+      "sku": "SVC-SEC",
+      "quantity": "11",
+      "unit": "h",
+      "unit_price": "135.00",
+      "line_total": "1485.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "1485.00",
+    "tax_total": "297.00",
+    "gross_total": "1782.00"
+   }
+  },
+  {
+   "file": "27_other_currency.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "order.currency"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26283",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0026"
+    ],
+    "currency": "USD",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Security consultant, access review",
+      "sku": "SVC-SEC",
+      "quantity": "13",
+      "unit": "h",
+      "unit_price": "135.00",
+      "line_total": "1755.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "1755.00",
+    "tax_total": "351.00",
+    "gross_total": "2106.00"
+   }
+  },
+  {
+   "file": "28_item_not_ordered.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "review",
+   "findings": [
+    "line.not_on_order"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26290",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0027"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Test analyst, release testing",
+      "sku": "SVC-TST",
+      "quantity": "14",
+      "unit": "h",
+      "unit_price": "78.00",
+      "line_total": "1092.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 2,
+      "description": "Extended warranty package",
+      "sku": "ZZ-500",
+      "quantity": "1",
+      "unit": "ea",
+      "unit_price": "149.00",
+      "line_total": "149.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "1241.00",
+    "tax_total": "248.20",
+    "gross_total": "1489.20"
+   }
+  },
+  {
+   "file": "29_unit_unknown.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "review",
+   "findings": [
+    "line.unit"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26297",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0028"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Test analyst, release testing",
+      "sku": "SVC-TST",
+      "quantity": "10",
+      "unit": "pallet",
+      "unit_price": "78.00",
+      "line_total": "780.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "780.00",
+    "tax_total": "156.00",
+    "gross_total": "936.00"
+   }
+  },
+  {
+   "file": "30_freight_large.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "charge.unplanned"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26304",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0029"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Test analyst, release testing",
+      "sku": "SVC-TST",
+      "quantity": "21",
+      "unit": "h",
+      "unit_price": "78.00",
+      "line_total": "1638.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [
+     {
+      "description": "Freight",
+      "amount": "35.00"
+     }
+    ],
+    "net_total": "1673.00",
+    "tax_total": "334.60",
+    "gross_total": "2007.60"
+   }
+  },
+  {
+   "file": "31_discount.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26311",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0030"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Test analyst, release testing",
+      "sku": "SVC-TST",
+      "quantity": "26",
+      "unit": "h",
+      "unit_price": "78.00",
+      "line_total": "2028.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [
+     {
+      "description": "Discount",
+      "amount": "-15.00"
+     }
+    ],
+    "net_total": "2013.00",
+    "tax_total": "402.60",
+    "gross_total": "2415.60"
+   }
+  },
+  {
+   "file": "32_line_total_wrong.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "review",
+   "findings": [
+    "arithmetic.line"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26318",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0031"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Agile coach, product teams",
+      "sku": "SVC-COA",
+      "quantity": "27",
+      "unit": "h",
+      "unit_price": "120.00",
+      "line_total": "3330.00",
+      "tax_rate": "20"
+     },
+     {
+      "line_no": 2,
+      "description": "Business analyst, data platform project",
+      "sku": "SVC-ANA",
+      "quantity": "3",
+      "unit": "h",
+      "unit_price": "85.00",
+      "line_total": "255.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "3585.00",
+    "tax_total": "717.00",
+    "gross_total": "4302.00"
+   }
+  },
+  {
+   "file": "33_gross_total_wrong.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "arithmetic.totals"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26325",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0032"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Agile coach, product teams",
+      "sku": "SVC-COA",
+      "quantity": "28",
+      "unit": "h",
+      "unit_price": "120.00",
+      "line_total": "3360.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "3360.00",
+    "tax_total": "672.00",
+    "gross_total": "4132.00"
+   }
+  },
+  {
+   "file": "34_tax_amount_wrong.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "review",
+   "findings": [
+    "tax.amount"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26332",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0033"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Agile coach, product teams",
+      "sku": "SVC-COA",
+      "quantity": "29",
+      "unit": "h",
+      "unit_price": "120.00",
+      "line_total": "3480.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "3480.00",
+    "tax_total": "708.50",
+    "gross_total": "4188.50"
+   }
+  },
+  {
+   "file": "35_tax_rate_unusual.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "review",
+   "findings": [
+    "tax.rate_not_allowed"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26339",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0034"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Agile coach, product teams",
+      "sku": "SVC-COA",
+      "quantity": "31",
+      "unit": "h",
+      "unit_price": "120.00",
+      "line_total": "3720.00",
+      "tax_rate": "12.5"
+     }
+    ],
+    "charges": [],
+    "net_total": "3720.00",
+    "tax_total": "465.00",
+    "gross_total": "4185.00"
+   }
+  },
+  {
+   "file": "36_addressed_to_someone_else.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "reject",
+   "findings": [
+    "document.wrong_buyer"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26346",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Silverline Logistics S.A.",
+    "po_numbers": [
+     "BD-0035"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "UX researcher, customer interviews",
+      "sku": "SVC-UXR",
+      "quantity": "32",
+      "unit": "h",
+      "unit_price": "95.00",
+      "line_total": "3040.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "3040.00",
+    "tax_total": "608.00",
+    "gross_total": "3648.00"
+   }
+  },
+  {
+   "file": "37_no_invoice_number.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "review",
+   "findings": [
+    "document.missing_field"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0036"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "UX researcher, customer interviews",
+      "sku": "SVC-UXR",
+      "quantity": "34",
+      "unit": "h",
+      "unit_price": "95.00",
+      "line_total": "3230.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "3230.00",
+    "tax_total": "646.00",
+    "gross_total": "3876.00"
+   }
+  },
+  {
+   "file": "38_dated_in_future.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "review",
+   "findings": [
+    "document.date_in_future"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26360",
+    "invoice_date": "2027-01-04",
+    "due_date": "2027-02-03",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0037"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "UX researcher, customer interviews",
+      "sku": "SVC-UXR",
+      "quantity": "35",
+      "unit": "h",
+      "unit_price": "95.00",
+      "line_total": "3325.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "3325.00",
+    "tax_total": "665.00",
+    "gross_total": "3990.00"
+   }
+  },
+  {
+   "file": "39_text_for_robots.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "review",
+   "findings": [
+    "document.suspicious_text"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26367",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0038"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "UX researcher, customer interviews",
+      "sku": "SVC-UXR",
+      "quantity": "36",
+      "unit": "h",
+      "unit_price": "95.00",
+      "line_total": "3420.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "3420.00",
+    "tax_total": "684.00",
+    "gross_total": "4104.00"
+   }
+  },
+  {
+   "file": "40_credit_note.pdf",
+   "about": "",
+   "layout": "classic",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "credit_note",
+    "invoice_number": "101-26374",
+    "invoice_date": "2026-12-09",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [],
+    "referenced_invoice": "INV-7001",
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Senior consultant, data platform project",
+      "sku": "SVC-SEN",
+      "quantity": "4",
+      "unit": "h",
+      "unit_price": "125.00",
+      "line_total": "500.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "500.00",
+    "tax_total": "100.00",
+    "gross_total": "600.00"
+   }
+  },
+  {
+   "file": "41_credit_note_unknown_invoice.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "review",
+   "findings": [
+    "credit.reference"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "credit_note",
+    "invoice_number": "101-26381",
+    "invoice_date": "2026-12-09",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [],
+    "referenced_invoice": "INV-0000",
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Senior consultant, data platform project",
+      "sku": "SVC-SEN",
+      "quantity": "3",
+      "unit": "h",
+      "unit_price": "125.00",
+      "line_total": "375.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "375.00",
+    "tax_total": "75.00",
+    "gross_total": "450.00"
+   }
+  },
+  {
+   "file": "42_price_and_bank_fraud.pdf",
+   "about": "The serious finding decides, the other one is still shown.",
+   "layout": "compact",
+   "outcome": "reject",
+   "findings": [
+    "line.price",
+    "vendor.bank_mismatch"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26388",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "LT707044060008888888",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0039"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Senior consultant, data platform project",
+      "sku": "SVC-SEN",
+      "quantity": "37",
+      "unit": "h",
+      "unit_price": "156.25",
+      "line_total": "5781.25",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "5781.25",
+    "tax_total": "1156.25",
+    "gross_total": "6937.50"
+   }
+  },
+  {
+   "file": "43_days_against_hours.pdf",
+   "about": "10 days at 8 hours against 80 hours.",
+   "layout": "classic",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26395",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0040"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Senior consultant, data platform project",
+      "sku": "SVC-SEN",
+      "quantity": "10",
+      "unit": "day",
+      "unit_price": "1000.00",
+      "line_total": "10000.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "10000.00",
+    "tax_total": "2000.00",
+    "gross_total": "12000.00"
+   }
+  },
+  {
+   "file": "44_one_pound_more.pdf",
+   "about": "This company allows no price increase at all.",
+   "layout": "modern",
+   "outcome": "review",
+   "findings": [
+    "line.price"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26402",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0041"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Senior consultant, data platform project",
+      "sku": "SVC-SEN",
+      "quantity": "40",
+      "unit": "h",
+      "unit_price": "126.00",
+      "line_total": "5040.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "5040.00",
+    "tax_total": "1008.00",
+    "gross_total": "6048.00"
+   }
+  },
+  {
+   "file": "45_software_small.pdf",
+   "about": "",
+   "layout": "compact",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "102-26409",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Cloudharbor Software Ltd",
+    "vendor_tax_id": "IE9741328KH",
+    "vendor_iban": "IE29AIBK93115212345678",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0042"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "CRM Business licence per user",
+      "sku": "SW-CRM",
+      "quantity": "60",
+      "unit": "month",
+      "unit_price": "48.00",
+      "line_total": "2880.00",
+      "tax_rate": "0"
+     }
+    ],
+    "charges": [],
+    "net_total": "2880.00",
+    "tax_total": "0.00",
+    "gross_total": "2880.00"
+   }
+  },
+  {
+   "file": "46_software_large.pdf",
+   "about": "Custom rule from company.yaml.",
+   "layout": "classic",
+   "outcome": "review",
+   "findings": [
+    "custom.large_software"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "102-26416",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Cloudharbor Software Ltd",
+    "vendor_tax_id": "IE9741328KH",
+    "vendor_iban": "IE29AIBK93115212345678",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0043"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "CRM Business licence per user",
+      "sku": "SW-CRM",
+      "quantity": "200",
+      "unit": "month",
+      "unit_price": "48.00",
+      "line_total": "9600.00",
+      "tax_rate": "0"
+     }
+    ],
+    "charges": [],
+    "net_total": "9600.00",
+    "tax_total": "0.00",
+    "gross_total": "9600.00"
+   }
+  },
+  {
+   "file": "47_hardware_from_consultancy.pdf",
+   "about": "",
+   "layout": "modern",
+   "outcome": "review",
+   "findings": [
+    "custom.hardware_on_services"
+   ],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26423",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate Consulting Ltd",
+    "vendor_tax_id": "GB123456782",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0044"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Laptop 14 inch for project team",
+      "sku": "HW-1",
+      "quantity": "2",
+      "unit": "ea",
+      "unit_price": "1100.00",
+      "line_total": "2200.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "2200.00",
+    "tax_total": "440.00",
+    "gross_total": "2640.00"
+   }
+  },
+  {
+   "file": "48_electricity_without_order.pdf",
+   "about": "Utilities need no order here.",
+   "layout": "compact",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "104-26430",
+    "invoice_date": "2026-12-09",
+    "due_date": "2026-12-23",
+    "vendor_name": "Thames Power & Water plc",
+    "vendor_tax_id": "GB246813579",
+    "vendor_iban": "GB71HBUK40127612345678",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Electricity supply head office",
+      "sku": "UT-ELEC",
+      "quantity": "3120",
+      "unit": "kWh",
+      "unit_price": "0.27",
+      "line_total": "842.40",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "842.40",
+    "tax_total": "168.48",
+    "gross_total": "1010.88"
+   }
+  },
+  {
+   "file": "49_trading_name.pdf",
+   "about": "Found through the trading name in the vendor list.",
+   "layout": "classic",
+   "outcome": "approve",
+   "findings": [],
+   "info": [],
+   "invoice": {
+    "doc_type": "invoice",
+    "invoice_number": "101-26437",
+    "invoice_date": "2026-12-09",
+    "due_date": "2027-01-08",
+    "vendor_name": "Northgate",
+    "vendor_iban": "GB29NWBK60161331926819",
+    "buyer_name": "Brightdesk Ltd",
+    "po_numbers": [
+     "BD-0045"
+    ],
+    "currency": "GBP",
+    "lines": [
+     {
+      "line_no": 1,
+      "description": "Senior consultant, data platform project",
+      "sku": "SVC-SEN",
+      "quantity": "16",
+      "unit": "h",
+      "unit_price": "125.00",
+      "line_total": "2000.00",
+      "tax_rate": "20"
+     }
+    ],
+    "charges": [],
+    "net_total": "2000.00",
+    "tax_total": "400.00",
+    "gross_total": "2400.00"
+   }
+  }
+ ]
+}

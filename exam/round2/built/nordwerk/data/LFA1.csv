@@ -1,0 +1,9 @@
+LIFNR;NAME1;NAME2;STCEG;IBAN;SPERR;KTOKK;ZTERM;SMTP_ADDR
+V-31010;Falkenrath Antriebstechnik GmbH;;DE274618035;DE92198087405987669321;-;parts;30;billing@v-31010.example
+V-31020;Schraubenkontor Weseler GmbH & Co. KG;;DE198340726;DE90238892685895637828;-;parts;14;billing@v-31020.example
+V-31030;Ohlendorf Metallhandel GmbH;;DE236905814;DE90160408751385483549;-;raw_material;30;billing@v-31030.example
+V-31040;Almtal Hydraulik GmbH;Almtal Fluid Power;ATU68241907;AT461298762075120548;-;parts;45;billing@v-31040.example
+V-31050;Kessow Calibration Services GmbH;;DE311572649;DE03188127155895385865;-;services;30;billing@v-31050.example
+V-31060;Vandermeer Seals B.V.;;NL854193627B01;NL97VAND1326810657;-;parts;30;billing@v-31060.example
+V-31070;Grabowski Elektro Sp. z o.o.;;PL7792415386;PL30172242499051657632228601;-;parts;30;billing@v-31070.example
+V-31080;Brennicke Industriebedarf GmbH;;DE159428370;DE33207745473999596806;-;parts;30;billing@v-31080.example

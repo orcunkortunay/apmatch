@@ -1,0 +1,2152 @@
+{
+ "vendors": [
+  {
+   "vendor_id": "V-51010",
+   "name": "Zeewind Vis B.V.",
+   "trading_name": "",
+   "tax_id": "NL814203377B01",
+   "bank_account": "NL62ZEEW7693275560",
+   "blocked": false,
+   "category": "fresh",
+   "payment_terms_days": 30
+  },
+  {
+   "vendor_id": "V-51020",
+   "name": "Boomgaard Valk Groente en Fruit B.V.",
+   "trading_name": "Valk Fresh",
+   "tax_id": "NL822915640B01",
+   "bank_account": "NL51BOOM2192687036",
+   "blocked": false,
+   "category": "fresh",
+   "payment_terms_days": 21
+  },
+  {
+   "vendor_id": "V-51030",
+   "name": "Molino Santacroce S.r.l.",
+   "trading_name": "",
+   "tax_id": "IT04417290653",
+   "bank_account": "IT25X1488776963491516024583",
+   "blocked": false,
+   "category": "ambient",
+   "payment_terms_days": 45
+  },
+  {
+   "vendor_id": "V-51040",
+   "name": "De Korenschuur Levensmiddelen B.V.",
+   "trading_name": "",
+   "tax_id": "NL807736152B01",
+   "bank_account": "NL02DEKO2233196111",
+   "blocked": false,
+   "category": "ambient",
+   "payment_terms_days": 30
+  },
+  {
+   "vendor_id": "V-51050",
+   "name": "Nordfrost Tiefkuehlkost GmbH",
+   "trading_name": "",
+   "tax_id": "DE274618093",
+   "bank_account": "DE52208681043585642198",
+   "blocked": false,
+   "category": "frozen",
+   "payment_terms_days": 30
+  },
+  {
+   "vendor_id": "V-51060",
+   "name": "Lindhout Verpakking B.V.",
+   "trading_name": "",
+   "tax_id": "NL819058246B01",
+   "bank_account": "NL47LIND1812696975",
+   "blocked": false,
+   "category": "packaging",
+   "payment_terms_days": 30
+  },
+  {
+   "vendor_id": "V-51070",
+   "name": "Thames Valley Cartons Ltd",
+   "trading_name": "",
+   "tax_id": "GB318604275",
+   "bank_account": "GB17THAM16943150583922",
+   "blocked": false,
+   "category": "packaging",
+   "payment_terms_days": 30
+  }
+ ],
+ "orders": [
+  {
+   "po_number": "PO/26/0001",
+   "vendor_id": "V-51040",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000413",
+     "vendor_sku": "K-1001",
+     "description": "Rolled oats 1 kg",
+     "quantity": "480",
+     "unit": "ea",
+     "unit_price": "1.95"
+    },
+    {
+     "line_no": 20,
+     "sku": "8710000000420",
+     "vendor_sku": "K-1410",
+     "description": "Peanut butter 350 g",
+     "quantity": "360",
+     "unit": "ea",
+     "unit_price": "2.4"
+    },
+    {
+     "line_no": 30,
+     "sku": "8710000000437",
+     "vendor_sku": "K-3100",
+     "description": "Apple juice 1 l",
+     "quantity": "600",
+     "unit": "ea",
+     "unit_price": "1.1"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7001",
+     "po_line": 10,
+     "quantity": "480",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7002",
+     "po_line": 20,
+     "quantity": "360",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7003",
+     "po_line": 30,
+     "quantity": "600",
+     "received_on": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0002",
+   "vendor_id": "V-51010",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-12-02",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000116",
+     "vendor_sku": "ZV-110",
+     "description": "Salmon fillet, skin on",
+     "quantity": "120",
+     "unit": "kg",
+     "unit_price": "17.8"
+    },
+    {
+     "line_no": 20,
+     "sku": "8710000000147",
+     "vendor_sku": "ZV-131",
+     "description": "Plaice fillet",
+     "quantity": "60",
+     "unit": "kg",
+     "unit_price": "11.9"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7004",
+     "po_line": 10,
+     "quantity": "118.4",
+     "received_on": "2026-12-07"
+    },
+    {
+     "receipt_no": "GR7005",
+     "po_line": 20,
+     "quantity": "59.2",
+     "received_on": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0003",
+   "vendor_id": "V-51060",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000635",
+     "vendor_sku": "LV-E100",
+     "description": "Thermal label 100 x 150 mm",
+     "quantity": "40000",
+     "unit": "ea",
+     "unit_price": "0.0385"
+    },
+    {
+     "line_no": 20,
+     "sku": "8710000000659",
+     "vendor_sku": "LV-K050",
+     "description": "Packing tape 50 mm, roll",
+     "quantity": "144",
+     "unit": "ea",
+     "unit_price": "1.9"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7006",
+     "po_line": 10,
+     "quantity": "40000",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7007",
+     "po_line": 20,
+     "quantity": "144",
+     "received_on": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0004",
+   "vendor_id": "V-51050",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000529",
+     "vendor_sku": "NF-0425",
+     "description": "French fries 9 mm, frozen, 2.5 kg bag",
+     "quantity": "1200",
+     "unit": "ea",
+     "unit_price": "4.25"
+    },
+    {
+     "line_no": 20,
+     "sku": "8710000000512",
+     "vendor_sku": "NF-0410",
+     "description": "Garden peas, frozen, 2.5 kg bag",
+     "quantity": "900",
+     "unit": "ea",
+     "unit_price": "3.9"
+    },
+    {
+     "line_no": 30,
+     "sku": "8710000000543",
+     "vendor_sku": "NF-0533",
+     "description": "Forest berry mix, frozen, 1 kg bag",
+     "quantity": "400",
+     "unit": "ea",
+     "unit_price": "5.6"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7008",
+     "po_line": 10,
+     "quantity": "600",
+     "received_on": "2026-12-02"
+    },
+    {
+     "receipt_no": "GR7009",
+     "po_line": 20,
+     "quantity": "900",
+     "received_on": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0005",
+   "vendor_id": "V-51020",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-11-29",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000239",
+     "vendor_sku": "2112",
+     "description": "Strawberries, class I",
+     "quantity": "400",
+     "unit": "kg",
+     "unit_price": "6.8"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7010",
+     "po_line": 10,
+     "quantity": "236",
+     "received_on": "2026-12-04"
+    },
+    {
+     "receipt_no": "GR7011",
+     "po_line": 10,
+     "quantity": "196",
+     "received_on": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0006",
+   "vendor_id": "V-51040",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000024",
+     "vendor_sku": "K-3324",
+     "description": "Sparkling water 33 cl can",
+     "quantity": "960",
+     "unit": "ea",
+     "unit_price": "0.42"
+    },
+    {
+     "line_no": 20,
+     "sku": "8710000000437",
+     "vendor_sku": "K-3100",
+     "description": "Apple juice 1 l",
+     "quantity": "240",
+     "unit": "ea",
+     "unit_price": "1.1"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7012",
+     "po_line": 10,
+     "quantity": "960",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7013",
+     "po_line": 20,
+     "quantity": "240",
+     "received_on": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0007",
+   "vendor_id": "V-51040",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-16",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000444",
+     "vendor_sku": "K-1203",
+     "description": "Rye crispbread 250 g",
+     "quantity": "3000",
+     "unit": "ea",
+     "unit_price": "1.32"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7014",
+     "po_line": 10,
+     "quantity": "600",
+     "received_on": "2026-11-05"
+    },
+    {
+     "receipt_no": "GR7015",
+     "po_line": 10,
+     "quantity": "600",
+     "received_on": "2026-11-19"
+    },
+    {
+     "receipt_no": "GR7016",
+     "po_line": 10,
+     "quantity": "600",
+     "received_on": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0008",
+   "vendor_id": "V-51050",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000536",
+     "vendor_sku": "NF-0702",
+     "description": "Cod fillet blocks, frozen",
+     "quantity": "800",
+     "unit": "kg",
+     "unit_price": "9.8"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7017",
+     "po_line": 10,
+     "quantity": "800",
+     "received_on": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0009",
+   "vendor_id": "V-51060",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000611",
+     "vendor_sku": "LV-F380",
+     "description": "Lidding film 380 mm, roll",
+     "quantity": "60",
+     "unit": "ea",
+     "unit_price": "38.5"
+    },
+    {
+     "line_no": 20,
+     "sku": "8710000000642",
+     "vendor_sku": "LV-C403",
+     "description": "Shipping carton 400 x 300 mm",
+     "quantity": "2500",
+     "unit": "ea",
+     "unit_price": "0.62"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7018",
+     "po_line": 10,
+     "quantity": "60",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7019",
+     "po_line": 20,
+     "quantity": "2500",
+     "received_on": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0010",
+   "vendor_id": "V-51070",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000710",
+     "vendor_sku": "TVC-22",
+     "description": "Printed meal sleeve, 4 colour",
+     "quantity": "18000",
+     "unit": "ea",
+     "unit_price": "0.145"
+    },
+    {
+     "line_no": 20,
+     "sku": "8710000000727",
+     "vendor_sku": "TVC-41",
+     "description": "Gift carton, festive",
+     "quantity": "3500",
+     "unit": "ea",
+     "unit_price": "0.78"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7020",
+     "po_line": 10,
+     "quantity": "18000",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7021",
+     "po_line": 20,
+     "quantity": "3500",
+     "received_on": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0011",
+   "vendor_id": "V-51030",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-05-14",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000338",
+     "vendor_sku": "MS-T07",
+     "description": "Tomato passata 700 g",
+     "quantity": "1440",
+     "unit": "ea",
+     "unit_price": "1.15"
+    },
+    {
+     "line_no": 20,
+     "sku": "8710000000345",
+     "vendor_sku": "MS-L02",
+     "description": "Chickpeas 400 g tin",
+     "quantity": "1200",
+     "unit": "ea",
+     "unit_price": "0.62"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7022",
+     "po_line": 10,
+     "quantity": "1440",
+     "received_on": "2026-06-22"
+    },
+    {
+     "receipt_no": "GR7023",
+     "po_line": 20,
+     "quantity": "1200",
+     "received_on": "2026-06-22"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0012",
+   "vendor_id": "V-51020",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-12-01",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000246",
+     "vendor_sku": "2033",
+     "description": "Leek, trimmed",
+     "quantity": "350",
+     "unit": "kg",
+     "unit_price": "1.35"
+    },
+    {
+     "line_no": 20,
+     "sku": "8710000000222",
+     "vendor_sku": "2040",
+     "description": "Spinach, washed",
+     "quantity": "90",
+     "unit": "kg",
+     "unit_price": "4.6"
+    },
+    {
+     "line_no": 30,
+     "sku": "8710000000215",
+     "vendor_sku": "2015",
+     "description": "Vine tomatoes, class I",
+     "quantity": "500",
+     "unit": "kg",
+     "unit_price": "2.15"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7024",
+     "po_line": 10,
+     "quantity": "350",
+     "received_on": "2026-12-06"
+    },
+    {
+     "receipt_no": "GR7025",
+     "po_line": 20,
+     "quantity": "90",
+     "received_on": "2026-12-06"
+    },
+    {
+     "receipt_no": "GR7026",
+     "po_line": 30,
+     "quantity": "500",
+     "received_on": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0013",
+   "vendor_id": "V-51040",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000451",
+     "vendor_sku": "K-2101",
+     "description": "Sunflower oil 1 l",
+     "quantity": "500",
+     "unit": "ea",
+     "unit_price": "2.05"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7027",
+     "po_line": 10,
+     "quantity": "500",
+     "received_on": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0014",
+   "vendor_id": "V-51040",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000451",
+     "vendor_sku": "K-2101",
+     "description": "Sunflower oil 1 l",
+     "quantity": "640",
+     "unit": "ea",
+     "unit_price": "2.05"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7028",
+     "po_line": 10,
+     "quantity": "640",
+     "received_on": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0015",
+   "vendor_id": "V-51010",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-11-19",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000130",
+     "vendor_sku": "ZV-205",
+     "description": "Mussels, live",
+     "quantity": "500",
+     "unit": "kg",
+     "unit_price": "4.35"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7029",
+     "po_line": 10,
+     "quantity": "460",
+     "received_on": "2026-11-25"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0016",
+   "vendor_id": "V-51060",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-21",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000642",
+     "vendor_sku": "LV-C403",
+     "description": "Shipping carton 400 x 300 mm",
+     "quantity": "6000",
+     "unit": "ea",
+     "unit_price": "0.62"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7030",
+     "po_line": 10,
+     "quantity": "2500",
+     "received_on": "2026-11-04"
+    },
+    {
+     "receipt_no": "GR7031",
+     "po_line": 10,
+     "quantity": "2000",
+     "received_on": "2026-11-18"
+    },
+    {
+     "receipt_no": "GR7032",
+     "po_line": 10,
+     "quantity": "1500",
+     "received_on": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0017",
+   "vendor_id": "V-51050",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-26",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000529",
+     "vendor_sku": "NF-0425",
+     "description": "French fries 9 mm, frozen, 2.5 kg bag",
+     "quantity": "800",
+     "unit": "ea",
+     "unit_price": "4.25"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7033",
+     "po_line": 10,
+     "quantity": "300",
+     "received_on": "2026-11-12"
+    },
+    {
+     "receipt_no": "GR7034",
+     "po_line": 10,
+     "quantity": "250",
+     "received_on": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0018",
+   "vendor_id": "V-51050",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000550",
+     "vendor_sku": "NF-0719",
+     "description": "Raw shrimp 16/20, frozen",
+     "quantity": "500",
+     "unit": "kg",
+     "unit_price": "12.6"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7035",
+     "po_line": 10,
+     "quantity": "530",
+     "received_on": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0019",
+   "vendor_id": "V-51010",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-11-28",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000123",
+     "vendor_sku": "ZV-120",
+     "description": "Cod loin, fresh",
+     "quantity": "300",
+     "unit": "kg",
+     "unit_price": "21.4"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7036",
+     "po_line": 10,
+     "quantity": "284.5",
+     "received_on": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0020",
+   "vendor_id": "V-51030",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000314",
+     "vendor_sku": "MS-P01",
+     "description": "Penne rigate 500 g",
+     "quantity": "2880",
+     "unit": "ea",
+     "unit_price": "0.84"
+    },
+    {
+     "line_no": 20,
+     "sku": "8710000000352",
+     "vendor_sku": "MS-O10",
+     "description": "Extra virgin olive oil 1 l",
+     "quantity": "360",
+     "unit": "ea",
+     "unit_price": "6.9"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7037",
+     "po_line": 10,
+     "quantity": "2880",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7038",
+     "po_line": 20,
+     "quantity": "360",
+     "received_on": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0021",
+   "vendor_id": "V-51030",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000001401",
+     "vendor_sku": "MS-X01",
+     "description": "Spaghetti 500 g",
+     "quantity": "720",
+     "unit": "ea",
+     "unit_price": "0.79"
+    },
+    {
+     "line_no": 20,
+     "sku": "8710000001402",
+     "vendor_sku": "MS-X02",
+     "description": "Linguine 500 g",
+     "quantity": "480",
+     "unit": "ea",
+     "unit_price": "0.86"
+    },
+    {
+     "line_no": 30,
+     "sku": "8710000001403",
+     "vendor_sku": "MS-X03",
+     "description": "Rigatoni 500 g",
+     "quantity": "480",
+     "unit": "ea",
+     "unit_price": "0.88"
+    },
+    {
+     "line_no": 40,
+     "sku": "8710000001404",
+     "vendor_sku": "MS-X04",
+     "description": "Tagliatelle nests 250 g",
+     "quantity": "360",
+     "unit": "ea",
+     "unit_price": "1.12"
+    },
+    {
+     "line_no": 50,
+     "sku": "8710000001405",
+     "vendor_sku": "MS-X05",
+     "description": "Lasagne sheets 500 g",
+     "quantity": "240",
+     "unit": "ea",
+     "unit_price": "1.38"
+    },
+    {
+     "line_no": 60,
+     "sku": "8710000001406",
+     "vendor_sku": "MS-X06",
+     "description": "Risoni 500 g",
+     "quantity": "240",
+     "unit": "ea",
+     "unit_price": "0.91"
+    },
+    {
+     "line_no": 70,
+     "sku": "8710000001407",
+     "vendor_sku": "MS-X07",
+     "description": "Couscous 1 kg",
+     "quantity": "180",
+     "unit": "ea",
+     "unit_price": "1.64"
+    },
+    {
+     "line_no": 80,
+     "sku": "8710000001408",
+     "vendor_sku": "MS-X08",
+     "description": "Polenta 1 kg",
+     "quantity": "120",
+     "unit": "ea",
+     "unit_price": "1.47"
+    },
+    {
+     "line_no": 90,
+     "sku": "8710000001409",
+     "vendor_sku": "MS-X09",
+     "description": "Arborio rice 1 kg",
+     "quantity": "300",
+     "unit": "ea",
+     "unit_price": "2.35"
+    },
+    {
+     "line_no": 100,
+     "sku": "8710000001410",
+     "vendor_sku": "MS-X10",
+     "description": "Carnaroli rice 1 kg",
+     "quantity": "180",
+     "unit": "ea",
+     "unit_price": "2.78"
+    },
+    {
+     "line_no": 110,
+     "sku": "8710000001411",
+     "vendor_sku": "MS-X11",
+     "description": "Peeled tomatoes 400 g tin",
+     "quantity": "960",
+     "unit": "ea",
+     "unit_price": "0.69"
+    },
+    {
+     "line_no": 120,
+     "sku": "8710000001412",
+     "vendor_sku": "MS-X12",
+     "description": "Cherry tomatoes 400 g tin",
+     "quantity": "600",
+     "unit": "ea",
+     "unit_price": "0.83"
+    },
+    {
+     "line_no": 130,
+     "sku": "8710000001413",
+     "vendor_sku": "MS-X13",
+     "description": "Tomato paste 200 g tube",
+     "quantity": "240",
+     "unit": "ea",
+     "unit_price": "1.06"
+    },
+    {
+     "line_no": 140,
+     "sku": "8710000001414",
+     "vendor_sku": "MS-X14",
+     "description": "Borlotti beans 400 g tin",
+     "quantity": "480",
+     "unit": "ea",
+     "unit_price": "0.71"
+    },
+    {
+     "line_no": 150,
+     "sku": "8710000001415",
+     "vendor_sku": "MS-X15",
+     "description": "Cannellini beans 400 g tin",
+     "quantity": "480",
+     "unit": "ea",
+     "unit_price": "0.67"
+    },
+    {
+     "line_no": 160,
+     "sku": "8710000001416",
+     "vendor_sku": "MS-X16",
+     "description": "Lentils 400 g tin",
+     "quantity": "360",
+     "unit": "ea",
+     "unit_price": "0.74"
+    },
+    {
+     "line_no": 170,
+     "sku": "8710000001417",
+     "vendor_sku": "MS-X17",
+     "description": "Farfalle 500 g",
+     "quantity": "360",
+     "unit": "ea",
+     "unit_price": "0.93"
+    },
+    {
+     "line_no": 180,
+     "sku": "8710000001418",
+     "vendor_sku": "MS-X18",
+     "description": "Capers in brine 100 g",
+     "quantity": "144",
+     "unit": "ea",
+     "unit_price": "1.18"
+    },
+    {
+     "line_no": 190,
+     "sku": "8710000001419",
+     "vendor_sku": "MS-X19",
+     "description": "Green pesto 190 g",
+     "quantity": "288",
+     "unit": "ea",
+     "unit_price": "1.89"
+    },
+    {
+     "line_no": 200,
+     "sku": "8710000001420",
+     "vendor_sku": "MS-X20",
+     "description": "Red pesto 190 g",
+     "quantity": "192",
+     "unit": "ea",
+     "unit_price": "1.94"
+    },
+    {
+     "line_no": 210,
+     "sku": "8710000001421",
+     "vendor_sku": "MS-X21",
+     "description": "Balsamic vinegar 500 ml",
+     "quantity": "168",
+     "unit": "ea",
+     "unit_price": "2.65"
+    },
+    {
+     "line_no": 220,
+     "sku": "8710000001422",
+     "vendor_sku": "MS-X22",
+     "description": "Dried oregano 50 g",
+     "quantity": "120",
+     "unit": "ea",
+     "unit_price": "0.98"
+    },
+    {
+     "line_no": 230,
+     "sku": "8710000001423",
+     "vendor_sku": "MS-X23",
+     "description": "Grissini 125 g",
+     "quantity": "300",
+     "unit": "ea",
+     "unit_price": "0.77"
+    },
+    {
+     "line_no": 240,
+     "sku": "8710000001424",
+     "vendor_sku": "MS-X24",
+     "description": "Sun-dried tomatoes 280 g",
+     "quantity": "144",
+     "unit": "ea",
+     "unit_price": "2.42"
+    },
+    {
+     "line_no": 250,
+     "sku": "8710000001425",
+     "vendor_sku": "MS-X25",
+     "description": "Artichoke hearts 280 g",
+     "quantity": "144",
+     "unit": "ea",
+     "unit_price": "2.58"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7039",
+     "po_line": 10,
+     "quantity": "720",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7040",
+     "po_line": 20,
+     "quantity": "480",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7041",
+     "po_line": 30,
+     "quantity": "480",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7042",
+     "po_line": 40,
+     "quantity": "360",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7043",
+     "po_line": 50,
+     "quantity": "240",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7044",
+     "po_line": 60,
+     "quantity": "240",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7045",
+     "po_line": 70,
+     "quantity": "180",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7046",
+     "po_line": 80,
+     "quantity": "120",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7047",
+     "po_line": 90,
+     "quantity": "300",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7048",
+     "po_line": 100,
+     "quantity": "180",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7049",
+     "po_line": 110,
+     "quantity": "960",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7050",
+     "po_line": 120,
+     "quantity": "600",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7051",
+     "po_line": 130,
+     "quantity": "240",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7052",
+     "po_line": 140,
+     "quantity": "480",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7053",
+     "po_line": 150,
+     "quantity": "480",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7054",
+     "po_line": 160,
+     "quantity": "360",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7055",
+     "po_line": 170,
+     "quantity": "360",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7056",
+     "po_line": 180,
+     "quantity": "144",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7057",
+     "po_line": 190,
+     "quantity": "288",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7058",
+     "po_line": 200,
+     "quantity": "192",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7059",
+     "po_line": 210,
+     "quantity": "168",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7060",
+     "po_line": 220,
+     "quantity": "120",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7061",
+     "po_line": 230,
+     "quantity": "300",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7062",
+     "po_line": 240,
+     "quantity": "144",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7063",
+     "po_line": 250,
+     "quantity": "144",
+     "received_on": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0022",
+   "vendor_id": "V-51060",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000611",
+     "vendor_sku": "LV-F380",
+     "description": "Lidding film 380 mm, roll",
+     "quantity": "24",
+     "unit": "ea",
+     "unit_price": "38.5"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7064",
+     "po_line": 10,
+     "quantity": "24",
+     "received_on": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0023",
+   "vendor_id": "V-51060",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000659",
+     "vendor_sku": "LV-K050",
+     "description": "Packing tape 50 mm, roll",
+     "quantity": "288",
+     "unit": "ea",
+     "unit_price": "1.9"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7065",
+     "po_line": 10,
+     "quantity": "288",
+     "received_on": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0024",
+   "vendor_id": "V-51060",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000635",
+     "vendor_sku": "LV-E100",
+     "description": "Thermal label 100 x 150 mm",
+     "quantity": "25000",
+     "unit": "ea",
+     "unit_price": "0.0385"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7066",
+     "po_line": 10,
+     "quantity": "25000",
+     "received_on": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0025",
+   "vendor_id": "V-51060",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000628",
+     "vendor_sku": "LV-T187",
+     "description": "Meal tray 187 x 137 mm",
+     "quantity": "36000",
+     "unit": "ea",
+     "unit_price": "0.084"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7067",
+     "po_line": 10,
+     "quantity": "36000",
+     "received_on": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0026",
+   "vendor_id": "V-51030",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000338",
+     "vendor_sku": "MS-T07",
+     "description": "Tomato passata 700 g",
+     "quantity": "960",
+     "unit": "ea",
+     "unit_price": "1.15"
+    },
+    {
+     "line_no": 20,
+     "sku": "8710000000345",
+     "vendor_sku": "MS-L02",
+     "description": "Chickpeas 400 g tin",
+     "quantity": "1800",
+     "unit": "ea",
+     "unit_price": "0.62"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7068",
+     "po_line": 10,
+     "quantity": "960",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7069",
+     "po_line": 20,
+     "quantity": "1800",
+     "received_on": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0027",
+   "vendor_id": "V-51040",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000420",
+     "vendor_sku": "K-1410",
+     "description": "Peanut butter 350 g",
+     "quantity": "600",
+     "unit": "ea",
+     "unit_price": "2.4"
+    },
+    {
+     "line_no": 20,
+     "sku": "8710000000413",
+     "vendor_sku": "K-1001",
+     "description": "Rolled oats 1 kg",
+     "quantity": "720",
+     "unit": "ea",
+     "unit_price": "1.95"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7070",
+     "po_line": 10,
+     "quantity": "600",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7071",
+     "po_line": 20,
+     "quantity": "720",
+     "received_on": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0028",
+   "vendor_id": "V-51050",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000512",
+     "vendor_sku": "NF-0410",
+     "description": "Garden peas, frozen, 2.5 kg bag",
+     "quantity": "480",
+     "unit": "ea",
+     "unit_price": "3.9"
+    },
+    {
+     "line_no": 20,
+     "sku": "8710000000543",
+     "vendor_sku": "NF-0533",
+     "description": "Forest berry mix, frozen, 1 kg bag",
+     "quantity": "360",
+     "unit": "ea",
+     "unit_price": "5.6"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7072",
+     "po_line": 10,
+     "quantity": "480",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7073",
+     "po_line": 20,
+     "quantity": "360",
+     "received_on": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0029",
+   "vendor_id": "V-51010",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-11-30",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000116",
+     "vendor_sku": "ZV-110",
+     "description": "Salmon fillet, skin on",
+     "quantity": "95",
+     "unit": "kg",
+     "unit_price": "17.8"
+    },
+    {
+     "line_no": 20,
+     "sku": "8710000000130",
+     "vendor_sku": "ZV-205",
+     "description": "Mussels, live",
+     "quantity": "210",
+     "unit": "kg",
+     "unit_price": "4.35"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7074",
+     "po_line": 10,
+     "quantity": "95",
+     "received_on": "2026-12-05"
+    },
+    {
+     "receipt_no": "GR7075",
+     "po_line": 20,
+     "quantity": "210",
+     "received_on": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0030",
+   "vendor_id": "V-51020",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-11-15",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000222",
+     "vendor_sku": "2040",
+     "description": "Spinach, washed",
+     "quantity": "400",
+     "unit": "kg",
+     "unit_price": "4.6"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7076",
+     "po_line": 10,
+     "quantity": "160",
+     "received_on": "2026-11-21"
+    },
+    {
+     "receipt_no": "GR7077",
+     "po_line": 10,
+     "quantity": "240",
+     "received_on": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0031",
+   "vendor_id": "V-51040",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000001601",
+     "vendor_sku": "K-501",
+     "description": "Muesli with raisins 750 g",
+     "quantity": "240",
+     "unit": "ea",
+     "unit_price": "2.85"
+    },
+    {
+     "line_no": 20,
+     "sku": "8710000001602",
+     "vendor_sku": "K-502",
+     "description": "Corn flakes 500 g",
+     "quantity": "360",
+     "unit": "ea",
+     "unit_price": "1.62"
+    },
+    {
+     "line_no": 30,
+     "sku": "8710000001603",
+     "vendor_sku": "K-503",
+     "description": "Wheat flour 1 kg",
+     "quantity": "600",
+     "unit": "ea",
+     "unit_price": "0.74"
+    },
+    {
+     "line_no": 40,
+     "sku": "8710000001604",
+     "vendor_sku": "K-504",
+     "description": "Cane sugar 1 kg",
+     "quantity": "360",
+     "unit": "ea",
+     "unit_price": "1.28"
+    },
+    {
+     "line_no": 50,
+     "sku": "8710000001605",
+     "vendor_sku": "K-505",
+     "description": "Honey 450 g",
+     "quantity": "180",
+     "unit": "ea",
+     "unit_price": "3.45"
+    },
+    {
+     "line_no": 60,
+     "sku": "8710000001606",
+     "vendor_sku": "K-506",
+     "description": "Strawberry jam 340 g",
+     "quantity": "240",
+     "unit": "ea",
+     "unit_price": "1.76"
+    },
+    {
+     "line_no": 70,
+     "sku": "8710000001607",
+     "vendor_sku": "K-507",
+     "description": "Rice cakes 130 g",
+     "quantity": "300",
+     "unit": "ea",
+     "unit_price": "0.94"
+    },
+    {
+     "line_no": 80,
+     "sku": "8710000001608",
+     "vendor_sku": "K-508",
+     "description": "Brown lentils 500 g",
+     "quantity": "180",
+     "unit": "ea",
+     "unit_price": "1.36"
+    },
+    {
+     "line_no": 90,
+     "sku": "8710000001609",
+     "vendor_sku": "K-509",
+     "description": "Mustard 370 g",
+     "quantity": "240",
+     "unit": "ea",
+     "unit_price": "0.89"
+    },
+    {
+     "line_no": 100,
+     "sku": "8710000001610",
+     "vendor_sku": "K-510",
+     "description": "White vinegar 1 l",
+     "quantity": "180",
+     "unit": "ea",
+     "unit_price": "0.71"
+    },
+    {
+     "line_no": 110,
+     "sku": "8710000001611",
+     "vendor_sku": "K-511",
+     "description": "Vegetable stock 100 g",
+     "quantity": "144",
+     "unit": "ea",
+     "unit_price": "1.55"
+    },
+    {
+     "line_no": 120,
+     "sku": "8710000001612",
+     "vendor_sku": "K-512",
+     "description": "Sea salt 500 g",
+     "quantity": "240",
+     "unit": "ea",
+     "unit_price": "0.58"
+    },
+    {
+     "line_no": 130,
+     "sku": "8710000001613",
+     "vendor_sku": "K-513",
+     "description": "Cocoa powder 250 g",
+     "quantity": "96",
+     "unit": "ea",
+     "unit_price": "3.12"
+    },
+    {
+     "line_no": 140,
+     "sku": "8710000001614",
+     "vendor_sku": "K-514",
+     "description": "Almond drink 1 l",
+     "quantity": "480",
+     "unit": "ea",
+     "unit_price": "1.49"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7078",
+     "po_line": 10,
+     "quantity": "240",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7079",
+     "po_line": 20,
+     "quantity": "360",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7080",
+     "po_line": 30,
+     "quantity": "600",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7081",
+     "po_line": 40,
+     "quantity": "360",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7082",
+     "po_line": 50,
+     "quantity": "180",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7083",
+     "po_line": 60,
+     "quantity": "240",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7084",
+     "po_line": 70,
+     "quantity": "300",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7085",
+     "po_line": 80,
+     "quantity": "180",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7086",
+     "po_line": 90,
+     "quantity": "240",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7087",
+     "po_line": 100,
+     "quantity": "180",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7088",
+     "po_line": 110,
+     "quantity": "144",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7089",
+     "po_line": 120,
+     "quantity": "240",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7090",
+     "po_line": 130,
+     "quantity": "96",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7091",
+     "po_line": 140,
+     "quantity": "480",
+     "received_on": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0032",
+   "vendor_id": "V-51020",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-11-29",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000215",
+     "vendor_sku": "2015",
+     "description": "Vine tomatoes, class I",
+     "quantity": "420",
+     "unit": "kg",
+     "unit_price": "2.15"
+    },
+    {
+     "line_no": 20,
+     "sku": "8710000000246",
+     "vendor_sku": "2033",
+     "description": "Leek, trimmed",
+     "quantity": "260",
+     "unit": "kg",
+     "unit_price": "1.35"
+    },
+    {
+     "line_no": 30,
+     "sku": "8710000000239",
+     "vendor_sku": "2112",
+     "description": "Strawberries, class I",
+     "quantity": "65",
+     "unit": "kg",
+     "unit_price": "6.8"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7092",
+     "po_line": 10,
+     "quantity": "420",
+     "received_on": "2026-12-05"
+    },
+    {
+     "receipt_no": "GR7093",
+     "po_line": 20,
+     "quantity": "260",
+     "received_on": "2026-12-05"
+    },
+    {
+     "receipt_no": "GR7094",
+     "po_line": 30,
+     "quantity": "65",
+     "received_on": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0033",
+   "vendor_id": "V-51040",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000437",
+     "vendor_sku": "K-3100",
+     "description": "Apple juice 1 l",
+     "quantity": "960",
+     "unit": "ea",
+     "unit_price": "1.1"
+    },
+    {
+     "line_no": 20,
+     "sku": "8710000000451",
+     "vendor_sku": "K-2101",
+     "description": "Sunflower oil 1 l",
+     "quantity": "300",
+     "unit": "ea",
+     "unit_price": "2.05"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7095",
+     "po_line": 10,
+     "quantity": "960",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7096",
+     "po_line": 20,
+     "quantity": "300",
+     "received_on": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0034",
+   "vendor_id": "V-51070",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000727",
+     "vendor_sku": "TVC-41",
+     "description": "Gift carton, festive",
+     "quantity": "1500",
+     "unit": "ea",
+     "unit_price": "0.78"
+    }
+   ],
+   "goods_receipts": []
+  },
+  {
+   "po_number": "PO/26/0035",
+   "vendor_id": "V-51070",
+   "currency": "GBP",
+   "status": "closed",
+   "order_date": "2026-09-26",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000710",
+     "vendor_sku": "TVC-22",
+     "description": "Printed meal sleeve, 4 colour",
+     "quantity": "24000",
+     "unit": "ea",
+     "unit_price": "0.145"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7097",
+     "po_line": 10,
+     "quantity": "15000",
+     "received_on": "2026-10-18"
+    },
+    {
+     "receipt_no": "GR7098",
+     "po_line": 10,
+     "quantity": "9000",
+     "received_on": "2026-11-25"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0036",
+   "vendor_id": "V-51070",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000727",
+     "vendor_sku": "TVC-41",
+     "description": "Gift carton, festive",
+     "quantity": "4200",
+     "unit": "ea",
+     "unit_price": "0.78"
+    },
+    {
+     "line_no": 20,
+     "sku": "8710000000710",
+     "vendor_sku": "TVC-22",
+     "description": "Printed meal sleeve, 4 colour",
+     "quantity": "12000",
+     "unit": "ea",
+     "unit_price": "0.145"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7099",
+     "po_line": 10,
+     "quantity": "4200",
+     "received_on": "2026-12-03"
+    },
+    {
+     "receipt_no": "GR7100",
+     "po_line": 20,
+     "quantity": "12000",
+     "received_on": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0037",
+   "vendor_id": "V-51030",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-26",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000352",
+     "vendor_sku": "MS-O10",
+     "description": "Extra virgin olive oil 1 l",
+     "quantity": "480",
+     "unit": "ea",
+     "unit_price": "6.9"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7101",
+     "po_line": 10,
+     "quantity": "480",
+     "received_on": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "po_number": "PO/26/0038",
+   "vendor_id": "V-51010",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-12-02",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "8710000000147",
+     "vendor_sku": "ZV-131",
+     "description": "Plaice fillet",
+     "quantity": "140",
+     "unit": "kg",
+     "unit_price": "11.9"
+    },
+    {
+     "line_no": 20,
+     "sku": "8710000000116",
+     "vendor_sku": "ZV-110",
+     "description": "Salmon fillet, skin on",
+     "quantity": "60",
+     "unit": "kg",
+     "unit_price": "17.8"
+    }
+   ],
+   "goods_receipts": [
+    {
+     "receipt_no": "GR7102",
+     "po_line": 10,
+     "quantity": "143.5",
+     "received_on": "2026-12-08"
+    },
+    {
+     "receipt_no": "GR7103",
+     "po_line": 20,
+     "quantity": "58.8",
+     "received_on": "2026-12-08"
+    }
+   ]
+  }
+ ],
+ "earlier_invoices": [
+  {
+   "vendor_id": "V-51040",
+   "invoice_number": "KS-26-2281",
+   "invoice_date": "2026-11-07",
+   "gross_total": "863.28",
+   "currency": "EUR",
+   "po_number": "PO/26/0007",
+   "po_line": 10,
+   "quantity": "600"
+  },
+  {
+   "vendor_id": "V-51040",
+   "invoice_number": "KS-26-2337",
+   "invoice_date": "2026-11-21",
+   "gross_total": "863.28",
+   "currency": "EUR",
+   "po_number": "PO/26/0007",
+   "po_line": 10,
+   "quantity": "600"
+  },
+  {
+   "vendor_id": "V-51010",
+   "invoice_number": "ZV-61877",
+   "invoice_date": "2026-11-26",
+   "gross_total": "2370.75",
+   "currency": "EUR",
+   "po_number": "PO/26/0015",
+   "po_line": 10,
+   "quantity": "500"
+  },
+  {
+   "vendor_id": "V-51060",
+   "invoice_number": "260-7502",
+   "invoice_date": "2026-11-06",
+   "gross_total": "1875.5",
+   "currency": "EUR",
+   "po_number": "PO/26/0016",
+   "po_line": 10,
+   "quantity": "2500"
+  },
+  {
+   "vendor_id": "V-51060",
+   "invoice_number": "260-7611",
+   "invoice_date": "2026-11-20",
+   "gross_total": "1500.4",
+   "currency": "EUR",
+   "po_number": "PO/26/0016",
+   "po_line": 10,
+   "quantity": "2000"
+  },
+  {
+   "vendor_id": "V-51050",
+   "invoice_number": "RE-2026-11640",
+   "invoice_date": "2026-11-13",
+   "gross_total": "1275",
+   "currency": "EUR",
+   "po_number": "PO/26/0017",
+   "po_line": 10,
+   "quantity": "300"
+  },
+  {
+   "vendor_id": "V-51020",
+   "invoice_number": "VG-118204",
+   "invoice_date": "2026-11-23",
+   "gross_total": "802.24",
+   "currency": "EUR",
+   "po_number": "PO/26/0030",
+   "po_line": 10,
+   "quantity": "160"
+  },
+  {
+   "vendor_id": "V-51070",
+   "invoice_number": "INV-40611",
+   "invoice_date": "2026-10-20",
+   "gross_total": "2175",
+   "currency": "GBP",
+   "po_number": "PO/26/0035",
+   "po_line": 10,
+   "quantity": "15000"
+  },
+  {
+   "vendor_id": "V-51030",
+   "invoice_number": "2026/1641",
+   "invoice_date": "2026-11-15",
+   "gross_total": "3312",
+   "currency": "EUR",
+   "po_number": "PO/26/0037",
+   "po_line": 10,
+   "quantity": "480"
+  }
+ ]
+}

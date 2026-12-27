@@ -1,0 +1,71 @@
+[
+ {
+  "id": 17,
+  "answers": {
+   "lines": [],
+   "charges": [
+    {
+     "number": 1,
+     "order_line": null
+    },
+    {
+     "number": 2,
+     "order_line": null
+    },
+    {
+     "number": 3,
+     "order_line": null
+    }
+   ],
+   "rules": []
+  }
+ },
+ {
+  "id": 40,
+  "answers": {
+   "lines": [],
+   "charges": [],
+   "rules": [
+    {
+     "number": 1,
+     "applies": true,
+     "reason": "The invoice sells a 14 inch laptop, which is hardware."
+    }
+   ]
+  }
+ },
+ {
+  "id": 46,
+  "answers": {
+   "lines": [],
+   "charges": [
+    {
+     "number": 1,
+     "order_line": null
+    }
+   ],
+   "rules": []
+  }
+ },
+ {
+  "id": 84,
+  "answers": {
+   "lines": [],
+   "charges": [
+    {
+     "number": 1,
+     "order_line": null
+    },
+    {
+     "number": 2,
+     "order_line": null
+    },
+    {
+     "number": 3,
+     "order_line": null
+    }
+   ],
+   "rules": []
+  }
+ }
+]

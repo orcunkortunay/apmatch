@@ -1,0 +1,2 @@
+po_number,line_no,sku,vendor_sku,description,quantity,unit,unit_price
+PO-1,1,ABC-1,,Sample part,10,ea,25.00

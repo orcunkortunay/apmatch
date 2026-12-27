@@ -1,0 +1,6 @@
+# Keep files byte for byte. Git would otherwise change line endings, which breaks PDFs.
+* text=auto eol=lf
+*.pdf binary
+*.db binary
+*.zip binary
+*.png binary
