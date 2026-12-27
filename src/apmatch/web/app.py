@@ -1,13 +1,15 @@
 """Web screen and JSON API.
 
 As soon as a user is entered ('apmatch user add'), everyone has to sign in, and names and roles come from the login.
-Without users, the server only answers on this computer (see docs/ADAPTING.md).
+Without users, the server only answers on this computer (see docs/SERVER.md).
 """
 
 from __future__ import annotations
 
 import csv
 import io
+import logging
+import re
 import threading
 from collections import defaultdict
 from datetime import date
@@ -17,31 +19,54 @@ from typing import Annotated
 from urllib.parse import quote, urlparse
 
 from fastapi import Depends, FastAPI, File, Form, HTTPException, Request, UploadFile
+from fastapi import Path as InPath
 from fastapi.openapi.docs import get_swagger_ui_html
 from fastapi.responses import HTMLResponse, JSONResponse, RedirectResponse, Response
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
+from pydantic import BaseModel
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 
-from .. import __version__
+from .. import __version__, corrections
 from ..config import CompanyProfile, ConfigError, list_companies, load_profile
 from ..connectors import DataError
+from ..corrections import CorrectionError
 from ..figures import figures
 from ..llm import LLM, LLMError
-from ..models import Invoice, Outcome, Severity
-from ..normalize import fmt, fmt_qty, role_name
+from ..models import ExtractedDocument, Invoice, Outcome, Result, Severity
+from ..normalize import compact, fmt, fmt_qty, role_name
 from ..pipeline import Pipeline
-from ..store import UNDECIDED, Item, NotAllowed, Store, check_authority, or_higher, required_role
+from ..store import UNDECIDED, Item, NotAllowed, Outdated, Store, check_authority, or_higher, required_role
 from ..users import SESSION_HOURS, VIEWER, TooManyTries, User, Users
 
 MAX_BYTES = 15 * 1024 * 1024
 HERE = Path(__file__).parent
 COOKIE = "apmatch_session"
 LOCAL_HOSTS = ["localhost", "127.0.0.1"]
+LAST_DECIDED = 200  # older ones are found by searching
+WRONG_COLUMN = {"line.price": "price", "line.over_ordered": "ordered", "line.not_received": "received"}
+
+
+log = logging.getLogger(__name__)
+ItemId = Annotated[int, InPath(ge=1, lt=2**63)]  # what the database can hold
 
 
 class SignInFirst(Exception):
     pass
+
+
+class CorrectionInput(BaseModel):
+    """`values`: for example {"po_numbers": "4500000023", "line.1.quantity": "3"}. An empty text removes the value.
+    `actor` is only used if there is no login. `seen` is the last event that was looked at."""
+
+    values: dict[str, str | None]
+    actor: str = ""
+    seen: int | None = None
+
+
+async def _form(request: Request) -> dict[str, str]:
+    """Every field of a form. An invoice with 150 lines has more than the 1,000 that are allowed otherwise."""
+    return {name: value for name, value in (await request.form(max_fields=20_000)).items() if isinstance(value, str)}
 
 
 def create_app(
@@ -124,14 +149,16 @@ def create_app(
     def visible(user: User | None) -> list[str]:
         return [c for c in list_companies(companies) if user is None or c in user.roles]
 
-    def decide(request: Request, company: str, item_id: int, action: str, actor: str, role: str, comment: str) -> Item:
+    def decide(
+        request: Request, company: str, item_id: int, action: str, actor: str, role: str, comment: str, seen: int | None = None
+    ) -> Item:
         """With a login, the name and role in the form do not count."""
         profile, user = profile_of(company), request.state.user
         if user:
             actor, role = user.name, user.roles[company]
         elif profile.approval.four_eyes and action == "approve":
             raise NotAllowed("Two people have to take part here, which needs a login. Add users with: apmatch user add")
-        return store.decide(profile, item_id, action, actor, role, comment)
+        return store.decide(profile, item_id, action, actor, role, comment, seen)
 
     def process(request: Request, company: str, filename: str, content: bytes) -> tuple[Item, bool]:
         """Returns the queue entry, and whether it is new."""
@@ -152,23 +179,55 @@ def create_app(
                 raise HTTPException(500, str(exc)) from exc
             return store.add(content, result, request.state.user and request.state.user.name), True
 
+    def checked(company: str, item: Item, document: ExtractedDocument | None, with_all: bool) -> Result:
+        """Compare with today's ERP data. Reads no file again, unless it could not be read before."""
+        profile = profile_of(company)
+        try:
+            pipeline = Pipeline(profile, LLM.available(profile.llm) if use_llm else None)
+            history = lambda vendor: store.queued(company, vendor, item.id, with_all)  # noqa: E731
+            return pipeline.process(store.content(item), item.filename, history, document)
+        except (ConfigError, DataError, LLMError) as exc:
+            raise HTTPException(500, str(exc)) from exc
+
     def check_again(company: str, item_id: int) -> Item:
-        """Compare with today's ERP data, e.g. after a missing goods receipt was booked. Reads no file again."""
-        item, profile = item_of(company, item_id), profile_of(company)
-        if item.status not in UNDECIDED:
-            raise NotAllowed("Only invoices that are still open can be checked again.")
+        """For example after a missing goods receipt was booked."""
         with locks[company]:
-            try:
-                pipeline = Pipeline(profile, LLM.available(profile.llm) if use_llm else None)
-                result = pipeline.process(
-                    store.content(item),
-                    item.filename,
-                    lambda vendor: store.queued(company, vendor, before=item.id),
-                    item.result.document,
-                )
-            except (ConfigError, DataError, LLMError) as exc:
-                raise HTTPException(500, str(exc)) from exc
-            return store.update_result(item, result)
+            item = item_of(company, item_id)
+            if item.status not in UNDECIDED:
+                raise NotAllowed("Only invoices that are still open can be checked again.")
+            # Newer invoices did not count one that was blocked or had no vendor, so it has to look at them itself.
+            with_all = item.result.vendor_id is None or item.result.decision.outcome is Outcome.REJECT
+            result = checked(company, item, item.result.document, with_all)
+            return store.update_result(item, result, with_all=with_all)
+
+    def who(request: Request, actor: str) -> str:
+        """With a login, the name in the form does not count."""
+        name = request.state.user.name if request.state.user else " ".join(actor.split())
+        if not name or not name.isprintable():
+            raise NotAllowed("Enter your name. Every change is recorded.")
+        return name
+
+    def correct(request: Request, company: str, item_id: int, values: dict[str, str | None], actor: str, seen: int | None) -> Item:
+        """Change what was read, and check the invoice with the new values."""
+        actor = who(request, actor)
+        with locks[company]:
+            item = item_of(company, item_id)
+            if item.status not in UNDECIDED:
+                raise NotAllowed("Only invoices that are still open can be corrected.")
+            store.still_as_seen(item_id, seen)
+            document, changes = corrections.apply(item.result.document, values, actor)
+            if not changes:
+                raise CorrectionError("Nothing was changed.")
+            stopped = [f.title for f in item.result.findings if f.severity is Severity.BLOCK]
+            document.stopped_before = list(dict.fromkeys([*document.stopped_before, *stopped])) if document.corrections else []
+            return store.update_result(item, checked(company, item, document, True), actor, changes, seen)
+
+    def reopen(request: Request, company: str, item_id: int, actor: str, comment: str, seen: int | None = None) -> Item:
+        actor, comment = who(request, actor), comment.strip()
+        with locks[company]:
+            item = item_of(company, item_id)
+            store.may_reopen(item, actor, comment, seen)
+            return store.reopen(item, checked(company, item, item.result.document, True), actor, comment, seen)
 
     def page(
         request: Request, name: str, company: str, status_code: int = 200, **context: object
@@ -184,8 +243,6 @@ def create_app(
             "profile": profile,
             "company": company,
             "companies": names,
-            "Outcome": Outcome,
-            "Severity": Severity,
             "user": user,
             "may_act": user is None or user.roles[company] != VIEWER,
         }
@@ -234,36 +291,56 @@ def create_app(
             raise HTTPException(404, "There is no company here for you to see.")
         return RedirectResponse(f"/c/{known[0]}")
 
-    @app.get("/c/{company}", response_class=HTMLResponse, include_in_schema=False)
-    def queue(request: Request, company: str, show: str = "open", message: str = "") -> HTMLResponse:
+    def listing(request: Request, company: str, show: str, notes: list[str], q: str = "", status_code: int = 200) -> HTMLResponse:
         items = store.list(company)
-        order = {Outcome.REJECT: 0, Outcome.REVIEW: 1, Outcome.APPROVE: 2}
         waiting = sorted(
             (i for i in items if i.status in UNDECIDED),
-            key=lambda i: (order[i.result.decision.outcome], i.result.payment_due or date.max),
+            key=lambda i: (i.result.decision.outcome.rank, i.result.payment_due or date.max),
         )
         done = [i for i in items if i.status not in UNDECIDED]
         holds = {i.id: store.waiting_for(i.id) for i in waiting if i.status == "on_hold"}
-        counts = {o.value: sum(i.result.decision.outcome is o for i in waiting) for o in Outcome}
+        exported = store.exported(company)
+        if words := q.split():
+            show, shown = "found", [i for i in [*waiting, *done] if _found(i, words)]
+        else:
+            shown = done[:LAST_DECIDED] if show == "done" else waiting
         return page(
-            request, "queue.html", company, items=done if show == "done" else waiting, show=show, counts=counts,
-            waiting=len(waiting), done=len(done), message=message, holds=holds,
-            exported=store.exported(company), today=date.today(),
+            request, "queue.html", company, status_code, items=shown, show=show, q=q.strip(), limit=LAST_DECIDED,
+            waiting=len(waiting), done=len(done), notes=notes, holds=holds, exported=exported, today=date.today(),
+            to_export=sum(i.status == "approved" and i.id not in exported for i in done),
         )  # fmt: skip
 
-    @app.post("/c/{company}/upload", include_in_schema=False)
-    def upload_form(
-        request: Request, company: str, files: Annotated[list[UploadFile], File()]
-    ) -> RedirectResponse:
-        results = [process(request, company, f.filename or "invoice", f.file.read(MAX_BYTES + 1)) for f in files]
+    @app.get("/c/{company}", response_class=HTMLResponse, include_in_schema=False)
+    def queue(
+        request: Request, company: str, show: str = "open", q: str = "", added: int | None = None, known: int = 0, nothing_new: bool = False
+    ) -> HTMLResponse:
+        notes = [f"{added} added." + _were_here(known)] if added is not None else []
+        if nothing_new:
+            notes.append("Nothing new to export. Approved invoices are exported once.")
+        return listing(request, company, show, notes, q)
+
+    @app.post("/c/{company}/upload", include_in_schema=False, response_model=None)
+    def upload_form(request: Request, company: str, files: Annotated[list[UploadFile], File()]) -> Response:
+        """One bad file does not keep the others out."""
+        profile_of(company)
+        results, failed = [], []
+        for file in files:
+            name = file.filename or "invoice"
+            try:
+                results.append(process(request, company, name, file.file.read(MAX_BYTES + 1)))
+            except HTTPException as exc:
+                failed.append(f"{name} was not added. {exc.detail}")
+            except Exception:
+                log.exception("Could not process %s", name)
+                failed.append(f"{name} was not added. The program failed on this file, and the server log says why.")
+        added = sum(new for _, new in results)
+        if failed:
+            notes = [f"{added} added." + _were_here(len(results) - added)] if results else []
+            return listing(request, company, "open", notes + failed, status_code=200 if results else 400)
         if len(results) == 1:
             item, new = results[0]
             return RedirectResponse(f"/c/{company}/invoices/{item.id}{'' if new else '?known=1'}", 303)
-        added = sum(new for _, new in results)
-        text = f"{added} added." + (
-            f" {len(results) - added} were already here." if added < len(results) else ""
-        )
-        return RedirectResponse(f"/c/{company}?message={quote(text)}", 303)
+        return RedirectResponse(f"/c/{company}?added={added}&known={len(results) - added}", 303)
 
     def detail(
         request: Request,
@@ -272,7 +349,10 @@ def create_app(
         error: str = "",
         form: dict | None = None,
         known: bool = False,
+        given: dict[str, str] | None = None,
+        wrong: str = "",
     ) -> HTMLResponse:
+        """`error` belongs to the decision, `wrong` to the correction. `given` is what was typed into the correction."""
         item, user = item_of(company, item_id), request.state.user
         invoice = item.result.document.invoice if item.result.document else None
         may_approve = True
@@ -283,25 +363,32 @@ def create_app(
                 may_approve = False
         lines = list(zip(invoice.lines, item.result.matches, strict=True)) if invoice else []
         needed = required_role(profile_of(company), item.result)
-        flagged = {f.line_no for f in item.result.findings if f.line_no and f.severity is not Severity.INFO}
+        flagged: dict[int, set[str]] = {}  # line -> the columns that are wrong
+        for f in item.result.findings:
+            if f.line_no and f.severity is not Severity.INFO:
+                flagged.setdefault(f.line_no, set()).add(WRONG_COLUMN.get(f.code, "item"))
+        events = store.events(item_id)
         return page(
-            request, "detail.html", company, 400 if error else 200, item=item, r=item.result, invoice=invoice,
-            lines=lines, flagged=flagged, events=store.events(item_id), error=error, form=form or {}, known=known,
+            request, "detail.html", company, 400 if error or wrong else 200, item=item, r=item.result, invoice=invoice,
+            lines=lines, flagged=flagged, events=events, seen=events[-1].id, error=error, form=form or {}, known=known,
+            values={**corrections.values_of(invoice), **(given or {})}, correcting=given is not None, wrong=wrong,
+            fields=corrections,
             needed=needed, approver=or_higher(profile_of(company), needed), waiting_for=store.waiting_for(item_id),
             exported=store.exported(company).get(item_id), may_approve=may_approve, today=date.today(),
         )  # fmt: skip
 
     @app.get("/c/{company}/invoices/{item_id}", response_class=HTMLResponse, include_in_schema=False)
-    def show_invoice(request: Request, company: str, item_id: int, known: bool = False) -> HTMLResponse:
-        return detail(request, company, item_id, known=known)
+    def show_invoice(request: Request, company: str, item_id: ItemId, known: bool = False, order: str = "") -> HTMLResponse:
+        """`order`: opens the correction with this order number filled in."""
+        return detail(request, company, item_id, known=known, given={"po_numbers": order} if order else None)
 
     @app.post("/c/{company}/invoices/{item_id}", include_in_schema=False, response_model=None)
     def decide_form(
-        request: Request, company: str, item_id: int, action: Annotated[str, Form()], actor: Annotated[str, Form()] = "",
-        role: Annotated[str, Form()] = "", comment: Annotated[str, Form()] = "",
+        request: Request, company: str, item_id: ItemId, action: Annotated[str, Form()], actor: Annotated[str, Form()] = "",
+        role: Annotated[str, Form()] = "", comment: Annotated[str, Form()] = "", seen: Annotated[int | None, Form()] = None,
     ) -> Response:  # fmt: skip
         try:
-            decide(request, company, item_id, action, actor, role, comment)
+            decide(request, company, item_id, action, actor, role, comment, seen)
         except NotAllowed as exc:
             return detail(
                 request, company, item_id, str(exc), {"actor": actor, "role": role, "comment": comment}
@@ -309,15 +396,37 @@ def create_app(
         return RedirectResponse(f"/c/{company}/invoices/{item_id}", 303)
 
     @app.post("/c/{company}/invoices/{item_id}/check", include_in_schema=False, response_model=None)
-    def check_form(request: Request, company: str, item_id: int) -> Response:
+    def check_form(request: Request, company: str, item_id: ItemId) -> Response:
         try:
             check_again(company, item_id)
         except NotAllowed as exc:
             return detail(request, company, item_id, str(exc))
         return RedirectResponse(f"/c/{company}/invoices/{item_id}", 303)
 
+    @app.post("/c/{company}/invoices/{item_id}/correct", include_in_schema=False, response_model=None)
+    def correct_form(request: Request, company: str, item_id: ItemId, form: Annotated[dict[str, str], Depends(_form)]) -> Response:
+        actor, seen = form.pop("actor", ""), form.pop("seen", "")
+        try:
+            correct(request, company, item_id, form, actor, int(seen) if re.fullmatch(r"[0-9]{1,18}", seen) else None)
+        except Outdated as exc:  # with the old values filled in, saving again would undo the work of a colleague
+            return detail(request, company, item_id, form={"actor": actor}, given={}, wrong=str(exc))
+        except (NotAllowed, CorrectionError) as exc:
+            return detail(request, company, item_id, form={"actor": actor}, given=form, wrong=str(exc))
+        return RedirectResponse(f"/c/{company}/invoices/{item_id}", 303)
+
+    @app.post("/c/{company}/invoices/{item_id}/reopen", include_in_schema=False, response_model=None)
+    def reopen_form(
+        request: Request, company: str, item_id: ItemId, actor: Annotated[str, Form()] = "", comment: Annotated[str, Form()] = "",
+        seen: Annotated[int | None, Form()] = None,
+    ) -> Response:  # fmt: skip
+        try:
+            reopen(request, company, item_id, actor, comment, seen)
+        except NotAllowed as exc:
+            return detail(request, company, item_id, str(exc), {"actor": actor, "comment": comment})
+        return RedirectResponse(f"/c/{company}/invoices/{item_id}", 303)
+
     @app.get("/c/{company}/invoices/{item_id}/file", include_in_schema=False)
-    def original(company: str, item_id: int) -> Response:
+    def original(company: str, item_id: ItemId) -> Response:
         item = item_of(company, item_id)
         content = store.content(item)
         is_pdf = content.lstrip()[:4] == b"%PDF"
@@ -371,26 +480,48 @@ def create_app(
         return [i for i in store.list(company) if status in (None, i.status)]
 
     @app.get("/api/{company}/invoices/{item_id}")
-    def api_get(company: str, item_id: int) -> Item:
+    def api_get(company: str, item_id: ItemId) -> Item:
         return item_of(company, item_id)
 
     @app.post("/api/{company}/invoices/{item_id}/decision")
     def api_decide(
-        request: Request, company: str, item_id: int, action: Annotated[str, Form()], actor: Annotated[str, Form()] = "",
-        role: Annotated[str, Form()] = "", comment: Annotated[str, Form()] = "",
+        request: Request, company: str, item_id: ItemId, action: Annotated[str, Form()], actor: Annotated[str, Form()] = "",
+        role: Annotated[str, Form()] = "", comment: Annotated[str, Form()] = "", seen: Annotated[int | None, Form()] = None,
     ) -> Item:  # fmt: skip
         """`actor` and `role` are only used if there is no login."""
         item_of(company, item_id)
         try:
-            return decide(request, company, item_id, action, actor, role, comment)
+            return decide(request, company, item_id, action, actor, role, comment, seen)
         except NotAllowed as exc:
             raise HTTPException(403, str(exc)) from exc
 
     @app.post("/api/{company}/invoices/{item_id}/check")
-    def api_check(company: str, item_id: int) -> Item:
+    def api_check(company: str, item_id: ItemId) -> Item:
         """Check an open invoice again with current ERP data."""
         try:
             return check_again(company, item_id)
+        except NotAllowed as exc:
+            raise HTTPException(403, str(exc)) from exc
+
+    @app.post("/api/{company}/invoices/{item_id}/correct")
+    def api_correct(request: Request, company: str, item_id: ItemId, correction: CorrectionInput) -> Item:
+        """Change what was read, and check the invoice again. The history keeps the old values."""
+        try:
+            return correct(request, company, item_id, correction.values, correction.actor, correction.seen)
+        except NotAllowed as exc:
+            raise HTTPException(403, str(exc)) from exc
+        except CorrectionError as exc:
+            raise HTTPException(400, str(exc)) from exc
+
+    @app.post("/api/{company}/invoices/{item_id}/reopen")
+    def api_reopen(
+        request: Request, company: str, item_id: ItemId, comment: Annotated[str, Form()] = "", actor: Annotated[str, Form()] = "",
+        seen: Annotated[int | None, Form()] = None,
+    ) -> Item:  # fmt: skip
+        """Take a decision back, as long as the invoice was not exported."""
+        item_of(company, item_id)
+        try:
+            return reopen(request, company, item_id, actor, comment, seen)
         except NotAllowed as exc:
             raise HTTPException(403, str(exc)) from exc
 
@@ -405,8 +536,7 @@ def create_app(
         profile_of(company)
         if items := store.export(company):
             return _csv(items, store.exported(company), f"{company}-{date.today()}.csv")
-        text = "Nothing new to export. Approved invoices are exported once."
-        return RedirectResponse(f"/c/{company}?show=done&message={quote(text)}", 303)
+        return RedirectResponse(f"/c/{company}?show=done&nothing_new=1", 303)
 
     @app.get("/api/{company}/approved.csv")
     def api_approved(company: str) -> Response:
@@ -416,6 +546,19 @@ def create_app(
         return _csv(items, store.exported(company), f"{company}-all-approved.csv")
 
     return app
+
+
+def _were_here(number: int) -> str:
+    return f" {number} {'was' if number == 1 else 'were'} already here." if number else ""
+
+
+def _found(item: Item, words: list[str]) -> bool:
+    """Every word has to occur in the vendor, a number, an order, the amount or the file name. 01026416 finds 010-26416."""
+    inv = item.result.document.invoice if item.result.document else Invoice()
+    texts = [item.result.vendor_name, item.result.vendor_id, inv.vendor_name, inv.invoice_number, *corrections.order_numbers(inv),
+             None if inv.gross_total is None else fmt(inv.gross_total), item.filename]  # fmt: skip
+    plain, codes = "\n".join(t for t in texts if t).casefold(), [compact(t) for t in texts]
+    return all(w.casefold() in plain or (compact(w) and any(compact(w) in code for code in codes)) for w in words)
 
 
 def _csv(items: list[Item], exported: dict[int, str], filename: str) -> Response:

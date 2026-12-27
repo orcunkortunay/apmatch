@@ -7,8 +7,6 @@ import sqlite3
 from datetime import timedelta
 from decimal import Decimal
 
-import pytest
-from fastapi.testclient import TestClient
 from render import cii
 
 from apmatch.config import Prices
@@ -17,24 +15,6 @@ from apmatch.store import Store
 from apmatch.web import app as web
 from conftest import COMPANIES, TODAY
 from test_rules import gold
-
-
-@pytest.fixture
-def client(tmp_path, monkeypatch):
-    real = web.Pipeline
-    monkeypatch.setattr(web, "Pipeline", lambda profile, llm=None: real(profile, llm, TODAY))
-    return TestClient(web.create_app(COMPANIES, tmp_path, use_llm=False), "http://localhost", follow_redirects=False)
-
-
-@pytest.fixture
-def send(client, case):
-    def upload(company, name):
-        data, filename = case(company, name)
-        response = client.post(f"/api/{company}/invoices", files={"file": (filename, data)})
-        assert response.status_code in (200, 201), response.text
-        return response.json()
-
-    return upload
 
 
 def decide(client, item, action="approve", role="cfo", actor="A. Reviewer", comment="", company="nordwerk"):
@@ -172,6 +152,21 @@ def test_serious_findings_come_first(client, send):
     assert "Do not pay" in text and "Approval needs: CFO." in text
 
 
+def test_the_wrong_number_is_marked(client, send):
+    for name, column in (("price_too_high", "206.08"), ("short_delivery", "90")):
+        page = client.get(f"/c/nordwerk/invoices/{send('nordwerk', name)['id']}").text
+        assert [re.sub(r"<.*", "", x) for x in re.findall(r'class="num wrong">([^\n]*)', page)] == [column], name
+
+
+def test_list_is_grouped_by_urgency(client, send):
+    for name in ("clean", "price_too_high", "bank_account_changed"):
+        send("nordwerk", name)
+    page = client.get("/c/nordwerk").text
+    groups = re.findall(r'scope="rowgroup">([^<]+)', page)
+    assert groups == ["Do not pay", "Check first", "Ready to approve"]
+    assert "Export approved" not in page
+
+
 def test_companies_do_not_see_each_other(client, send):
     item = send("nordwerk", "clean")
     assert client.get("/api/brightdesk/invoices").json() == []
@@ -241,12 +236,13 @@ def test_figures(client, send):
     text = " ".join(text.split())
     assert "4 invoices checked, 3 decided, 1 waiting" in text
     assert "Decided as recommended 1 of 3" in text
+    assert "Time to decide under 1 day" in text
     assert "Approved although the program stopped it 1" in text
     assert "Stopped although the program recommended approval 1" in text
-    assert re.search(r"line\.price 1 1 1 100%", text) and re.search(r"vendor\.bank_mismatch 1 1 0 0%", text), text
+    assert "line.price 1 1 1 (100%)" in text and "vendor.bank_mismatch 1 1 0" in text
     held = Decimal(bank["result"]["decision"]["amount_base_currency"])
     assert f"Held back {held:,.2f} EUR" in text
-    assert "all invoices were checked by fixed rules" in text
+    assert "AI, per invoice" not in text  # none was used
 
 
 def test_figures_show_what_the_model_costs(client, send, tmp_path):

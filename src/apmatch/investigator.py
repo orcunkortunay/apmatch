@@ -159,6 +159,7 @@ _STEPS: dict[str, str] = {
     "document.bank_change_notice": "Security: verify the announced bank change by phone.",
     "duplicate.exact": "Accounts payable: compare with the earlier invoice and close this one if it is a copy.",
     "duplicate.possible": "Accounts payable: compare with the earlier invoice before continuing.",
+    "correction.compare": "Accounts payable: compare the values that were changed by hand with the document.",
     "order.missing": "Procurement: find the order, or have one approved afterwards.",
     "order.not_found": "Procurement: ask the vendor for the correct order number.",
     "order.other_vendor": "Security: clarify why the invoice names another vendor's order.",

@@ -3,7 +3,7 @@
 services:
   apmatch:
     build: .
-    ports: ["127.0.0.1:8000:8000"] # only this computer. For others, put a proxy with HTTPS in front (docs/ADAPTING.md)
+    ports: ["127.0.0.1:8000:8000"] # only this computer. For others, put a proxy with HTTPS in front (docs/SERVER.md)
     environment: [ANTHROPIC_API_KEY] # without a key, invoices are read by fixed rules
     volumes:
       - ./companies:/app/companies:ro

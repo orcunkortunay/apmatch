@@ -130,9 +130,11 @@ def second_check(data: bytes, ctx: Context, connector: Connector, llm: LLM, toda
         facts=_facts(ctx),
     )
     records = json.dumps(_records(ctx, connector), ensure_ascii=False)
+    changed = [f"{c.label}: {c.after or 'removed'}" for c in ctx.document.corrections]
+    by_hand = f"\n\nA colleague corrected what was read, or added what is missing: {'; '.join(changed)}." if changed else ""
     content = [
         _document(data, ctx),
-        {"type": "text", "text": f"The company's records that belong to this invoice:\n{records}\n\nCheck the invoice."},
+        {"type": "text", "text": f"The company's records that belong to this invoice:\n{records}{by_hand}\n\nCheck the invoice."},
     ]
     verdict = llm.parse(Verdict, system, content, profile.llm.second_check_effort)
     return SecondCheck(**verdict.model_dump())

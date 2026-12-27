@@ -7,43 +7,13 @@ import time
 
 import pytest
 import yaml
-from fastapi.testclient import TestClient
 
 from apmatch import cli, users
 from apmatch.users import UserError, Users
 from apmatch.web import app as web
-from conftest import COMPANIES, TODAY
+from conftest import COMPANIES, PASSWORD
 
-PASSWORD = "correct horse battery"
-
-
-@pytest.fixture(autouse=True)
-def fast(monkeypatch):
-    """Real password hashing is slow on purpose. One test below checks the real settings."""
-    monkeypatch.setattr(users, "_scrypt", lambda password, salt: users.hashlib.sha256(salt + password.encode()).hexdigest())
-
-
-@pytest.fixture
-def known(tmp_path):
-    known = Users(tmp_path)
-    known.save("Ada", {"nordwerk": "cfo", "brightdesk": "viewer"}, PASSWORD)
-    known.save("Ben", {"nordwerk": "clerk"}, PASSWORD)
-    return known
-
-
-@pytest.fixture
-def visit(tmp_path, monkeypatch, known):
-    real = web.Pipeline
-    monkeypatch.setattr(web, "Pipeline", lambda profile, llm=None: real(profile, llm, TODAY))
-
-    def visit(name=None, password=PASSWORD, companies=COMPANIES, base="http://localhost", **options):
-        client = TestClient(web.create_app(companies, tmp_path, use_llm=False, **options), base, follow_redirects=False)
-        if name:
-            answer = client.post("/login", data={"name": name, "password": password})
-            assert answer.status_code == 303, answer.text
-        return client
-
-    return visit
+pytestmark = pytest.mark.usefixtures("fast")
 
 
 def add(client, case, name="clean", company="nordwerk"):

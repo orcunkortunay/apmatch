@@ -10,7 +10,7 @@
 <body>
 <header class="top">
   <form class="company" action="/" onsubmit="return false">
-    <label for="company">Company</label>
+    <label for="company" class="hidden">Company</label>
     <select id="company" onchange="location.href='/c/' + this.value">
       {% for id, name in companies %}<option value="{{ id }}" {{ 'selected' if id == company }}>{{ name }}</option>{% endfor %}
     </select>
@@ -19,9 +19,8 @@
     <a href="/c/{{ company }}" {% block nav_queue %}{% endblock %}>Invoices</a>
     <a href="/c/{{ company }}/figures" {% block nav_figures %}{% endblock %}>Figures</a>
     <a href="/c/{{ company }}/rules" {% block nav_rules %}{% endblock %}>Rules</a>
-    {% if may_act %}<form method="post" action="/c/{{ company }}/export"><button>Export approved</button></form>{% endif %}
-    {% if user %}<form method="post" action="/logout"><button title="Signed in as {{ user.name }}">Sign out</button></form>{% endif %}
   </nav>
+  {% if user %}<form method="post" action="/logout"><span class="muted">{{ user.name }}</span> <button>Sign out</button></form>{% endif %}
 </header>
 <main>{% block main %}{% endblock %}</main>
 </body>

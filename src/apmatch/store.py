@@ -18,7 +18,7 @@ from typing import Any, Literal
 
 from .checks import same_number
 from .config import CompanyProfile
-from .models import Model, Outcome, PostedInvoice, Result
+from .models import Correction, Model, Outcome, PostedInvoice, Result
 from .normalize import role_name
 from .pipeline import as_posted
 
@@ -62,6 +62,10 @@ class NotAllowed(Exception):
 
 def _digest(previous: str, item_id: int, at: str, actor: str, action: str, detail: str) -> str:
     return hashlib.sha256(json.dumps([previous, item_id, at, actor, action, detail]).encode()).hexdigest()
+
+
+class Outdated(NotAllowed):
+    """Somebody else was faster."""
 
 
 class Store:
@@ -151,18 +155,29 @@ class Store:
         """The comment of whoever put the invoice on hold last."""
         return next((e.detail["comment"] for e in reversed(self.events(item_id)) if e.action == "on_hold"), "")
 
-    def queued(self, company: str, vendor_id: str, before: int | None = None) -> list[PostedInvoice]:
+    def _since(self) -> dict[int, int]:
+        """The event with which each entry got its present content or came back. An entry was compared with everything that
+        was there before that, so of two entries at least one was always compared with the other."""
+        with self._open() as db:
+            rows = db.execute(
+                "SELECT item_id, MAX(id) AS last FROM events WHERE action IN ('processed', 'corrected', 'reopened')"
+                " OR (action = 'checked again' AND json_extract(detail, '$.compared_with_all')) GROUP BY item_id"
+            ).fetchall()
+        return {row["item_id"]: row["last"] for row in rows}
+
+    def queued(self, company: str, vendor_id: str, again: int | None = None, with_all: bool = False) -> list[PostedInvoice]:
         """Invoices that may still be paid. Rejected and returned ones may be sent again under the same number.
 
-        `before` is the invoice being checked again: only older entries and approved ones count against it,
-        otherwise two copies would each be called the duplicate of the other.
+        `again` is the invoice being checked again: only older entries and approved ones count against it,
+        otherwise two copies would each be called the duplicate of the other. `with_all`: newer entries count too,
+        because they were never compared with what this invoice says now.
         """
+        since = self._since()
         found = []
         for item in self.list(company):
-            relevant = (
-                item.status == "approved" or item.status in UNDECIDED and (before is None or item.id < before)
-            )
-            if not relevant or item.id == before or item.result.vendor_id != vendor_id:
+            counts = again is None or with_all or since[item.id] < since[again]
+            relevant = item.status == "approved" or item.status in UNDECIDED and counts
+            if not relevant or item.id == again or item.result.vendor_id != vendor_id:
                 continue
             posted = as_posted(item.result)
             if posted is None:
@@ -176,21 +191,45 @@ class Store:
             found.append(posted)
         return found
 
-    def update_result(self, item: Item, result: Result, actor: str = "apmatch") -> Item:
-        """Store the outcome of checking an open invoice again."""
-        result.usage = dict(Counter(item.result.usage) + Counter(result.usage))
+    def still_as_seen(self, item_id: int, seen: int | None) -> None:
         with self._open() as db:
+            self._unchanged_since(db, item_id, seen)
+
+    @staticmethod
+    def _unchanged_since(db: sqlite3.Connection, item_id: int, seen: int | None) -> None:
+        """`seen` is the last event on the page where somebody clicked. Nobody should decide about something they did not see."""
+        last = db.execute("SELECT MAX(id) FROM events WHERE item_id=?", (item_id,)).fetchone()[0]
+        if seen is not None and seen != last:
+            raise Outdated("Somebody changed this invoice in the meantime. Look at it again.")
+
+    @staticmethod
+    def _outcome(item: Item, result: Result) -> dict[str, Any]:
+        """For the history. The cost of the earlier checks stays counted."""
+        result.usage = dict(Counter(item.result.usage) + Counter(result.usage))
+        return {
+            "before": item.result.decision.outcome.value,
+            "recommendation": result.decision.outcome.value,
+            "findings": [f.code for f in result.findings],
+        }
+
+    def update_result(
+        self, item: Item, result: Result, actor: str = "apmatch", changes: list[Correction] | None = None,
+        seen: int | None = None, with_all: bool = False,
+    ) -> Item:  # fmt: skip
+        """Store the outcome of checking an open invoice again, after `changes` by a person if there are any."""
+        detail = self._outcome(item, result)
+        if changes:
+            detail["changes"] = [c.model_dump(exclude={"by", "field"}) for c in changes]
+        elif with_all:
+            detail["compared_with_all"] = True
+        with self._open() as db:
+            self._unchanged_since(db, item.id, seen)
             changed = db.execute(
                 "UPDATE items SET result=? WHERE id=? AND status IN ('open', 'on_hold')", (result.model_dump_json(), item.id)
             ).rowcount
             if not changed:
                 raise NotAllowed("Only invoices that are still open can be checked again.")
-            detail = {
-                "before": item.result.decision.outcome.value,
-                "recommendation": result.decision.outcome.value,
-                "findings": [f.code for f in result.findings],
-            }
-            self._event(db, item.id, actor, "checked again", detail)
+            self._event(db, item.id, actor, "corrected" if changes else "checked again", detail)
         return self.get(item.company, item.id)
 
     def _approved_twin(self, item: Item) -> Item | None:
@@ -209,7 +248,7 @@ class Store:
         return None
 
     def decide(
-        self, profile: CompanyProfile, item_id: int, action: str, actor: str, role: str, comment: str
+        self, profile: CompanyProfile, item_id: int, action: str, actor: str, role: str, comment: str, seen: int | None = None
     ) -> Item:
         actor, comment = actor.strip(), comment.strip()
         if action not in ACTIONS:
@@ -225,12 +264,15 @@ class Store:
             item = self._item(row)
             if item.status not in UNDECIDED:
                 raise NotAllowed(f"This invoice is already {item.status}.")
+            self._unchanged_since(db, item_id, seen)
             if action == "approve":
                 check_authority(profile, item.result, role)
-                added = db.execute("SELECT detail FROM events WHERE item_id=? ORDER BY id LIMIT 1", (item_id,)).fetchone()
-                added_by = json.loads(added["detail"]).get("added_by") or ""
-                if profile.approval.four_eyes and added_by.casefold() == actor.casefold():
-                    raise NotAllowed("You added this invoice, so someone else has to approve it.")
+                if profile.approval.four_eyes:
+                    past = db.execute("SELECT actor, action, detail FROM events WHERE item_id=? ORDER BY id", (item_id,)).fetchall()
+                    if (json.loads(past[0]["detail"]).get("added_by") or "").casefold() == actor.casefold():
+                        raise NotAllowed("You added this invoice, so someone else has to approve it.")
+                    if any(e["action"] == "corrected" and e["actor"].casefold() == actor.casefold() for e in past):
+                        raise NotAllowed("You corrected this invoice, so someone else has to approve it.")
                 if twin := self._approved_twin(item):
                     raise NotAllowed(f"Entry {twin.id} with the same invoice number is already approved.")
                 if item.result.decision.outcome is not Outcome.APPROVE and not comment:
@@ -244,12 +286,37 @@ class Store:
             self._event(db, item_id, actor, ACTIONS[action], detail)
         return self.get(profile.company.id, item_id)
 
+    def may_reopen(self, item: Item, actor: str, comment: str, seen: int | None = None) -> None:
+        with self._open() as db:
+            self._may_reopen(db, item, actor, comment, seen)
+
+    def _may_reopen(self, db: sqlite3.Connection, item: Item, actor: str, comment: str, seen: int | None) -> None:
+        if not actor:
+            raise NotAllowed("Enter your name. Every decision is recorded.")
+        if not comment:
+            raise NotAllowed("Say why the decision is taken back.")
+        if db.execute("SELECT status FROM items WHERE id=?", (item.id,)).fetchone()["status"] in UNDECIDED:
+            raise NotAllowed("This invoice is still open.")
+        if db.execute("SELECT 1 FROM events WHERE item_id=? AND action='exported'", (item.id,)).fetchone():
+            raise NotAllowed("This invoice was already exported. Stop it in the ERP.")
+        self._unchanged_since(db, item.id, seen)
+
+    def reopen(self, item: Item, result: Result, actor: str, comment: str, seen: int | None = None) -> Item:
+        """Take a decision back. `result` is from a new check, because other invoices may have come in since. After the
+        export it is too late, because the ERP already has the invoice."""
+        detail = {"comment": comment, **self._outcome(item, result)}
+        with self._open() as db:
+            self._may_reopen(db, item, actor, comment, seen)
+            db.execute("UPDATE items SET status='open', result=? WHERE id=?", (result.model_dump_json(), item.id))
+            self._event(db, item.id, actor, "reopened", detail)
+        return self.get(item.company, item.id)
+
     def decided_at(self, company: str) -> dict[int, str]:
         """When each invoice was approved, rejected or returned."""
         with self._open() as db:
             rows = db.execute(
                 "SELECT item_id, at FROM events JOIN items ON items.id = item_id"
-                " WHERE company=? AND action IN ('approved', 'rejected', 'returned')",
+                " WHERE company=? AND action IN ('approved', 'rejected', 'returned') ORDER BY events.id",
                 (company,),
             ).fetchall()
         return {row["item_id"]: row["at"] for row in rows}
@@ -293,7 +360,7 @@ class Store:
 def required_role(profile: CompanyProfile, result: Result) -> str:
     """The lowest role that may approve this invoice."""
     needed = result.decision.approver_role
-    if result.decision.outcome is Outcome.REJECT:
+    if result.decision.outcome is Outcome.REJECT or (result.document and result.document.stopped_before):
         override = profile.approval.override_role or profile.approval.roles[-1]
         needed = max(needed, override, key=profile.approval.roles.index)
     return needed

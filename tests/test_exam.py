@@ -157,7 +157,20 @@ def test_cost_limit(exam):
 def test_seal(exam):
     (exam / "built" / "gold.json").write_text("{}", encoding="utf-8")
     with pytest.raises(SystemExit, match="exam"):
-        take("plain", lambda r: 500)
+        run.check_seal()
+
+
+def test_trial_leaves_the_exam_alone(exam, monkeypatch):
+    monkeypatch.setattr(run, "PLACE", exam)
+    take("plain", lambda r: say({"answer": "pay", "reason": "ok"}))
+    before = (exam / "results" / "plain.jsonl").read_bytes()
+    run.use_trial_folder()
+    assert len(take("plain", lambda r: say({"answer": "stop", "reason": "x"}))[0]) == 6  # all are asked again
+    assert (exam / "results" / "plain.jsonl").read_bytes() == before
+    assert len(run.rows("plain")) == 6 and run.RESULTS.parent == exam
+    monkeypatch.setattr(run, "fingerprint", lambda: {"program": "another"})
+    with pytest.raises(SystemExit, match="program has changed"):
+        run.use_trial_folder()
 
 
 def test_every_style_and_scan_can_be_drawn():

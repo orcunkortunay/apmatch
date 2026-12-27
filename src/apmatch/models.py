@@ -67,16 +67,29 @@ class Invoice(Model):
     gross_total: Decimal | None = None
 
 
+class Correction(Model):
+    """A value that a person changed. `before` is what was read."""
+
+    field: str
+    label: str
+    before: str | None = None
+    after: str | None = None
+    by: str
+
+
 class ExtractedDocument(Model):
     """An invoice plus how it was read, so later steps can judge how far to trust it."""
 
     invoice: Invoice
-    method: Literal["ubl", "cii", "hybrid", "llm", "layout"]
+    method: Literal["ubl", "cii", "hybrid", "llm", "layout", "manual"]
     raw_text: str = ""
     page_text: str | None = None  # hybrid only: what the PDF page says, without the data inside the PDF
     warnings: list[str] = Field(default_factory=list)  # each one sends the invoice to a person
     remarks: list[str] = Field(default_factory=list)  # for information only
     pressure: list[str] = Field(default_factory=list)  # quotes that try to talk the reader out of checking
+    corrections: list[Correction] = Field(default_factory=list)  # what differs from `as_read`
+    as_read: Invoice | None = None  # only if a person changed something
+    stopped_before: list[str] = Field(default_factory=list)  # why a corrected invoice was "Do not pay" before
 
 
 # --- Master data -----------------------------------------------------------
@@ -146,6 +159,14 @@ class PostedInvoice(Model):
 # --- Results ---------------------------------------------------------------
 
 
+def days_after(day: date, days: int) -> date | None:
+    """None if the invoice names an impossible year."""
+    try:
+        return day + timedelta(days=days)
+    except OverflowError:
+        return None
+
+
 class Severity(StrEnum):
     INFO = "info"
     REVIEW = "review"
@@ -159,7 +180,12 @@ class Outcome(StrEnum):
 
     @property
     def label(self) -> str:
-        return {"approve": "Approve", "review": "Review", "reject": "Stop"}[self.value]
+        return {"approve": "Ready to approve", "review": "Check first", "reject": "Do not pay"}[self.value]
+
+    @property
+    def rank(self) -> int:
+        """The most urgent comes first."""
+        return ["reject", "review", "approve"].index(self.value)
 
 
 class Citation(Model):
@@ -272,7 +298,8 @@ class Result(Model):
             return None
         percent, days = inv.cash_discount.percent, inv.cash_discount.days
         amount = (inv.gross_total * percent / 100).quantize(Decimal("0.01"), ROUND_HALF_UP)
-        return Saving(percent, inv.invoice_date + timedelta(days=days), amount)
+        until = days_after(inv.invoice_date, days)
+        return Saving(percent, until, amount) if until else None
 
     @property
     def payment_due(self) -> date | None:

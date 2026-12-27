@@ -6,7 +6,7 @@ import hashlib
 import importlib.util
 from collections import Counter, defaultdict
 from collections.abc import Callable
-from datetime import date, timedelta
+from datetime import date
 from decimal import Decimal
 from pathlib import Path
 
@@ -34,6 +34,7 @@ from .models import (
     Result,
     SecondCheck,
     Severity,
+    days_after,
 )
 from .normalize import compact
 from .policy import PolicyLibrary
@@ -161,7 +162,7 @@ class Pipeline:
         invoice, days = ctx.invoice, ctx.vendor and ctx.vendor.payment_terms_days
         if days is None or invoice.invoice_date is None or invoice.doc_type != "invoice":
             return None
-        return invoice.invoice_date + timedelta(days=days)
+        return days_after(invoice.invoice_date, days)
 
     @staticmethod
     def _coding(ctx: Context) -> Coding | None:

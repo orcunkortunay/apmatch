@@ -94,6 +94,8 @@ CATALOGUE: dict[str, Spec] = {
     "document.two_versions": Spec(
         R, "security", "The PDF page and the data inside it differ", "fraud suspicious instructions invoice text"
     ),
+    "correction.order_added": Spec(N, "accounts_payable", "Order number added by hand", ""),
+    "correction.compare": Spec(R, "accounts_payable", "Changed by hand", "manual check unreadable scanned invoice"),
     "arithmetic.line": Spec(
         R, "accounts_payable", "Line total is wrong", "calculation errors totals arithmetic"
     ),
@@ -370,28 +372,34 @@ def _dates_in(text: str) -> set[date]:
     return found
 
 
-def _not_on_page(inv: Invoice, page: str) -> list[str]:
-    """What people read on the page besides numbers. The wording may differ a little, so half of the words are enough."""
+def _words_missing(value: str | None, page: str) -> bool:
+    """The wording may differ a little, so half of the words are enough."""
+    wanted, seen = (set(re.findall(r"[^\W_]{2,}", (text or "").casefold())) for text in (value, page))
+    return len(wanted & seen) * 2 < len(wanted)
 
-    def words(value: str) -> set[str]:
-        return set(re.findall(r"[^\W_]{2,}", value.casefold()))
 
-    seen, dates, absent = words(page), _dates_in(page), []
-    names = [("vendor", inv.vendor_name), ("buyer", inv.buyer_name), *((f"line {x.line_no}", x.description) for x in inv.lines)]
-    for label, value in names:
-        wanted = words(value or "")
-        if len(wanted & seen) * 2 < len(wanted):
-            absent.append(f'{label} "{_excerpt(value, 60)}"')
-    if inv.currency and not re.search(rf"(?<![A-Z])({inv.currency}|{_SIGNS.get(inv.currency, inv.currency)})(?![A-Z])", page.upper()):
+def _currency_missing(currency: str, page: str) -> bool:
+    return not re.search(rf"(?<![A-Z])({currency}|{_SIGNS.get(currency, currency)})(?![A-Z])", page.upper())
+
+
+def _not_on_page(inv: Invoice, page: str, by_hand: set[str]) -> list[str]:
+    """What people read on the page besides numbers."""
+    dates = _dates_in(page)
+    names = [("vendor_name", "vendor", inv.vendor_name), ("buyer_name", "buyer", inv.buyer_name)]
+    names += [(f"line.{x.line_no}.description", f"line {x.line_no}", x.description) for x in inv.lines]
+    absent = [f'{label} "{_excerpt(value, 60)}"' for key, label, value in names if key not in by_hand and _words_missing(value, page)]
+    if inv.currency and "currency" not in by_hand and _currency_missing(inv.currency, page):
         absent.append(f"currency {inv.currency}")
-    if inv.invoice_date and dates and inv.invoice_date not in dates:
+    if inv.invoice_date and "invoice_date" not in by_hand and dates and inv.invoice_date not in dates:
         absent.append(f"date {inv.invoice_date}")
     return absent
 
 
 def check_extraction(ctx: Context) -> None:
+    entered = tuple(f"{c.field.replace('_', ' ').capitalize()}: " for c in ctx.document.corrections if c.after)
     for warning in ctx.document.warnings:
-        ctx.add("extraction.warning", warning)
+        if not (entered and warning.startswith(entered)):  # an unclear date that a person has settled
+            ctx.add("extraction.warning", warning)
     hybrid = ctx.document.method == "hybrid"
     if ctx.document.method != "llm" and not hybrid:
         return
@@ -405,24 +413,25 @@ def check_extraction(ctx: Context) -> None:
         )
         return
     inv, flat, numbers = ctx.invoice, compact(text), _numbers_in(text)
+    by_hand = _by_hand(ctx)  # what a person entered has its own check
     absent = [
         f"{label} {value}"
-        for label, value in [
-            ("invoice number", inv.invoice_number),
-            ("IBAN", inv.vendor_iban),
-            ("tax ID", inv.vendor_tax_id),
-            *(("order number", n) for n in inv.po_numbers),
+        for key, label, value in [
+            ("invoice_number", "invoice number", inv.invoice_number),
+            ("vendor_iban", "IBAN", inv.vendor_iban),
+            ("vendor_tax_id", "tax ID", inv.vendor_tax_id),
+            *(("po_numbers", "order number", n) for n in inv.po_numbers),
         ]
-        if value and compact(value) not in flat
+        if value and key not in by_hand and compact(value) not in flat
     ]
-    amounts = [("gross total", inv.gross_total), ("net total", inv.net_total)]
-    amounts += [(f"line {line.line_no} total", line.line_total) for line in inv.lines]
+    amounts = [("gross_total", "gross total", inv.gross_total), ("net_total", "net total", inv.net_total)]
+    amounts += [(f"line.{line.line_no}.line_total", f"line {line.line_no} total", line.line_total) for line in inv.lines]
     if hybrid:  # when a person or a model has copied the page, quantities are covered by the check of the sums
-        amounts += [("VAT", inv.tax_total or None)]
-        amounts += [(f"line {line.line_no} quantity", line.quantity) for line in inv.lines]
-        absent += _not_on_page(inv, text)
+        amounts += [("tax_total", "VAT", inv.tax_total or None)]
+        amounts += [(f"line.{line.line_no}.quantity", f"line {line.line_no} quantity", line.quantity) for line in inv.lines]
+        absent += _not_on_page(inv, text, by_hand)
     absent += [
-        f"{label} {value}" for label, value in amounts if value is not None and abs(value) not in numbers
+        f"{label} {value}" for key, label, value in amounts if value is not None and key not in by_hand and abs(value) not in numbers
     ]
     if hybrid and inv.doc_type == "invoice" and _CREDIT_HEADING.search(text):
         ctx.add("document.two_versions", "The page is headed as a credit note, but the data inside the PDF is an invoice.")
@@ -436,6 +445,29 @@ def check_extraction(ctx: Context) -> None:
             "extraction.unverified_value",
             f"Read by the model but not found in the document text: {'; '.join(absent)}.",
         )
+
+
+def _by_hand(ctx: Context) -> set[str]:
+    """Names of the values that a person entered. A new line counts with all of its values."""
+    fields = {c.field for c in ctx.document.corrections}
+    added = [x.line_no for x in ctx.invoice.lines if f"line.{x.line_no}" in fields]
+    return fields | {f"line.{n}.{name}" for n in added for name in InvoiceLine.model_fields}
+
+
+def check_corrections(ctx: Context) -> None:
+    """An order number that was missing proves itself, because the order must exist and fit. A person has to compare
+    everything else with the document: otherwise a new invoice number could hide a duplicate."""
+    made, stopped = ctx.document.corrections, ctx.document.stopped_before
+    if not made:
+        return
+    told = "; ".join(f"{c.label}: {c.before or 'empty'} → {c.after or 'removed'} ({c.by})" for c in made)
+    told = f"{told[:1].upper()}{told[1:]}."
+    if not stopped and all(c.field == "po_numbers" and not c.before for c in made):
+        ctx.add("correction.order_added", told)
+        return
+    if stopped:
+        told += f" Before the change, this invoice was not to be paid: {'; '.join(stopped)}."
+    ctx.add("correction.compare", f"{told} Compare it with the document.")
 
 
 # --- Arithmetic and tax ----------------------------------------------------
@@ -751,13 +783,14 @@ def check_order(ctx: Context) -> None:
     inv = ctx.invoice
     if inv.doc_type == "credit_note":
         return
-    hint = f" {ctx.suggested_order.po_number} fits every line." if ctx.suggested_order else ""
+    fits = ctx.suggested_order.po_number if ctx.suggested_order else None
+    hint = f" {fits} fits every line." if fits else ""
     for number in ctx.unknown_orders:
-        ctx.add("order.not_found", f"Purchase order {number} does not exist.{hint}", actual=number)
+        ctx.add("order.not_found", f"Purchase order {number} does not exist.{hint}", expected=fits, actual=number)
     if not ctx.unknown_orders and (not ctx.orders or ctx.suggested_order):
         exempt = ctx.param("order.missing", "exempt_categories", [])
         if not (ctx.vendor and ctx.vendor.category in exempt):
-            ctx.add("order.missing", f"The invoice names no purchase order.{hint}")
+            ctx.add("order.missing", f"The invoice names no purchase order.{hint}", expected=fits)
     for order in ctx.orders:
         if ctx.vendor and order.vendor_id not in (ctx.vendor.vendor_id, *ctx.same_vendor):
             ctx.add(
@@ -1152,6 +1185,7 @@ def check_exchange_rate(ctx: Context) -> None:
 CHECKS: list[Check] = [
     check_document,
     check_extraction,
+    check_corrections,
     check_arithmetic,
     check_tax,
     check_tax_country,

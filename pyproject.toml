@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "apmatch"
-version = "0.4.0"
+version = "0.4.1"
 description = "Configurable invoice-to-purchase-order matching agent with human approval"
 readme = "README.md"
 license = "MIT"

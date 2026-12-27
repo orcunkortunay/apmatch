@@ -5,6 +5,7 @@
     python -m exam.run take plain --limit 7          the model on its own (costs money)
     python -m exam.run take apmatch-haiku --limit 2  the same with the small model, also: plain-haiku
     python -m exam.run pilot --limit 0.2             does the small model work at all? Three invoices of exam 2, no result
+    python -m exam.run trial apmatch-haiku --limit 0.9    today's program on a finished exam. No result: it knows these invoices
     python -m exam.run report
 
 A run continues where the last one stopped. Every answer is kept with the model's raw reply in the results folder of its round.
@@ -27,6 +28,7 @@ from typing import Any
 
 import anthropic
 
+from apmatch import __version__
 from apmatch.config import CompanyProfile, LLMConfig, load_profile
 from apmatch.evaluation import _reading_errors
 from apmatch.llm import LLM, LLMError
@@ -129,12 +131,34 @@ def program(llm: LLM, as_of: str) -> dict[str, Pipeline]:
     return pipelines
 
 
-def take(name: str, limit: float, effort: str, only: list[int] | None, workers: int, api: anthropic.Anthropic | None = None, meter: Meter | None = None) -> list[dict]:
-    """Returns the new rows. Nothing starts once `limit` dollars are spent."""
-    solver, model = CANDIDATES[name]
+def check_seal() -> None:
     sealed = json.loads(SEAL.read_text(encoding="utf-8")) if SEAL.exists() else sys.exit("Run 'seal' first.")
     if changed := [k for k, v in fingerprint().items() if sealed.get(k) != v]:
         sys.exit(f"Changed since the exam was sealed: {', '.join(changed)}. The result would not count.")
+
+
+def use_trial_folder() -> None:
+    """A trial never touches the results of the exam. Its folder names the program, so that two programs are not mixed."""
+    global RESULTS
+    RESULTS = PLACE / f"trial_{__version__}"
+    RESULTS.mkdir(exist_ok=True)
+    stamp, value = RESULTS / "PROGRAM.json", {"program": fingerprint()["program"]}
+    if not stamp.exists():
+        stamp.write_text(json.dumps(value, indent=1) + "\n", encoding="utf-8")
+    elif json.loads(stamp.read_text(encoding="utf-8")) != value:
+        sys.exit(f"The program has changed since this trial began. Move {RESULTS} away to begin another one.")
+
+
+def read_trial(version: str) -> None:
+    global RESULTS
+    RESULTS = PLACE / f"trial_{version}"
+    if not RESULTS.is_dir():
+        sys.exit(f"There is no trial of version {version} in {PLACE}.")
+
+
+def take(name: str, limit: float, effort: str, only: list[int] | None, workers: int, api: anthropic.Anthropic | None = None, meter: Meter | None = None) -> list[dict]:
+    """Returns the new rows. Nothing starts once `limit` dollars are spent."""
+    solver, model = CANDIDATES[name]
     gold = json.loads((BUILT / "gold.json").read_text(encoding="utf-8"))
     RESULTS.mkdir(exist_ok=True)
     path = RESULTS / f"{name}.jsonl"
@@ -313,13 +337,15 @@ def main() -> None:
     commands.add_parser("seal")
     p = commands.add_parser("report")
     p.add_argument("--without-disputed", action="store_true")
+    p.add_argument("--trial", metavar="VERSION", help="of the trial with this version of the program, such as 0.4.0")
     p.add_argument("--part", default="all", choices=["all", "short", "long"], help=f"long: {LONG} lines or more")
-    p = commands.add_parser("take")
-    p.add_argument("solver", choices=list(CANDIDATES))
-    p.add_argument("--limit", type=float, required=True, help="stop after this many dollars")
-    p.add_argument("--effort", default="medium", choices=["low", "medium", "high"], help="thinking effort of the plain model")
-    p.add_argument("--only", type=int, nargs="*", help="case numbers")
-    p.add_argument("--workers", type=int, default=6)
+    for command in ("take", "trial"):
+        p = commands.add_parser(command)
+        p.add_argument("solver", choices=list(CANDIDATES))
+        p.add_argument("--limit", type=float, required=True, help="stop after this many dollars")
+        p.add_argument("--effort", default="medium", choices=["low", "medium", "high"], help="thinking effort of the plain model")
+        p.add_argument("--only", type=int, nargs="*", help="case numbers")
+        p.add_argument("--workers", type=int, default=6)
     p = commands.add_parser("pilot")
     p.add_argument("--limit", type=float, required=True, help="stop after this many dollars")
     args = parser.parse_args()
@@ -328,8 +354,11 @@ def main() -> None:
     elif args.command == "seal":
         seal()
     elif args.command == "report":
+        if args.trial:
+            read_trial(args.trial)
         print(report(args.without_disputed, args.part))
     else:
+        use_trial_folder() if args.command == "trial" else check_seal()
         take(args.solver, args.limit, args.effort, args.only, args.workers)
 
 
