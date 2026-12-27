@@ -1,0 +1,9 @@
+SupplierRef,SupplierName,TradingNames,VATNumber,BankAccount,Status,Category,TermsDays,Email
+V-7011,Larkmoor Advisory Ltd,,GB417296343,GB90LARK11804584133320,Active,consulting,30,billing@v-7011.example
+V-7012,Tessin & Vos Beratung GmbH,,DE287146037,DE81151991303837243236,Active,consulting,30,billing@v-7012.example
+V-7013,Quillstack Software DAC,,IE3581264H,IE46QUIL14296481369266,Active,software,30,billing@v-7013.example
+V-7014,Pinebyte Systems Ltd,,GB336854041,GB91PINE12427581011756,Active,software,30,billing@v-7014.example
+V-7015,Marrow & Finch Studio Ltd,Finchworks,GB291407656,GB89MARR16040257632661,Active,design,14,billing@v-7015.example
+V-7016,Thamesway Energy Supply Ltd,,GB508312767,GB26THAM16881318114568,Active,utilities,14,billing@v-7016.example
+V-7017,Copperleaf Office Supplies Ltd,,GB624091853,GB98COPP20680813561097,Active,office,30,billing@v-7017.example
+V-7018,Nordlys Kontor ApS,,DK31429072,DK9510527648490865,Active,office,30,billing@v-7018.example

@@ -1,0 +1,9 @@
+LIFNR;NAME1;NAME2;STCEG;IBAN;SPERR;KTOKK;ZTERM;SMTP_ADDR
+V-31010;Brockhoff Antriebstechnik GmbH;;DE814207367;DE89221448118393578892;-;parts;30;billing@v-31010.example
+V-31020;Lindqvist Hydraulik AB;;SE556482917301;SE9614888233648156141072;-;parts;45;billing@v-31020.example
+V-31030;Pfeilmann Metallhandel KG;;DE126930589;DE48156979629116944877;-;raw_material;30;billing@v-31030.example
+V-31040;Metallurgica Valsassa S.r.l.;;IT02718460138;IT68X1669474699845358858010;-;raw_material;60;billing@v-31040.example
+V-31050;Tarnbrook Seals Ltd;;GB287416528;GB96TARN15136900658706;-;parts;30;billing@v-31050.example
+V-31060;Rensing Industrieservice GmbH;;DE253718645;DE67192175388635383559;-;services;14;billing@v-31060.example
+V-31070;Dornfeld Verbindungstechnik GmbH;;DE198054720;DE20187196305977995640;-;parts;30;billing@v-31070.example
+V-31080;Haslinger Elektrobedarf GmbH;;ATU61283505;AT671984036667133661;-;parts;30;billing@v-31080.example

@@ -1,0 +1,3966 @@
+{
+ "vendors": [
+  {
+   "vendor_id": "V-7011",
+   "name": "Larkmoor Advisory Ltd",
+   "trading_name": "",
+   "tax_id": "GB417296343",
+   "bank_account": "GB90LARK11804584133320",
+   "blocked": false,
+   "category": "consulting",
+   "payment_terms_days": 30
+  },
+  {
+   "vendor_id": "V-7012",
+   "name": "Tessin & Vos Beratung GmbH",
+   "trading_name": "",
+   "tax_id": "DE287146037",
+   "bank_account": "DE81151991303837243236",
+   "blocked": false,
+   "category": "consulting",
+   "payment_terms_days": 30
+  },
+  {
+   "vendor_id": "V-7013",
+   "name": "Quillstack Software DAC",
+   "trading_name": "",
+   "tax_id": "IE3581264H",
+   "bank_account": "IE46QUIL14296481369266",
+   "blocked": false,
+   "category": "software",
+   "payment_terms_days": 30
+  },
+  {
+   "vendor_id": "V-7014",
+   "name": "Pinebyte Systems Ltd",
+   "trading_name": "",
+   "tax_id": "GB336854041",
+   "bank_account": "GB91PINE12427581011756",
+   "blocked": false,
+   "category": "software",
+   "payment_terms_days": 30
+  },
+  {
+   "vendor_id": "V-7015",
+   "name": "Marrow & Finch Studio Ltd",
+   "trading_name": "Finchworks",
+   "tax_id": "GB291407656",
+   "bank_account": "GB89MARR16040257632661",
+   "blocked": false,
+   "category": "design",
+   "payment_terms_days": 14
+  },
+  {
+   "vendor_id": "V-7016",
+   "name": "Thamesway Energy Supply Ltd",
+   "trading_name": "",
+   "tax_id": "GB508312767",
+   "bank_account": "GB26THAM16881318114568",
+   "blocked": false,
+   "category": "utilities",
+   "payment_terms_days": 14
+  },
+  {
+   "vendor_id": "V-7017",
+   "name": "Copperleaf Office Supplies Ltd",
+   "trading_name": "",
+   "tax_id": "GB624091853",
+   "bank_account": "GB98COPP20680813561097",
+   "blocked": false,
+   "category": "office",
+   "payment_terms_days": 30
+  },
+  {
+   "vendor_id": "V-7018",
+   "name": "Nordlys Kontor ApS",
+   "trading_name": "",
+   "tax_id": "DK31429072",
+   "bank_account": "DK9510527648490865",
+   "blocked": false,
+   "category": "office",
+   "payment_terms_days": 30
+  }
+ ],
+ "orders": [
+  {
+   "po_number": "BD-0001",
+   "vendor_id": "V-7017",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "OF-101",
+     "vendor_sku": "CL20105",
+     "description": "Copier paper A4, 80 gsm, white",
+     "quantity": "60",
+     "unit": "ream",
+     "unit_price": "4.35"
+    },
+    {
+     "line_no": 20,
+     "sku": "OF-103",
+     "vendor_sku": "CL20145",
+     "description": "Lever arch file A4, 70 mm, black",
+     "quantity": "48",
+     "unit": "ea",
+     "unit_price": "2.15"
+    },
+    {
+     "line_no": 30,
+     "sku": "OF-112",
+     "vendor_sku": "CL20325",
+     "description": "Whiteboard marker, set of 4",
+     "quantity": "12",
+     "unit": "set",
+     "unit_price": "6.9"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0002",
+   "vendor_id": "V-7014",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-09-26",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "SW-201",
+     "vendor_sku": "PB-DESK-Q",
+     "description": "Pinebyte Desk, named user, Q4 2026",
+     "quantity": "14",
+     "unit": "ea",
+     "unit_price": "70.5"
+    },
+    {
+     "line_no": 20,
+     "sku": "SW-202",
+     "vendor_sku": "PB-SETUP",
+     "description": "Remote setup and onboarding",
+     "quantity": "2",
+     "unit": "hour",
+     "unit_price": "85"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0003",
+   "vendor_id": "V-7017",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-16",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "OF-190",
+     "vendor_sku": "CL29400",
+     "description": "Task chair Bramble, black mesh",
+     "quantity": "8",
+     "unit": "ea",
+     "unit_price": "164"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0004",
+   "vendor_id": "V-7011",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-08-27",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "CS-410",
+     "vendor_sku": "LA-CUT",
+     "description": "Cutover planning, principal consultant",
+     "quantity": "14",
+     "unit": "day",
+     "unit_price": "744"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0005",
+   "vendor_id": "V-7015",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-08-17",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "DS-120",
+     "vendor_sku": "MF-RET",
+     "description": "Brand design retainer, monthly",
+     "quantity": "6",
+     "unit": "month",
+     "unit_price": "1850"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0006",
+   "vendor_id": "V-7013",
+   "currency": "USD",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "SW-230",
+     "vendor_sku": "QS-BRD-B",
+     "description": "Quillstack Boards, business plan, 12 months, per user",
+     "quantity": "25",
+     "unit": "ea",
+     "unit_price": "210"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0007",
+   "vendor_id": "V-7011",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2025-11-03",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "CS-405",
+     "vendor_sku": "LA-FAC",
+     "description": "Facilitation of planning workshops",
+     "quantity": "6",
+     "unit": "day",
+     "unit_price": "690"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0008",
+   "vendor_id": "V-7011",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "CS-431",
+     "vendor_sku": "LA-HWR",
+     "description": "Hardware inventory and lifecycle review, consultant",
+     "quantity": "6",
+     "unit": "day",
+     "unit_price": "815"
+    },
+    {
+     "line_no": 20,
+     "sku": "CS-432",
+     "vendor_sku": "LA-TRV",
+     "description": "Travel expenses, flat rate per site visit",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "138"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0009",
+   "vendor_id": "V-7015",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "DS-141",
+     "vendor_sku": "MF-ICO",
+     "description": "Icon family, 40 icons, final artwork",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "2480"
+    },
+    {
+     "line_no": 20,
+     "sku": "DS-142",
+     "vendor_sku": "MF-ILL",
+     "description": "Illustration for onboarding screen",
+     "quantity": "6",
+     "unit": "ea",
+     "unit_price": "215"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0010",
+   "vendor_id": "V-7011",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-09-06",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "CS-441",
+     "vendor_sku": "LA-SEN",
+     "description": "Senior consultant, process design",
+     "quantity": "80",
+     "unit": "hour",
+     "unit_price": "118"
+    },
+    {
+     "line_no": 20,
+     "sku": "CS-442",
+     "vendor_sku": "LA-ANA",
+     "description": "Analyst, process design",
+     "quantity": "120",
+     "unit": "hour",
+     "unit_price": "76"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0011",
+   "vendor_id": "V-7015",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "DS-150",
+     "vendor_sku": "MF-UXD",
+     "description": "UX design, prototyping",
+     "quantity": "20",
+     "unit": "day",
+     "unit_price": "720"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0012",
+   "vendor_id": "V-7018",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "WP-361",
+     "vendor_sku": "NK-5011",
+     "description": "Desk lamp Skagen",
+     "quantity": "12",
+     "unit": "ea",
+     "unit_price": "43"
+    },
+    {
+     "line_no": 20,
+     "sku": "WP-362",
+     "vendor_sku": "NK-5012",
+     "description": "Footrest Skagen, beech",
+     "quantity": "10",
+     "unit": "ea",
+     "unit_price": "25.8"
+    },
+    {
+     "line_no": 30,
+     "sku": "WP-363",
+     "vendor_sku": "NK-5013",
+     "description": "Table screen Skagen, felt",
+     "quantity": "8",
+     "unit": "ea",
+     "unit_price": "64.5"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0013",
+   "vendor_id": "V-7014",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "SW-215",
+     "vendor_sku": "PB-BKP",
+     "description": "Pinebyte Backup, 1 TB, 12 months",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "295"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0014",
+   "vendor_id": "V-7012",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "CS-460",
+     "vendor_sku": "TV-310",
+     "description": "Review of transfer pricing model",
+     "quantity": "8",
+     "unit": "day",
+     "unit_price": "920"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0015",
+   "vendor_id": "V-7015",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-06",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "DS-161",
+     "vendor_sku": "MF-LAY",
+     "description": "Layout of annual review",
+     "quantity": "12",
+     "unit": "day",
+     "unit_price": "640"
+    },
+    {
+     "line_no": 20,
+     "sku": "DS-162",
+     "vendor_sku": "MF-PRF",
+     "description": "Proofreading, per round",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "310"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0016",
+   "vendor_id": "V-7017",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-06",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "OF-191",
+     "vendor_sku": "CL29410",
+     "description": "Mobile pedestal, 3 drawers, white",
+     "quantity": "14",
+     "unit": "ea",
+     "unit_price": "127"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0017",
+   "vendor_id": "V-7017",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "OF-192",
+     "vendor_sku": "CL29425",
+     "description": "Recycled paper A3, 90 gsm",
+     "quantity": "24",
+     "unit": "case",
+     "unit_price": "31.2"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0018",
+   "vendor_id": "V-7017",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "OF-143",
+     "vendor_sku": "CL20945",
+     "description": "Paper towels, case of 3,000",
+     "quantity": "15",
+     "unit": "case",
+     "unit_price": "22.3"
+    },
+    {
+     "line_no": 20,
+     "sku": "OF-142",
+     "vendor_sku": "CL20925",
+     "description": "Hand soap, 5 l canister",
+     "quantity": "10",
+     "unit": "ea",
+     "unit_price": "9.65"
+    },
+    {
+     "line_no": 30,
+     "sku": "OF-144",
+     "vendor_sku": "CL20965",
+     "description": "Dishwasher tablets, box of 100",
+     "quantity": "6",
+     "unit": "box",
+     "unit_price": "16.45"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0019",
+   "vendor_id": "V-7011",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "CS-448",
+     "vendor_sku": "LA-COA",
+     "description": "Coaching for team leads",
+     "quantity": "9",
+     "unit": "day",
+     "unit_price": "705"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0020",
+   "vendor_id": "V-7018",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "WP-371",
+     "vendor_sku": "NK-5021",
+     "description": "Bicycle rack, 5 places",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "148"
+    },
+    {
+     "line_no": 20,
+     "sku": "WP-372",
+     "vendor_sku": "NK-5022",
+     "description": "Helmet hook, steel",
+     "quantity": "20",
+     "unit": "ea",
+     "unit_price": "8.7"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0021",
+   "vendor_id": "V-7018",
+   "currency": "GBP",
+   "status": "cancelled",
+   "order_date": "2026-10-24",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "WP-373",
+     "vendor_sku": "NK-5023",
+     "description": "Locker, 4 doors, ash grey",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "212"
+    },
+    {
+     "line_no": 20,
+     "sku": "WP-374",
+     "vendor_sku": "NK-5024",
+     "description": "Changing room bench, 150 cm",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "96.5"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0022",
+   "vendor_id": "V-7012",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "CS-471",
+     "vendor_sku": "TV-402",
+     "description": "Redesign of office network, consultant",
+     "quantity": "5",
+     "unit": "day",
+     "unit_price": "940"
+    },
+    {
+     "line_no": 20,
+     "sku": "CS-472",
+     "vendor_sku": "TV-990",
+     "description": "Wireless access point, ceiling mount",
+     "quantity": "6",
+     "unit": "ea",
+     "unit_price": "289"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0023",
+   "vendor_id": "V-7015",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2025-10-06",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "DS-108",
+     "vendor_sku": "MF-FAIR",
+     "description": "Stand graphics for trade fair",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "1390"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0024",
+   "vendor_id": "V-7017",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "OF-104",
+     "vendor_sku": "CL20165",
+     "description": "Lever arch file A4, 50 mm, grey",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "1.98"
+    },
+    {
+     "line_no": 20,
+     "sku": "OF-111",
+     "vendor_sku": "CL20305",
+     "description": "Gel pen 0.5 mm, black, box of 12",
+     "quantity": "9",
+     "unit": "box",
+     "unit_price": "9.84"
+    },
+    {
+     "line_no": 30,
+     "sku": "OF-118",
+     "vendor_sku": "CL20445",
+     "description": "Index tabs, pack of 140",
+     "quantity": "14",
+     "unit": "pack",
+     "unit_price": "1.86"
+    },
+    {
+     "line_no": 40,
+     "sku": "OF-125",
+     "vendor_sku": "CL20585",
+     "description": "Parcel tape 50 mm, clear, pack of 6",
+     "quantity": "19",
+     "unit": "pack",
+     "unit_price": "8.64"
+    },
+    {
+     "line_no": 50,
+     "sku": "OF-132",
+     "vendor_sku": "CL20725",
+     "description": "Rubber bands, 500 g bag",
+     "quantity": "7",
+     "unit": "ea",
+     "unit_price": "4.48"
+    },
+    {
+     "line_no": 60,
+     "sku": "OF-139",
+     "vendor_sku": "CL20865",
+     "description": "Letter tray, stackable",
+     "quantity": "12",
+     "unit": "ea",
+     "unit_price": "3.39"
+    },
+    {
+     "line_no": 70,
+     "sku": "OF-146",
+     "vendor_sku": "CL21005",
+     "description": "Surface cleaner, 750 ml",
+     "quantity": "17",
+     "unit": "ea",
+     "unit_price": "2.28"
+    },
+    {
+     "line_no": 80,
+     "sku": "OF-105",
+     "vendor_sku": "CL20185",
+     "description": "Ring binder A4, 2 rings, blue",
+     "quantity": "5",
+     "unit": "ea",
+     "unit_price": "1.74"
+    },
+    {
+     "line_no": 90,
+     "sku": "OF-112",
+     "vendor_sku": "CL20325",
+     "description": "Whiteboard marker, set of 4",
+     "quantity": "10",
+     "unit": "set",
+     "unit_price": "6.9"
+    },
+    {
+     "line_no": 100,
+     "sku": "OF-119",
+     "vendor_sku": "CL20465",
+     "description": "Notebook A5, ruled, hardback",
+     "quantity": "15",
+     "unit": "ea",
+     "unit_price": "3.47"
+    },
+    {
+     "line_no": 110,
+     "sku": "OF-126",
+     "vendor_sku": "CL20605",
+     "description": "Desk tape dispenser",
+     "quantity": "20",
+     "unit": "ea",
+     "unit_price": "5.95"
+    },
+    {
+     "line_no": 120,
+     "sku": "OF-133",
+     "vendor_sku": "CL20745",
+     "description": "Correction roller, pack of 10",
+     "quantity": "8",
+     "unit": "pack",
+     "unit_price": "12.6"
+    },
+    {
+     "line_no": 130,
+     "sku": "OF-140",
+     "vendor_sku": "CL20885",
+     "description": "Magazine file, cardboard, pack of 5",
+     "quantity": "13",
+     "unit": "pack",
+     "unit_price": "6.66"
+    },
+    {
+     "line_no": 140,
+     "sku": "OF-147",
+     "vendor_sku": "CL21025",
+     "description": "First aid refill kit",
+     "quantity": "18",
+     "unit": "ea",
+     "unit_price": "12.1"
+    },
+    {
+     "line_no": 150,
+     "sku": "OF-106",
+     "vendor_sku": "CL20205",
+     "description": "Punched pockets A4, pack of 100",
+     "quantity": "6",
+     "unit": "pack",
+     "unit_price": "3.62"
+    },
+    {
+     "line_no": 160,
+     "sku": "OF-113",
+     "vendor_sku": "CL20345",
+     "description": "Flipchart marker, set of 4",
+     "quantity": "11",
+     "unit": "set",
+     "unit_price": "7.35"
+    },
+    {
+     "line_no": 170,
+     "sku": "OF-120",
+     "vendor_sku": "CL20485",
+     "description": "Notebook A4, squared, hardback",
+     "quantity": "16",
+     "unit": "ea",
+     "unit_price": "4.92"
+    },
+    {
+     "line_no": 180,
+     "sku": "OF-127",
+     "vendor_sku": "CL20625",
+     "description": "Stapler, 25 sheets",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "9.2"
+    },
+    {
+     "line_no": 190,
+     "sku": "OF-134",
+     "vendor_sku": "CL20765",
+     "description": "Glue stick 40 g, pack of 5",
+     "quantity": "9",
+     "unit": "pack",
+     "unit_price": "6.05"
+    },
+    {
+     "line_no": 200,
+     "sku": "OF-141",
+     "vendor_sku": "CL20905",
+     "description": "Batteries AA, pack of 24",
+     "quantity": "14",
+     "unit": "pack",
+     "unit_price": "10.95"
+    },
+    {
+     "line_no": 210,
+     "sku": "OF-148",
+     "vendor_sku": "CL21045",
+     "description": "Key cabinet, 48 hooks",
+     "quantity": "19",
+     "unit": "ea",
+     "unit_price": "34.5"
+    },
+    {
+     "line_no": 220,
+     "sku": "OF-107",
+     "vendor_sku": "CL20225",
+     "description": "Subject dividers A4, 12 parts",
+     "quantity": "7",
+     "unit": "set",
+     "unit_price": "1.29"
+    },
+    {
+     "line_no": 230,
+     "sku": "OF-114",
+     "vendor_sku": "CL20365",
+     "description": "Highlighter, assorted, pack of 6",
+     "quantity": "12",
+     "unit": "pack",
+     "unit_price": "3.18"
+    },
+    {
+     "line_no": 240,
+     "sku": "OF-121",
+     "vendor_sku": "CL20505",
+     "description": "Flipchart pad, 40 sheets",
+     "quantity": "17",
+     "unit": "ea",
+     "unit_price": "11.3"
+    },
+    {
+     "line_no": 250,
+     "sku": "OF-128",
+     "vendor_sku": "CL20645",
+     "description": "Staples 26/6, box of 5,000",
+     "quantity": "5",
+     "unit": "box",
+     "unit_price": "1.12"
+    },
+    {
+     "line_no": 260,
+     "sku": "OF-135",
+     "vendor_sku": "CL20785",
+     "description": "Label sheets 63 x 38 mm, box of 100",
+     "quantity": "10",
+     "unit": "box",
+     "unit_price": "15.9"
+    },
+    {
+     "line_no": 270,
+     "sku": "OF-142",
+     "vendor_sku": "CL20925",
+     "description": "Hand soap, 5 l canister",
+     "quantity": "15",
+     "unit": "ea",
+     "unit_price": "9.65"
+    },
+    {
+     "line_no": 280,
+     "sku": "OF-101",
+     "vendor_sku": "CL20105",
+     "description": "Copier paper A4, 80 gsm, white",
+     "quantity": "20",
+     "unit": "ream",
+     "unit_price": "4.35"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0025",
+   "vendor_id": "V-7018",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-09-26",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "WP-301",
+     "vendor_sku": "NK-4007",
+     "description": "Desk lamp Vig, brass",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "58.4"
+    },
+    {
+     "line_no": 20,
+     "sku": "WP-302",
+     "vendor_sku": "NK-4020",
+     "description": "Desk lamp Vig, black",
+     "quantity": "8",
+     "unit": "ea",
+     "unit_price": "54.9"
+    },
+    {
+     "line_no": 30,
+     "sku": "WP-303",
+     "vendor_sku": "NK-4033",
+     "description": "Floor lamp Holm",
+     "quantity": "13",
+     "unit": "ea",
+     "unit_price": "119"
+    },
+    {
+     "line_no": 40,
+     "sku": "WP-304",
+     "vendor_sku": "NK-4046",
+     "description": "Pendant shade Holm, linen",
+     "quantity": "5",
+     "unit": "ea",
+     "unit_price": "76.3"
+    },
+    {
+     "line_no": 50,
+     "sku": "WP-305",
+     "vendor_sku": "NK-4059",
+     "description": "Coat stand Fjord, oak",
+     "quantity": "10",
+     "unit": "ea",
+     "unit_price": "88.5"
+    },
+    {
+     "line_no": 60,
+     "sku": "WP-306",
+     "vendor_sku": "NK-4072",
+     "description": "Coat hooks Fjord, set of 5",
+     "quantity": "15",
+     "unit": "set",
+     "unit_price": "23.8"
+    },
+    {
+     "line_no": 70,
+     "sku": "WP-307",
+     "vendor_sku": "NK-4085",
+     "description": "Umbrella stand, steel",
+     "quantity": "7",
+     "unit": "ea",
+     "unit_price": "41.2"
+    },
+    {
+     "line_no": 80,
+     "sku": "WP-308",
+     "vendor_sku": "NK-4098",
+     "description": "Waste bin 15 l, felt",
+     "quantity": "12",
+     "unit": "ea",
+     "unit_price": "19.6"
+    },
+    {
+     "line_no": 90,
+     "sku": "WP-309",
+     "vendor_sku": "NK-4111",
+     "description": "Recycling bin, 3 parts",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "97.4"
+    },
+    {
+     "line_no": 100,
+     "sku": "WP-310",
+     "vendor_sku": "NK-4124",
+     "description": "Plant pot 24 cm, sand",
+     "quantity": "9",
+     "unit": "ea",
+     "unit_price": "16.9"
+    },
+    {
+     "line_no": 110,
+     "sku": "WP-311",
+     "vendor_sku": "NK-4137",
+     "description": "Plant pot 32 cm, sand",
+     "quantity": "14",
+     "unit": "ea",
+     "unit_price": "27.1"
+    },
+    {
+     "line_no": 120,
+     "sku": "WP-312",
+     "vendor_sku": "NK-4150",
+     "description": "Plant trough, 80 cm",
+     "quantity": "6",
+     "unit": "ea",
+     "unit_price": "64.7"
+    },
+    {
+     "line_no": 130,
+     "sku": "WP-313",
+     "vendor_sku": "NK-4163",
+     "description": "Acoustic panel 60 x 60 cm, moss",
+     "quantity": "11",
+     "unit": "ea",
+     "unit_price": "38.2"
+    },
+    {
+     "line_no": 140,
+     "sku": "WP-314",
+     "vendor_sku": "NK-4176",
+     "description": "Acoustic panel 60 x 120 cm, moss",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "69.9"
+    },
+    {
+     "line_no": 150,
+     "sku": "WP-315",
+     "vendor_sku": "NK-4189",
+     "description": "Acoustic panel 60 x 120 cm, clay",
+     "quantity": "8",
+     "unit": "ea",
+     "unit_price": "69.9"
+    },
+    {
+     "line_no": 160,
+     "sku": "WP-316",
+     "vendor_sku": "NK-4202",
+     "description": "Desk divider 140 cm, grey",
+     "quantity": "13",
+     "unit": "ea",
+     "unit_price": "82.6"
+    },
+    {
+     "line_no": 170,
+     "sku": "WP-317",
+     "vendor_sku": "NK-4215",
+     "description": "Desk divider 160 cm, grey",
+     "quantity": "5",
+     "unit": "ea",
+     "unit_price": "91.3"
+    },
+    {
+     "line_no": 180,
+     "sku": "WP-318",
+     "vendor_sku": "NK-4228",
+     "description": "Wall clock 30 cm",
+     "quantity": "10",
+     "unit": "ea",
+     "unit_price": "32.4"
+    },
+    {
+     "line_no": 190,
+     "sku": "WP-319",
+     "vendor_sku": "NK-4241",
+     "description": "Pin board 90 x 60 cm, cork",
+     "quantity": "15",
+     "unit": "ea",
+     "unit_price": "28.7"
+    },
+    {
+     "line_no": 200,
+     "sku": "WP-320",
+     "vendor_sku": "NK-4254",
+     "description": "Pin board 120 x 90 cm, cork",
+     "quantity": "7",
+     "unit": "ea",
+     "unit_price": "46.5"
+    },
+    {
+     "line_no": 210,
+     "sku": "WP-321",
+     "vendor_sku": "NK-4267",
+     "description": "Glass board 120 x 90 cm, white",
+     "quantity": "12",
+     "unit": "ea",
+     "unit_price": "134"
+    },
+    {
+     "line_no": 220,
+     "sku": "WP-322",
+     "vendor_sku": "NK-4280",
+     "description": "Magnets for glass boards, set of 8",
+     "quantity": "4",
+     "unit": "set",
+     "unit_price": "12.4"
+    },
+    {
+     "line_no": 230,
+     "sku": "WP-323",
+     "vendor_sku": "NK-4293",
+     "description": "Seat cushion, wool, blue",
+     "quantity": "9",
+     "unit": "ea",
+     "unit_price": "24.8"
+    },
+    {
+     "line_no": 240,
+     "sku": "WP-324",
+     "vendor_sku": "NK-4306",
+     "description": "Seat cushion, wool, ochre",
+     "quantity": "14",
+     "unit": "ea",
+     "unit_price": "24.8"
+    },
+    {
+     "line_no": 250,
+     "sku": "WP-325",
+     "vendor_sku": "NK-4319",
+     "description": "Footrest, tilting",
+     "quantity": "6",
+     "unit": "ea",
+     "unit_price": "36.1"
+    },
+    {
+     "line_no": 260,
+     "sku": "WP-326",
+     "vendor_sku": "NK-4332",
+     "description": "Entrance mat 90 x 150 cm",
+     "quantity": "11",
+     "unit": "ea",
+     "unit_price": "78.9"
+    },
+    {
+     "line_no": 270,
+     "sku": "WP-327",
+     "vendor_sku": "NK-4345",
+     "description": "Entrance mat 60 x 90 cm",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "37.6"
+    },
+    {
+     "line_no": 280,
+     "sku": "WP-328",
+     "vendor_sku": "NK-4358",
+     "description": "Side table Lund, 45 cm",
+     "quantity": "8",
+     "unit": "ea",
+     "unit_price": "104"
+    },
+    {
+     "line_no": 290,
+     "sku": "WP-329",
+     "vendor_sku": "NK-4371",
+     "description": "Side table Lund, 60 cm",
+     "quantity": "13",
+     "unit": "ea",
+     "unit_price": "126.5"
+    },
+    {
+     "line_no": 300,
+     "sku": "WP-330",
+     "vendor_sku": "NK-4384",
+     "description": "Stool Lund, stackable",
+     "quantity": "5",
+     "unit": "ea",
+     "unit_price": "59.7"
+    },
+    {
+     "line_no": 310,
+     "sku": "WP-331",
+     "vendor_sku": "NK-4397",
+     "description": "Bench cushion, 120 cm",
+     "quantity": "10",
+     "unit": "ea",
+     "unit_price": "48.3"
+    },
+    {
+     "line_no": 320,
+     "sku": "WP-332",
+     "vendor_sku": "NK-4410",
+     "description": "Magazine rack, wall",
+     "quantity": "15",
+     "unit": "ea",
+     "unit_price": "43.9"
+    },
+    {
+     "line_no": 330,
+     "sku": "WP-333",
+     "vendor_sku": "NK-4423",
+     "description": "Shelf board Rand, 80 cm",
+     "quantity": "7",
+     "unit": "ea",
+     "unit_price": "29.4"
+    },
+    {
+     "line_no": 340,
+     "sku": "WP-334",
+     "vendor_sku": "NK-4436",
+     "description": "Shelf board Rand, 120 cm",
+     "quantity": "12",
+     "unit": "ea",
+     "unit_price": "39.8"
+    },
+    {
+     "line_no": 350,
+     "sku": "WP-335",
+     "vendor_sku": "NK-4449",
+     "description": "Shelf bracket Rand, pair",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "14.2"
+    },
+    {
+     "line_no": 360,
+     "sku": "WP-336",
+     "vendor_sku": "NK-4462",
+     "description": "Drawer insert, bamboo",
+     "quantity": "9",
+     "unit": "ea",
+     "unit_price": "17.5"
+    },
+    {
+     "line_no": 370,
+     "sku": "WP-337",
+     "vendor_sku": "NK-4475",
+     "description": "Pen tray, bamboo",
+     "quantity": "14",
+     "unit": "ea",
+     "unit_price": "11.1"
+    },
+    {
+     "line_no": 380,
+     "sku": "WP-338",
+     "vendor_sku": "NK-4488",
+     "description": "Blanket, recycled wool",
+     "quantity": "6",
+     "unit": "ea",
+     "unit_price": "42.7"
+    },
+    {
+     "line_no": 390,
+     "sku": "WP-339",
+     "vendor_sku": "NK-4501",
+     "description": "Water carafe, 1 l",
+     "quantity": "11",
+     "unit": "ea",
+     "unit_price": "15.3"
+    },
+    {
+     "line_no": 400,
+     "sku": "WP-340",
+     "vendor_sku": "NK-4514",
+     "description": "Tumbler 30 cl, set of 6",
+     "quantity": "3",
+     "unit": "set",
+     "unit_price": "21.9"
+    },
+    {
+     "line_no": 410,
+     "sku": "WP-341",
+     "vendor_sku": "NK-4527",
+     "description": "Coffee mug, stoneware, set of 4",
+     "quantity": "8",
+     "unit": "set",
+     "unit_price": "26.4"
+    },
+    {
+     "line_no": 420,
+     "sku": "WP-342",
+     "vendor_sku": "NK-4540",
+     "description": "Serving tray, birch",
+     "quantity": "13",
+     "unit": "ea",
+     "unit_price": "18.6"
+    },
+    {
+     "line_no": 430,
+     "sku": "WP-343",
+     "vendor_sku": "NK-4553",
+     "description": "Tea towel, linen, pack of 3",
+     "quantity": "5",
+     "unit": "pack",
+     "unit_price": "13.7"
+    },
+    {
+     "line_no": 440,
+     "sku": "WP-344",
+     "vendor_sku": "NK-4566",
+     "description": "Doorstop, rubber",
+     "quantity": "10",
+     "unit": "ea",
+     "unit_price": "6.2"
+    },
+    {
+     "line_no": 450,
+     "sku": "WP-345",
+     "vendor_sku": "NK-4579",
+     "description": "Door sign holder A5",
+     "quantity": "15",
+     "unit": "ea",
+     "unit_price": "9.9"
+    },
+    {
+     "line_no": 460,
+     "sku": "WP-346",
+     "vendor_sku": "NK-4592",
+     "description": "Cable cover, 1.8 m",
+     "quantity": "7",
+     "unit": "ea",
+     "unit_price": "12.8"
+    },
+    {
+     "line_no": 470,
+     "sku": "WP-347",
+     "vendor_sku": "NK-4605",
+     "description": "Felt pad for chair legs, 22 mm",
+     "quantity": "500",
+     "unit": "ea",
+     "unit_price": "0.036"
+    },
+    {
+     "line_no": 480,
+     "sku": "WP-348",
+     "vendor_sku": "NK-4618",
+     "description": "Hanging rail, 2 m",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "22.2"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0026",
+   "vendor_id": "V-7011",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-12",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "CS-481",
+     "vendor_sku": "LA-LEAD",
+     "description": "Lead consultant, warehouse system selection",
+     "quantity": "30",
+     "unit": "day",
+     "unit_price": "784"
+    },
+    {
+     "line_no": 20,
+     "sku": "CS-482",
+     "vendor_sku": "LA-JUN",
+     "description": "Consultant, warehouse system selection",
+     "quantity": "25",
+     "unit": "day",
+     "unit_price": "560"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0027",
+   "vendor_id": "V-7015",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "PR-101",
+     "vendor_sku": "MF-P11",
+     "description": "Leaflet A5, Open House",
+     "quantity": "250",
+     "unit": "ea",
+     "unit_price": "0.084"
+    },
+    {
+     "line_no": 20,
+     "sku": "PR-201",
+     "vendor_sku": "MF-P21",
+     "description": "Leaflet DL, folded, Open House",
+     "quantity": "450",
+     "unit": "ea",
+     "unit_price": "0.112"
+    },
+    {
+     "line_no": 30,
+     "sku": "PR-301",
+     "vendor_sku": "MF-P31",
+     "description": "Brochure A4, 16 pages, Open House",
+     "quantity": "90",
+     "unit": "ea",
+     "unit_price": "1.37"
+    },
+    {
+     "line_no": 40,
+     "sku": "PR-401",
+     "vendor_sku": "MF-P41",
+     "description": "Booklet A5, 8 pages, Open House",
+     "quantity": "75",
+     "unit": "ea",
+     "unit_price": "0.58"
+    },
+    {
+     "line_no": 50,
+     "sku": "PR-501",
+     "vendor_sku": "MF-P51",
+     "description": "Poster A2, Open House",
+     "quantity": "22",
+     "unit": "ea",
+     "unit_price": "2.43"
+    },
+    {
+     "line_no": 60,
+     "sku": "PR-601",
+     "vendor_sku": "MF-P61",
+     "description": "Sticker, round, 60 mm, Open House",
+     "quantity": "275",
+     "unit": "ea",
+     "unit_price": "0.093"
+    },
+    {
+     "line_no": 70,
+     "sku": "PR-701",
+     "vendor_sku": "MF-P71",
+     "description": "Roll-up banner, 85 x 200 cm, Open House",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "68.35"
+    },
+    {
+     "line_no": 80,
+     "sku": "PR-801",
+     "vendor_sku": "MF-P81",
+     "description": "Postcard A6, Open House",
+     "quantity": "210",
+     "unit": "ea",
+     "unit_price": "0.131"
+    },
+    {
+     "line_no": 90,
+     "sku": "PR-102",
+     "vendor_sku": "MF-P12",
+     "description": "Leaflet A5, Autumn Range",
+     "quantity": "750",
+     "unit": "ea",
+     "unit_price": "0.087"
+    },
+    {
+     "line_no": 100,
+     "sku": "PR-202",
+     "vendor_sku": "MF-P22",
+     "description": "Leaflet DL, folded, Autumn Range",
+     "quantity": "300",
+     "unit": "ea",
+     "unit_price": "0.116"
+    },
+    {
+     "line_no": 110,
+     "sku": "PR-302",
+     "vendor_sku": "MF-P32",
+     "description": "Brochure A4, 16 pages, Autumn Range",
+     "quantity": "65",
+     "unit": "ea",
+     "unit_price": "1.43"
+    },
+    {
+     "line_no": 120,
+     "sku": "PR-402",
+     "vendor_sku": "MF-P42",
+     "description": "Booklet A5, 8 pages, Autumn Range",
+     "quantity": "150",
+     "unit": "ea",
+     "unit_price": "0.61"
+    },
+    {
+     "line_no": 130,
+     "sku": "PR-502",
+     "vendor_sku": "MF-P52",
+     "description": "Poster A2, Autumn Range",
+     "quantity": "15",
+     "unit": "ea",
+     "unit_price": "2.54"
+    },
+    {
+     "line_no": 140,
+     "sku": "PR-602",
+     "vendor_sku": "MF-P62",
+     "description": "Sticker, round, 60 mm, Autumn Range",
+     "quantity": "180",
+     "unit": "ea",
+     "unit_price": "0.095"
+    },
+    {
+     "line_no": 150,
+     "sku": "PR-702",
+     "vendor_sku": "MF-P72",
+     "description": "Roll-up banner, 85 x 200 cm, Autumn Range",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "69.8"
+    },
+    {
+     "line_no": 160,
+     "sku": "PR-802",
+     "vendor_sku": "MF-P82",
+     "description": "Postcard A6, Autumn Range",
+     "quantity": "130",
+     "unit": "ea",
+     "unit_price": "0.136"
+    },
+    {
+     "line_no": 170,
+     "sku": "PR-103",
+     "vendor_sku": "MF-P13",
+     "description": "Leaflet A5, Careers",
+     "quantity": "500",
+     "unit": "ea",
+     "unit_price": "0.09"
+    },
+    {
+     "line_no": 180,
+     "sku": "PR-203",
+     "vendor_sku": "MF-P23",
+     "description": "Leaflet DL, folded, Careers",
+     "quantity": "600",
+     "unit": "ea",
+     "unit_price": "0.12"
+    },
+    {
+     "line_no": 190,
+     "sku": "PR-303",
+     "vendor_sku": "MF-P33",
+     "description": "Brochure A4, 16 pages, Careers",
+     "quantity": "40",
+     "unit": "ea",
+     "unit_price": "1.49"
+    },
+    {
+     "line_no": 200,
+     "sku": "PR-403",
+     "vendor_sku": "MF-P43",
+     "description": "Booklet A5, 8 pages, Careers",
+     "quantity": "120",
+     "unit": "ea",
+     "unit_price": "0.64"
+    },
+    {
+     "line_no": 210,
+     "sku": "PR-503",
+     "vendor_sku": "MF-P53",
+     "description": "Poster A2, Careers",
+     "quantity": "35",
+     "unit": "ea",
+     "unit_price": "2.65"
+    },
+    {
+     "line_no": 220,
+     "sku": "PR-603",
+     "vendor_sku": "MF-P63",
+     "description": "Sticker, round, 60 mm, Careers",
+     "quantity": "120",
+     "unit": "ea",
+     "unit_price": "0.097"
+    },
+    {
+     "line_no": 230,
+     "sku": "PR-703",
+     "vendor_sku": "MF-P73",
+     "description": "Roll-up banner, 85 x 200 cm, Careers",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "71.25"
+    },
+    {
+     "line_no": 240,
+     "sku": "PR-803",
+     "vendor_sku": "MF-P83",
+     "description": "Postcard A6, Careers",
+     "quantity": "325",
+     "unit": "ea",
+     "unit_price": "0.141"
+    },
+    {
+     "line_no": 250,
+     "sku": "PR-104",
+     "vendor_sku": "MF-P14",
+     "description": "Leaflet A5, Partner Day",
+     "quantity": "250",
+     "unit": "ea",
+     "unit_price": "0.093"
+    },
+    {
+     "line_no": 260,
+     "sku": "PR-204",
+     "vendor_sku": "MF-P24",
+     "description": "Leaflet DL, folded, Partner Day",
+     "quantity": "450",
+     "unit": "ea",
+     "unit_price": "0.124"
+    },
+    {
+     "line_no": 270,
+     "sku": "PR-304",
+     "vendor_sku": "MF-P34",
+     "description": "Brochure A4, 16 pages, Partner Day",
+     "quantity": "90",
+     "unit": "ea",
+     "unit_price": "1.55"
+    },
+    {
+     "line_no": 280,
+     "sku": "PR-404",
+     "vendor_sku": "MF-P44",
+     "description": "Booklet A5, 8 pages, Partner Day",
+     "quantity": "75",
+     "unit": "ea",
+     "unit_price": "0.67"
+    },
+    {
+     "line_no": 290,
+     "sku": "PR-504",
+     "vendor_sku": "MF-P54",
+     "description": "Poster A2, Partner Day",
+     "quantity": "22",
+     "unit": "ea",
+     "unit_price": "2.76"
+    },
+    {
+     "line_no": 300,
+     "sku": "PR-604",
+     "vendor_sku": "MF-P64",
+     "description": "Sticker, round, 60 mm, Partner Day",
+     "quantity": "275",
+     "unit": "ea",
+     "unit_price": "0.099"
+    },
+    {
+     "line_no": 310,
+     "sku": "PR-704",
+     "vendor_sku": "MF-P74",
+     "description": "Roll-up banner, 85 x 200 cm, Partner Day",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "72.7"
+    },
+    {
+     "line_no": 320,
+     "sku": "PR-804",
+     "vendor_sku": "MF-P84",
+     "description": "Postcard A6, Partner Day",
+     "quantity": "210",
+     "unit": "ea",
+     "unit_price": "0.146"
+    },
+    {
+     "line_no": 330,
+     "sku": "PR-105",
+     "vendor_sku": "MF-P15",
+     "description": "Leaflet A5, Quick Start",
+     "quantity": "750",
+     "unit": "ea",
+     "unit_price": "0.096"
+    },
+    {
+     "line_no": 340,
+     "sku": "PR-205",
+     "vendor_sku": "MF-P25",
+     "description": "Leaflet DL, folded, Quick Start",
+     "quantity": "300",
+     "unit": "ea",
+     "unit_price": "0.128"
+    },
+    {
+     "line_no": 350,
+     "sku": "PR-305",
+     "vendor_sku": "MF-P35",
+     "description": "Brochure A4, 16 pages, Quick Start",
+     "quantity": "65",
+     "unit": "ea",
+     "unit_price": "1.61"
+    },
+    {
+     "line_no": 360,
+     "sku": "PR-405",
+     "vendor_sku": "MF-P45",
+     "description": "Booklet A5, 8 pages, Quick Start",
+     "quantity": "150",
+     "unit": "ea",
+     "unit_price": "0.7"
+    },
+    {
+     "line_no": 370,
+     "sku": "PR-505",
+     "vendor_sku": "MF-P55",
+     "description": "Poster A2, Quick Start",
+     "quantity": "15",
+     "unit": "ea",
+     "unit_price": "2.87"
+    },
+    {
+     "line_no": 380,
+     "sku": "PR-605",
+     "vendor_sku": "MF-P65",
+     "description": "Sticker, round, 60 mm, Quick Start",
+     "quantity": "180",
+     "unit": "ea",
+     "unit_price": "0.101"
+    },
+    {
+     "line_no": 390,
+     "sku": "PR-705",
+     "vendor_sku": "MF-P75",
+     "description": "Roll-up banner, 85 x 200 cm, Quick Start",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "74.15"
+    },
+    {
+     "line_no": 400,
+     "sku": "PR-805",
+     "vendor_sku": "MF-P85",
+     "description": "Postcard A6, Quick Start",
+     "quantity": "130",
+     "unit": "ea",
+     "unit_price": "0.151"
+    },
+    {
+     "line_no": 410,
+     "sku": "PR-106",
+     "vendor_sku": "MF-P16",
+     "description": "Leaflet A5, Service Plan",
+     "quantity": "500",
+     "unit": "ea",
+     "unit_price": "0.099"
+    },
+    {
+     "line_no": 420,
+     "sku": "PR-206",
+     "vendor_sku": "MF-P26",
+     "description": "Leaflet DL, folded, Service Plan",
+     "quantity": "600",
+     "unit": "ea",
+     "unit_price": "0.132"
+    },
+    {
+     "line_no": 430,
+     "sku": "PR-306",
+     "vendor_sku": "MF-P36",
+     "description": "Brochure A4, 16 pages, Service Plan",
+     "quantity": "40",
+     "unit": "ea",
+     "unit_price": "1.67"
+    },
+    {
+     "line_no": 440,
+     "sku": "PR-406",
+     "vendor_sku": "MF-P46",
+     "description": "Booklet A5, 8 pages, Service Plan",
+     "quantity": "120",
+     "unit": "ea",
+     "unit_price": "0.73"
+    },
+    {
+     "line_no": 450,
+     "sku": "PR-506",
+     "vendor_sku": "MF-P56",
+     "description": "Poster A2, Service Plan",
+     "quantity": "35",
+     "unit": "ea",
+     "unit_price": "2.98"
+    },
+    {
+     "line_no": 460,
+     "sku": "PR-606",
+     "vendor_sku": "MF-P66",
+     "description": "Sticker, round, 60 mm, Service Plan",
+     "quantity": "120",
+     "unit": "ea",
+     "unit_price": "0.103"
+    },
+    {
+     "line_no": 470,
+     "sku": "PR-706",
+     "vendor_sku": "MF-P76",
+     "description": "Roll-up banner, 85 x 200 cm, Service Plan",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "75.6"
+    },
+    {
+     "line_no": 480,
+     "sku": "PR-806",
+     "vendor_sku": "MF-P86",
+     "description": "Postcard A6, Service Plan",
+     "quantity": "325",
+     "unit": "ea",
+     "unit_price": "0.156"
+    },
+    {
+     "line_no": 490,
+     "sku": "PR-107",
+     "vendor_sku": "MF-P17",
+     "description": "Leaflet A5, Winter Fair",
+     "quantity": "250",
+     "unit": "ea",
+     "unit_price": "0.102"
+    },
+    {
+     "line_no": 500,
+     "sku": "PR-207",
+     "vendor_sku": "MF-P27",
+     "description": "Leaflet DL, folded, Winter Fair",
+     "quantity": "450",
+     "unit": "ea",
+     "unit_price": "0.136"
+    },
+    {
+     "line_no": 510,
+     "sku": "PR-307",
+     "vendor_sku": "MF-P37",
+     "description": "Brochure A4, 16 pages, Winter Fair",
+     "quantity": "90",
+     "unit": "ea",
+     "unit_price": "1.73"
+    },
+    {
+     "line_no": 520,
+     "sku": "PR-407",
+     "vendor_sku": "MF-P47",
+     "description": "Booklet A5, 8 pages, Winter Fair",
+     "quantity": "75",
+     "unit": "ea",
+     "unit_price": "0.76"
+    },
+    {
+     "line_no": 530,
+     "sku": "PR-507",
+     "vendor_sku": "MF-P57",
+     "description": "Poster A2, Winter Fair",
+     "quantity": "22",
+     "unit": "ea",
+     "unit_price": "3.09"
+    },
+    {
+     "line_no": 540,
+     "sku": "PR-607",
+     "vendor_sku": "MF-P67",
+     "description": "Sticker, round, 60 mm, Winter Fair",
+     "quantity": "275",
+     "unit": "ea",
+     "unit_price": "0.105"
+    },
+    {
+     "line_no": 550,
+     "sku": "PR-707",
+     "vendor_sku": "MF-P77",
+     "description": "Roll-up banner, 85 x 200 cm, Winter Fair",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "77.05"
+    },
+    {
+     "line_no": 560,
+     "sku": "PR-807",
+     "vendor_sku": "MF-P87",
+     "description": "Postcard A6, Winter Fair",
+     "quantity": "210",
+     "unit": "ea",
+     "unit_price": "0.161"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0028",
+   "vendor_id": "V-7017",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "OF-101",
+     "vendor_sku": "CL20105",
+     "description": "Copier paper A4, 80 gsm, white",
+     "quantity": "5",
+     "unit": "ream",
+     "unit_price": "4.35"
+    },
+    {
+     "line_no": 20,
+     "sku": "OF-106",
+     "vendor_sku": "CL20205",
+     "description": "Punched pockets A4, pack of 100",
+     "quantity": "12",
+     "unit": "pack",
+     "unit_price": "3.62"
+    },
+    {
+     "line_no": 30,
+     "sku": "OF-111",
+     "vendor_sku": "CL20305",
+     "description": "Gel pen 0.5 mm, black, box of 12",
+     "quantity": "19",
+     "unit": "box",
+     "unit_price": "9.84"
+    },
+    {
+     "line_no": 40,
+     "sku": "OF-116",
+     "vendor_sku": "CL20405",
+     "description": "Pencil HB, box of 12",
+     "quantity": "7",
+     "unit": "box",
+     "unit_price": "2.4"
+    },
+    {
+     "line_no": 50,
+     "sku": "OF-121",
+     "vendor_sku": "CL20505",
+     "description": "Flipchart pad, 40 sheets",
+     "quantity": "14",
+     "unit": "ea",
+     "unit_price": "11.3"
+    },
+    {
+     "line_no": 60,
+     "sku": "OF-126",
+     "vendor_sku": "CL20605",
+     "description": "Desk tape dispenser",
+     "quantity": "21",
+     "unit": "ea",
+     "unit_price": "5.95"
+    },
+    {
+     "line_no": 70,
+     "sku": "OF-131",
+     "vendor_sku": "CL20705",
+     "description": "Paper clips 32 mm, box of 1,000",
+     "quantity": "9",
+     "unit": "box",
+     "unit_price": "3.06"
+    },
+    {
+     "line_no": 80,
+     "sku": "OF-136",
+     "vendor_sku": "CL20805",
+     "description": "Thermal labels 100 x 150 mm",
+     "quantity": "16",
+     "unit": "roll",
+     "unit_price": "7.72"
+    },
+    {
+     "line_no": 90,
+     "sku": "OF-141",
+     "vendor_sku": "CL20905",
+     "description": "Batteries AA, pack of 24",
+     "quantity": "23",
+     "unit": "pack",
+     "unit_price": "10.95"
+    },
+    {
+     "line_no": 100,
+     "sku": "OF-146",
+     "vendor_sku": "CL21005",
+     "description": "Surface cleaner, 750 ml",
+     "quantity": "11",
+     "unit": "ea",
+     "unit_price": "2.28"
+    },
+    {
+     "line_no": 110,
+     "sku": "OF-103",
+     "vendor_sku": "CL20145",
+     "description": "Lever arch file A4, 70 mm, black",
+     "quantity": "18",
+     "unit": "ea",
+     "unit_price": "2.15"
+    },
+    {
+     "line_no": 120,
+     "sku": "OF-108",
+     "vendor_sku": "CL20245",
+     "description": "Suspension files A4, box of 50",
+     "quantity": "6",
+     "unit": "box",
+     "unit_price": "21.4"
+    },
+    {
+     "line_no": 130,
+     "sku": "OF-113",
+     "vendor_sku": "CL20345",
+     "description": "Flipchart marker, set of 4",
+     "quantity": "13",
+     "unit": "set",
+     "unit_price": "7.35"
+    },
+    {
+     "line_no": 140,
+     "sku": "OF-118",
+     "vendor_sku": "CL20445",
+     "description": "Index tabs, pack of 140",
+     "quantity": "20",
+     "unit": "pack",
+     "unit_price": "1.86"
+    },
+    {
+     "line_no": 150,
+     "sku": "OF-123",
+     "vendor_sku": "CL20545",
+     "description": "Envelopes C4, board backed, box of 125",
+     "quantity": "8",
+     "unit": "box",
+     "unit_price": "26.7"
+    },
+    {
+     "line_no": 160,
+     "sku": "OF-128",
+     "vendor_sku": "CL20645",
+     "description": "Staples 26/6, box of 5,000",
+     "quantity": "15",
+     "unit": "box",
+     "unit_price": "1.12"
+    },
+    {
+     "line_no": 170,
+     "sku": "OF-133",
+     "vendor_sku": "CL20745",
+     "description": "Correction roller, pack of 10",
+     "quantity": "22",
+     "unit": "pack",
+     "unit_price": "12.6"
+    },
+    {
+     "line_no": 180,
+     "sku": "OF-138",
+     "vendor_sku": "CL20845",
+     "description": "Desk pad, felt, grey",
+     "quantity": "10",
+     "unit": "ea",
+     "unit_price": "13.8"
+    },
+    {
+     "line_no": 190,
+     "sku": "OF-143",
+     "vendor_sku": "CL20945",
+     "description": "Paper towels, case of 3,000",
+     "quantity": "17",
+     "unit": "case",
+     "unit_price": "22.3"
+    },
+    {
+     "line_no": 200,
+     "sku": "OF-148",
+     "vendor_sku": "CL21045",
+     "description": "Key cabinet, 48 hooks",
+     "quantity": "5",
+     "unit": "ea",
+     "unit_price": "34.5"
+    },
+    {
+     "line_no": 210,
+     "sku": "OF-105",
+     "vendor_sku": "CL20185",
+     "description": "Ring binder A4, 2 rings, blue",
+     "quantity": "12",
+     "unit": "ea",
+     "unit_price": "1.74"
+    },
+    {
+     "line_no": 220,
+     "sku": "OF-110",
+     "vendor_sku": "CL20285",
+     "description": "Ballpoint pen, medium, blue, box of 50",
+     "quantity": "19",
+     "unit": "box",
+     "unit_price": "7.46"
+    },
+    {
+     "line_no": 230,
+     "sku": "OF-115",
+     "vendor_sku": "CL20385",
+     "description": "Permanent marker, black, box of 10",
+     "quantity": "7",
+     "unit": "box",
+     "unit_price": "8.25"
+    },
+    {
+     "line_no": 240,
+     "sku": "OF-120",
+     "vendor_sku": "CL20485",
+     "description": "Notebook A4, squared, hardback",
+     "quantity": "14",
+     "unit": "ea",
+     "unit_price": "4.92"
+    },
+    {
+     "line_no": 250,
+     "sku": "OF-125",
+     "vendor_sku": "CL20585",
+     "description": "Parcel tape 50 mm, clear, pack of 6",
+     "quantity": "21",
+     "unit": "pack",
+     "unit_price": "8.64"
+    },
+    {
+     "line_no": 260,
+     "sku": "OF-130",
+     "vendor_sku": "CL20685",
+     "description": "Scissors, 21 cm",
+     "quantity": "9",
+     "unit": "ea",
+     "unit_price": "2.95"
+    },
+    {
+     "line_no": 270,
+     "sku": "OF-135",
+     "vendor_sku": "CL20785",
+     "description": "Label sheets 63 x 38 mm, box of 100",
+     "quantity": "16",
+     "unit": "box",
+     "unit_price": "15.9"
+    },
+    {
+     "line_no": 280,
+     "sku": "OF-140",
+     "vendor_sku": "CL20885",
+     "description": "Magazine file, cardboard, pack of 5",
+     "quantity": "23",
+     "unit": "pack",
+     "unit_price": "6.66"
+    },
+    {
+     "line_no": 290,
+     "sku": "OF-145",
+     "vendor_sku": "CL20985",
+     "description": "Bin liners 60 l, roll of 50",
+     "quantity": "11",
+     "unit": "roll",
+     "unit_price": "4.15"
+    },
+    {
+     "line_no": 300,
+     "sku": "OF-102",
+     "vendor_sku": "CL20125",
+     "description": "Copier paper A3, 80 gsm, white",
+     "quantity": "18",
+     "unit": "ream",
+     "unit_price": "8.9"
+    },
+    {
+     "line_no": 310,
+     "sku": "OF-107",
+     "vendor_sku": "CL20225",
+     "description": "Subject dividers A4, 12 parts",
+     "quantity": "6",
+     "unit": "set",
+     "unit_price": "1.29"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0029",
+   "vendor_id": "V-7018",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "WP-303",
+     "vendor_sku": "NK-4033",
+     "description": "Floor lamp Holm",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "119"
+    },
+    {
+     "line_no": 20,
+     "sku": "WP-308",
+     "vendor_sku": "NK-4098",
+     "description": "Waste bin 15 l, felt",
+     "quantity": "7",
+     "unit": "ea",
+     "unit_price": "19.6"
+    },
+    {
+     "line_no": 30,
+     "sku": "WP-313",
+     "vendor_sku": "NK-4163",
+     "description": "Acoustic panel 60 x 60 cm, moss",
+     "quantity": "12",
+     "unit": "ea",
+     "unit_price": "38.2"
+    },
+    {
+     "line_no": 40,
+     "sku": "WP-318",
+     "vendor_sku": "NK-4228",
+     "description": "Wall clock 30 cm",
+     "quantity": "6",
+     "unit": "ea",
+     "unit_price": "32.4"
+    },
+    {
+     "line_no": 50,
+     "sku": "WP-323",
+     "vendor_sku": "NK-4293",
+     "description": "Seat cushion, wool, blue",
+     "quantity": "11",
+     "unit": "ea",
+     "unit_price": "24.8"
+    },
+    {
+     "line_no": 60,
+     "sku": "WP-328",
+     "vendor_sku": "NK-4358",
+     "description": "Side table Lund, 45 cm",
+     "quantity": "5",
+     "unit": "ea",
+     "unit_price": "104"
+    },
+    {
+     "line_no": 70,
+     "sku": "WP-333",
+     "vendor_sku": "NK-4423",
+     "description": "Shelf board Rand, 80 cm",
+     "quantity": "10",
+     "unit": "ea",
+     "unit_price": "29.4"
+    },
+    {
+     "line_no": 80,
+     "sku": "WP-338",
+     "vendor_sku": "NK-4488",
+     "description": "Blanket, recycled wool",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "42.7"
+    },
+    {
+     "line_no": 90,
+     "sku": "WP-343",
+     "vendor_sku": "NK-4553",
+     "description": "Tea towel, linen, pack of 3",
+     "quantity": "9",
+     "unit": "pack",
+     "unit_price": "13.7"
+    },
+    {
+     "line_no": 100,
+     "sku": "WP-348",
+     "vendor_sku": "NK-4618",
+     "description": "Hanging rail, 2 m",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "22.2"
+    },
+    {
+     "line_no": 110,
+     "sku": "WP-305",
+     "vendor_sku": "NK-4059",
+     "description": "Coat stand Fjord, oak",
+     "quantity": "8",
+     "unit": "ea",
+     "unit_price": "88.5"
+    },
+    {
+     "line_no": 120,
+     "sku": "WP-310",
+     "vendor_sku": "NK-4124",
+     "description": "Plant pot 24 cm, sand",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "16.9"
+    },
+    {
+     "line_no": 130,
+     "sku": "WP-315",
+     "vendor_sku": "NK-4189",
+     "description": "Acoustic panel 60 x 120 cm, clay",
+     "quantity": "7",
+     "unit": "ea",
+     "unit_price": "69.9"
+    },
+    {
+     "line_no": 140,
+     "sku": "WP-320",
+     "vendor_sku": "NK-4254",
+     "description": "Pin board 120 x 90 cm, cork",
+     "quantity": "12",
+     "unit": "ea",
+     "unit_price": "46.5"
+    },
+    {
+     "line_no": 150,
+     "sku": "WP-325",
+     "vendor_sku": "NK-4319",
+     "description": "Footrest, tilting",
+     "quantity": "6",
+     "unit": "ea",
+     "unit_price": "36.1"
+    },
+    {
+     "line_no": 160,
+     "sku": "WP-330",
+     "vendor_sku": "NK-4384",
+     "description": "Stool Lund, stackable",
+     "quantity": "11",
+     "unit": "ea",
+     "unit_price": "59.7"
+    },
+    {
+     "line_no": 170,
+     "sku": "WP-335",
+     "vendor_sku": "NK-4449",
+     "description": "Shelf bracket Rand, pair",
+     "quantity": "5",
+     "unit": "ea",
+     "unit_price": "14.2"
+    },
+    {
+     "line_no": 180,
+     "sku": "WP-340",
+     "vendor_sku": "NK-4514",
+     "description": "Tumbler 30 cl, set of 6",
+     "quantity": "10",
+     "unit": "set",
+     "unit_price": "21.9"
+    },
+    {
+     "line_no": 190,
+     "sku": "WP-345",
+     "vendor_sku": "NK-4579",
+     "description": "Door sign holder A5",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "9.9"
+    },
+    {
+     "line_no": 200,
+     "sku": "WP-302",
+     "vendor_sku": "NK-4020",
+     "description": "Desk lamp Vig, black",
+     "quantity": "9",
+     "unit": "ea",
+     "unit_price": "54.9"
+    },
+    {
+     "line_no": 210,
+     "sku": "WP-307",
+     "vendor_sku": "NK-4085",
+     "description": "Umbrella stand, steel",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "41.2"
+    },
+    {
+     "line_no": 220,
+     "sku": "WP-312",
+     "vendor_sku": "NK-4150",
+     "description": "Plant trough, 80 cm",
+     "quantity": "8",
+     "unit": "ea",
+     "unit_price": "64.7"
+    },
+    {
+     "line_no": 230,
+     "sku": "WP-317",
+     "vendor_sku": "NK-4215",
+     "description": "Desk divider 160 cm, grey",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "91.3"
+    },
+    {
+     "line_no": 240,
+     "sku": "WP-322",
+     "vendor_sku": "NK-4280",
+     "description": "Magnets for glass boards, set of 8",
+     "quantity": "7",
+     "unit": "set",
+     "unit_price": "12.4"
+    },
+    {
+     "line_no": 250,
+     "sku": "WP-327",
+     "vendor_sku": "NK-4345",
+     "description": "Entrance mat 60 x 90 cm",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "37.6"
+    },
+    {
+     "line_no": 260,
+     "sku": "WP-332",
+     "vendor_sku": "NK-4410",
+     "description": "Magazine rack, wall",
+     "quantity": "6",
+     "unit": "ea",
+     "unit_price": "43.9"
+    },
+    {
+     "line_no": 270,
+     "sku": "WP-337",
+     "vendor_sku": "NK-4475",
+     "description": "Pen tray, bamboo",
+     "quantity": "11",
+     "unit": "ea",
+     "unit_price": "11.1"
+    },
+    {
+     "line_no": 280,
+     "sku": "WP-342",
+     "vendor_sku": "NK-4540",
+     "description": "Serving tray, birch",
+     "quantity": "5",
+     "unit": "ea",
+     "unit_price": "18.6"
+    },
+    {
+     "line_no": 290,
+     "sku": "WP-304",
+     "vendor_sku": "NK-4046",
+     "description": "Pendant shade Holm, linen",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "76.3"
+    },
+    {
+     "line_no": 300,
+     "sku": "WP-309",
+     "vendor_sku": "NK-4111",
+     "description": "Recycling bin, 3 parts",
+     "quantity": "9",
+     "unit": "ea",
+     "unit_price": "97.4"
+    },
+    {
+     "line_no": 310,
+     "sku": "WP-314",
+     "vendor_sku": "NK-4176",
+     "description": "Acoustic panel 60 x 120 cm, moss",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "69.9"
+    },
+    {
+     "line_no": 320,
+     "sku": "WP-319",
+     "vendor_sku": "NK-4241",
+     "description": "Pin board 90 x 60 cm, cork",
+     "quantity": "8",
+     "unit": "ea",
+     "unit_price": "28.7"
+    },
+    {
+     "line_no": 330,
+     "sku": "WP-324",
+     "vendor_sku": "NK-4306",
+     "description": "Seat cushion, wool, ochre",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "24.8"
+    },
+    {
+     "line_no": 340,
+     "sku": "WP-329",
+     "vendor_sku": "NK-4371",
+     "description": "Side table Lund, 60 cm",
+     "quantity": "7",
+     "unit": "ea",
+     "unit_price": "126.5"
+    },
+    {
+     "line_no": 350,
+     "sku": "WP-334",
+     "vendor_sku": "NK-4436",
+     "description": "Shelf board Rand, 120 cm",
+     "quantity": "12",
+     "unit": "ea",
+     "unit_price": "39.8"
+    },
+    {
+     "line_no": 360,
+     "sku": "WP-339",
+     "vendor_sku": "NK-4501",
+     "description": "Water carafe, 1 l",
+     "quantity": "6",
+     "unit": "ea",
+     "unit_price": "15.3"
+    },
+    {
+     "line_no": 370,
+     "sku": "WP-344",
+     "vendor_sku": "NK-4566",
+     "description": "Doorstop, rubber",
+     "quantity": "11",
+     "unit": "ea",
+     "unit_price": "6.2"
+    },
+    {
+     "line_no": 380,
+     "sku": "WP-301",
+     "vendor_sku": "NK-4007",
+     "description": "Desk lamp Vig, brass",
+     "quantity": "5",
+     "unit": "ea",
+     "unit_price": "58.4"
+    },
+    {
+     "line_no": 390,
+     "sku": "WP-306",
+     "vendor_sku": "NK-4072",
+     "description": "Coat hooks Fjord, set of 5",
+     "quantity": "10",
+     "unit": "set",
+     "unit_price": "23.8"
+    },
+    {
+     "line_no": 400,
+     "sku": "WP-311",
+     "vendor_sku": "NK-4137",
+     "description": "Plant pot 32 cm, sand",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "27.1"
+    },
+    {
+     "line_no": 410,
+     "sku": "WP-316",
+     "vendor_sku": "NK-4202",
+     "description": "Desk divider 140 cm, grey",
+     "quantity": "9",
+     "unit": "ea",
+     "unit_price": "82.6"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0030",
+   "vendor_id": "V-7012",
+   "currency": "EUR",
+   "status": "open",
+   "order_date": "2026-10-15",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "CS-490",
+     "vendor_sku": "TV-515",
+     "description": "Data migration, consultant",
+     "quantity": "240",
+     "unit": "hour",
+     "unit_price": "118"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0031",
+   "vendor_id": "V-7015",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "DS-101S",
+     "vendor_sku": "MF-S101",
+     "description": "Door sign, room 1.01, kitchen",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "33.6"
+    },
+    {
+     "line_no": 20,
+     "sku": "DS-102S",
+     "vendor_sku": "MF-S102",
+     "description": "Door sign, room 1.02, meeting room",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "52.8"
+    },
+    {
+     "line_no": 30,
+     "sku": "DS-103S",
+     "vendor_sku": "MF-S103",
+     "description": "Door sign, room 1.03, single office",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "38.5"
+    },
+    {
+     "line_no": 40,
+     "sku": "DS-104S",
+     "vendor_sku": "MF-S104",
+     "description": "Door sign, room 1.04, store room",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "29.9"
+    },
+    {
+     "line_no": 50,
+     "sku": "DS-105S",
+     "vendor_sku": "MF-S105",
+     "description": "Door sign, room 1.05, team office",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "44.2"
+    },
+    {
+     "line_no": 60,
+     "sku": "DS-106S",
+     "vendor_sku": "MF-S106",
+     "description": "Door sign, room 1.06, kitchen",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "33.6"
+    },
+    {
+     "line_no": 70,
+     "sku": "DS-107S",
+     "vendor_sku": "MF-S107",
+     "description": "Door sign, room 1.07, meeting room",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "52.8"
+    },
+    {
+     "line_no": 80,
+     "sku": "DS-108S",
+     "vendor_sku": "MF-S108",
+     "description": "Door sign, room 1.08, single office",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "38.5"
+    },
+    {
+     "line_no": 90,
+     "sku": "DS-109S",
+     "vendor_sku": "MF-S109",
+     "description": "Door sign, room 1.09, store room",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "29.9"
+    },
+    {
+     "line_no": 100,
+     "sku": "DS-110S",
+     "vendor_sku": "MF-S110",
+     "description": "Door sign, room 1.10, team office",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "44.2"
+    },
+    {
+     "line_no": 110,
+     "sku": "DS-111S",
+     "vendor_sku": "MF-S111",
+     "description": "Door sign, room 1.11, kitchen",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "33.6"
+    },
+    {
+     "line_no": 120,
+     "sku": "DS-112S",
+     "vendor_sku": "MF-S112",
+     "description": "Door sign, room 1.12, meeting room",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "52.8"
+    },
+    {
+     "line_no": 130,
+     "sku": "DS-113S",
+     "vendor_sku": "MF-S113",
+     "description": "Door sign, room 1.13, single office",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "38.5"
+    },
+    {
+     "line_no": 140,
+     "sku": "DS-114S",
+     "vendor_sku": "MF-S114",
+     "description": "Door sign, room 1.14, store room",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "29.9"
+    },
+    {
+     "line_no": 150,
+     "sku": "DS-115S",
+     "vendor_sku": "MF-S115",
+     "description": "Door sign, room 1.15, team office",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "44.2"
+    },
+    {
+     "line_no": 160,
+     "sku": "DS-116S",
+     "vendor_sku": "MF-S116",
+     "description": "Door sign, room 1.16, kitchen",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "33.6"
+    },
+    {
+     "line_no": 170,
+     "sku": "DS-117S",
+     "vendor_sku": "MF-S117",
+     "description": "Door sign, room 1.17, meeting room",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "52.8"
+    },
+    {
+     "line_no": 180,
+     "sku": "DS-201S",
+     "vendor_sku": "MF-S201",
+     "description": "Door sign, room 2.01, single office",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "38.5"
+    },
+    {
+     "line_no": 190,
+     "sku": "DS-202S",
+     "vendor_sku": "MF-S202",
+     "description": "Door sign, room 2.02, store room",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "29.9"
+    },
+    {
+     "line_no": 200,
+     "sku": "DS-203S",
+     "vendor_sku": "MF-S203",
+     "description": "Door sign, room 2.03, team office",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "44.2"
+    },
+    {
+     "line_no": 210,
+     "sku": "DS-204S",
+     "vendor_sku": "MF-S204",
+     "description": "Door sign, room 2.04, kitchen",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "33.6"
+    },
+    {
+     "line_no": 220,
+     "sku": "DS-205S",
+     "vendor_sku": "MF-S205",
+     "description": "Door sign, room 2.05, meeting room",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "52.8"
+    },
+    {
+     "line_no": 230,
+     "sku": "DS-206S",
+     "vendor_sku": "MF-S206",
+     "description": "Door sign, room 2.06, single office",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "38.5"
+    },
+    {
+     "line_no": 240,
+     "sku": "DS-207S",
+     "vendor_sku": "MF-S207",
+     "description": "Door sign, room 2.07, store room",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "29.9"
+    },
+    {
+     "line_no": 250,
+     "sku": "DS-208S",
+     "vendor_sku": "MF-S208",
+     "description": "Door sign, room 2.08, team office",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "44.2"
+    },
+    {
+     "line_no": 260,
+     "sku": "DS-209S",
+     "vendor_sku": "MF-S209",
+     "description": "Door sign, room 2.09, kitchen",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "33.6"
+    },
+    {
+     "line_no": 270,
+     "sku": "DS-210S",
+     "vendor_sku": "MF-S210",
+     "description": "Door sign, room 2.10, meeting room",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "52.8"
+    },
+    {
+     "line_no": 280,
+     "sku": "DS-211S",
+     "vendor_sku": "MF-S211",
+     "description": "Door sign, room 2.11, single office",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "38.5"
+    },
+    {
+     "line_no": 290,
+     "sku": "DS-212S",
+     "vendor_sku": "MF-S212",
+     "description": "Door sign, room 2.12, store room",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "29.9"
+    },
+    {
+     "line_no": 300,
+     "sku": "DS-213S",
+     "vendor_sku": "MF-S213",
+     "description": "Door sign, room 2.13, team office",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "44.2"
+    },
+    {
+     "line_no": 310,
+     "sku": "DS-214S",
+     "vendor_sku": "MF-S214",
+     "description": "Door sign, room 2.14, kitchen",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "33.6"
+    },
+    {
+     "line_no": 320,
+     "sku": "DS-215S",
+     "vendor_sku": "MF-S215",
+     "description": "Door sign, room 2.15, meeting room",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "52.8"
+    },
+    {
+     "line_no": 330,
+     "sku": "DS-216S",
+     "vendor_sku": "MF-S216",
+     "description": "Door sign, room 2.16, single office",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "38.5"
+    },
+    {
+     "line_no": 340,
+     "sku": "DS-217S",
+     "vendor_sku": "MF-S217",
+     "description": "Door sign, room 2.17, store room",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "29.9"
+    },
+    {
+     "line_no": 350,
+     "sku": "DS-301S",
+     "vendor_sku": "MF-S301",
+     "description": "Door sign, room 3.01, team office",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "44.2"
+    },
+    {
+     "line_no": 360,
+     "sku": "DS-302S",
+     "vendor_sku": "MF-S302",
+     "description": "Door sign, room 3.02, kitchen",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "33.6"
+    },
+    {
+     "line_no": 370,
+     "sku": "DS-303S",
+     "vendor_sku": "MF-S303",
+     "description": "Door sign, room 3.03, meeting room",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "52.8"
+    },
+    {
+     "line_no": 380,
+     "sku": "DS-304S",
+     "vendor_sku": "MF-S304",
+     "description": "Door sign, room 3.04, single office",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "38.5"
+    },
+    {
+     "line_no": 390,
+     "sku": "DS-305S",
+     "vendor_sku": "MF-S305",
+     "description": "Door sign, room 3.05, store room",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "29.9"
+    },
+    {
+     "line_no": 400,
+     "sku": "DS-306S",
+     "vendor_sku": "MF-S306",
+     "description": "Door sign, room 3.06, team office",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "44.2"
+    },
+    {
+     "line_no": 410,
+     "sku": "DS-307S",
+     "vendor_sku": "MF-S307",
+     "description": "Door sign, room 3.07, kitchen",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "33.6"
+    },
+    {
+     "line_no": 420,
+     "sku": "DS-308S",
+     "vendor_sku": "MF-S308",
+     "description": "Door sign, room 3.08, meeting room",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "52.8"
+    },
+    {
+     "line_no": 430,
+     "sku": "DS-309S",
+     "vendor_sku": "MF-S309",
+     "description": "Door sign, room 3.09, single office",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "38.5"
+    },
+    {
+     "line_no": 440,
+     "sku": "DS-310S",
+     "vendor_sku": "MF-S310",
+     "description": "Door sign, room 3.10, store room",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "29.9"
+    },
+    {
+     "line_no": 450,
+     "sku": "DS-311S",
+     "vendor_sku": "MF-S311",
+     "description": "Door sign, room 3.11, team office",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "44.2"
+    },
+    {
+     "line_no": 460,
+     "sku": "DS-312S",
+     "vendor_sku": "MF-S312",
+     "description": "Door sign, room 3.12, kitchen",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "33.6"
+    },
+    {
+     "line_no": 470,
+     "sku": "DS-313S",
+     "vendor_sku": "MF-S313",
+     "description": "Door sign, room 3.13, meeting room",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "52.8"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0032",
+   "vendor_id": "V-7017",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "OF-106",
+     "vendor_sku": "CL20205",
+     "description": "Punched pockets A4, pack of 100",
+     "quantity": "3",
+     "unit": "pack",
+     "unit_price": "3.62"
+    },
+    {
+     "line_no": 20,
+     "sku": "OF-117",
+     "vendor_sku": "CL20425",
+     "description": "Sticky notes 76 x 76 mm, pack of 12",
+     "quantity": "12",
+     "unit": "pack",
+     "unit_price": "5.64"
+    },
+    {
+     "line_no": 30,
+     "sku": "BK-501",
+     "vendor_sku": "CL88010",
+     "description": "Book: Plain English for Reports",
+     "quantity": "9",
+     "unit": "ea",
+     "unit_price": "12.99"
+    },
+    {
+     "line_no": 40,
+     "sku": "OF-139",
+     "vendor_sku": "CL20865",
+     "description": "Letter tray, stackable",
+     "quantity": "14",
+     "unit": "ea",
+     "unit_price": "3.39"
+    },
+    {
+     "line_no": 50,
+     "sku": "OF-102",
+     "vendor_sku": "CL20125",
+     "description": "Copier paper A3, 80 gsm, white",
+     "quantity": "7",
+     "unit": "ream",
+     "unit_price": "8.9"
+    },
+    {
+     "line_no": 60,
+     "sku": "OF-113",
+     "vendor_sku": "CL20345",
+     "description": "Flipchart marker, set of 4",
+     "quantity": "16",
+     "unit": "set",
+     "unit_price": "7.35"
+    },
+    {
+     "line_no": 70,
+     "sku": "BK-502",
+     "vendor_sku": "CL88017",
+     "description": "Book: The Small Meeting Handbook",
+     "quantity": "5",
+     "unit": "ea",
+     "unit_price": "14.5"
+    },
+    {
+     "line_no": 80,
+     "sku": "OF-135",
+     "vendor_sku": "CL20785",
+     "description": "Label sheets 63 x 38 mm, box of 100",
+     "quantity": "18",
+     "unit": "box",
+     "unit_price": "15.9"
+    },
+    {
+     "line_no": 90,
+     "sku": "OF-146",
+     "vendor_sku": "CL21005",
+     "description": "Surface cleaner, 750 ml",
+     "quantity": "11",
+     "unit": "ea",
+     "unit_price": "2.28"
+    },
+    {
+     "line_no": 100,
+     "sku": "OF-109",
+     "vendor_sku": "CL20265",
+     "description": "Document wallets A4, pack of 10",
+     "quantity": "4",
+     "unit": "pack",
+     "unit_price": "2.86"
+    },
+    {
+     "line_no": 110,
+     "sku": "BK-503",
+     "vendor_sku": "CL88024",
+     "description": "Book: Workplace First Aid, 6th edition",
+     "quantity": "9",
+     "unit": "ea",
+     "unit_price": "9.75"
+    },
+    {
+     "line_no": 120,
+     "sku": "OF-131",
+     "vendor_sku": "CL20705",
+     "description": "Paper clips 32 mm, box of 1,000",
+     "quantity": "6",
+     "unit": "box",
+     "unit_price": "3.06"
+    },
+    {
+     "line_no": 130,
+     "sku": "OF-142",
+     "vendor_sku": "CL20925",
+     "description": "Hand soap, 5 l canister",
+     "quantity": "15",
+     "unit": "ea",
+     "unit_price": "9.65"
+    },
+    {
+     "line_no": 140,
+     "sku": "OF-105",
+     "vendor_sku": "CL20185",
+     "description": "Ring binder A4, 2 rings, blue",
+     "quantity": "8",
+     "unit": "ea",
+     "unit_price": "1.74"
+    },
+    {
+     "line_no": 150,
+     "sku": "BK-504",
+     "vendor_sku": "CL88031",
+     "description": "Book: Style Guide for Busy Teams",
+     "quantity": "5",
+     "unit": "ea",
+     "unit_price": "18.2"
+    },
+    {
+     "line_no": 160,
+     "sku": "OF-127",
+     "vendor_sku": "CL20625",
+     "description": "Stapler, 25 sheets",
+     "quantity": "10",
+     "unit": "ea",
+     "unit_price": "9.2"
+    },
+    {
+     "line_no": 170,
+     "sku": "OF-138",
+     "vendor_sku": "CL20845",
+     "description": "Desk pad, felt, grey",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "13.8"
+    },
+    {
+     "line_no": 180,
+     "sku": "OF-101",
+     "vendor_sku": "CL20105",
+     "description": "Copier paper A4, 80 gsm, white",
+     "quantity": "12",
+     "unit": "ream",
+     "unit_price": "4.35"
+    },
+    {
+     "line_no": 190,
+     "sku": "BK-505",
+     "vendor_sku": "CL88038",
+     "description": "Book: Charts That Explain",
+     "quantity": "9",
+     "unit": "ea",
+     "unit_price": "24.6"
+    },
+    {
+     "line_no": 200,
+     "sku": "OF-123",
+     "vendor_sku": "CL20545",
+     "description": "Envelopes C4, board backed, box of 125",
+     "quantity": "14",
+     "unit": "box",
+     "unit_price": "26.7"
+    },
+    {
+     "line_no": 210,
+     "sku": "OF-134",
+     "vendor_sku": "CL20765",
+     "description": "Glue stick 40 g, pack of 5",
+     "quantity": "7",
+     "unit": "pack",
+     "unit_price": "6.05"
+    },
+    {
+     "line_no": 220,
+     "sku": "OF-145",
+     "vendor_sku": "CL20985",
+     "description": "Bin liners 60 l, roll of 50",
+     "quantity": "16",
+     "unit": "roll",
+     "unit_price": "4.15"
+    },
+    {
+     "line_no": 230,
+     "sku": "BK-506",
+     "vendor_sku": "CL88045",
+     "description": "Book: Bookkeeping Basics 2026",
+     "quantity": "5",
+     "unit": "ea",
+     "unit_price": "21.35"
+    },
+    {
+     "line_no": 240,
+     "sku": "OF-119",
+     "vendor_sku": "CL20465",
+     "description": "Notebook A5, ruled, hardback",
+     "quantity": "18",
+     "unit": "ea",
+     "unit_price": "3.47"
+    },
+    {
+     "line_no": 250,
+     "sku": "OF-130",
+     "vendor_sku": "CL20685",
+     "description": "Scissors, 21 cm",
+     "quantity": "11",
+     "unit": "ea",
+     "unit_price": "2.95"
+    },
+    {
+     "line_no": 260,
+     "sku": "OF-141",
+     "vendor_sku": "CL20905",
+     "description": "Batteries AA, pack of 24",
+     "quantity": "4",
+     "unit": "pack",
+     "unit_price": "10.95"
+    },
+    {
+     "line_no": 270,
+     "sku": "BK-507",
+     "vendor_sku": "CL88052",
+     "description": "Book: Fire Safety at Work",
+     "quantity": "9",
+     "unit": "ea",
+     "unit_price": "8.4"
+    },
+    {
+     "line_no": 280,
+     "sku": "OF-115",
+     "vendor_sku": "CL20385",
+     "description": "Permanent marker, black, box of 10",
+     "quantity": "6",
+     "unit": "box",
+     "unit_price": "8.25"
+    },
+    {
+     "line_no": 290,
+     "sku": "OF-126",
+     "vendor_sku": "CL20605",
+     "description": "Desk tape dispenser",
+     "quantity": "15",
+     "unit": "ea",
+     "unit_price": "5.95"
+    },
+    {
+     "line_no": 300,
+     "sku": "OF-137",
+     "vendor_sku": "CL20825",
+     "description": "Laminating pouches A4, box of 100",
+     "quantity": "8",
+     "unit": "box",
+     "unit_price": "10.55"
+    },
+    {
+     "line_no": 310,
+     "sku": "BK-508",
+     "vendor_sku": "CL88059",
+     "description": "Book: Interviewing Fairly",
+     "quantity": "5",
+     "unit": "ea",
+     "unit_price": "16.8"
+    },
+    {
+     "line_no": 320,
+     "sku": "OF-111",
+     "vendor_sku": "CL20305",
+     "description": "Gel pen 0.5 mm, black, box of 12",
+     "quantity": "10",
+     "unit": "box",
+     "unit_price": "9.84"
+    },
+    {
+     "line_no": 330,
+     "sku": "OF-122",
+     "vendor_sku": "CL20525",
+     "description": "Envelopes C5, window, box of 500",
+     "quantity": "3",
+     "unit": "box",
+     "unit_price": "17.85"
+    },
+    {
+     "line_no": 340,
+     "sku": "OF-133",
+     "vendor_sku": "CL20745",
+     "description": "Correction roller, pack of 10",
+     "quantity": "12",
+     "unit": "pack",
+     "unit_price": "12.6"
+    },
+    {
+     "line_no": 350,
+     "sku": "BK-509",
+     "vendor_sku": "CL88066",
+     "description": "Book: The Remote Team Manual",
+     "quantity": "9",
+     "unit": "ea",
+     "unit_price": "19.45"
+    }
+   ]
+  },
+  {
+   "po_number": "BD-0033",
+   "vendor_id": "V-7014",
+   "currency": "GBP",
+   "status": "open",
+   "order_date": "2026-10-31",
+   "requester": "m.klein",
+   "cost_center": "4200",
+   "lines": [
+    {
+     "line_no": 10,
+     "sku": "SW-301",
+     "vendor_sku": "PB-S01",
+     "description": "Pinebyte Suite, Core platform, 12 months",
+     "quantity": "45",
+     "unit": "ea",
+     "unit_price": "22.4"
+    },
+    {
+     "line_no": 20,
+     "sku": "SW-302",
+     "vendor_sku": "PB-S02",
+     "description": "Pinebyte Suite, Contacts, 12 months",
+     "quantity": "45",
+     "unit": "ea",
+     "unit_price": "6.1"
+    },
+    {
+     "line_no": 30,
+     "sku": "SW-303",
+     "vendor_sku": "PB-S03",
+     "description": "Pinebyte Suite, Calendar sync, 12 months",
+     "quantity": "45",
+     "unit": "ea",
+     "unit_price": "3.75"
+    },
+    {
+     "line_no": 40,
+     "sku": "SW-304",
+     "vendor_sku": "PB-S04",
+     "description": "Pinebyte Suite, Document store, 12 months",
+     "quantity": "45",
+     "unit": "ea",
+     "unit_price": "8.2"
+    },
+    {
+     "line_no": 50,
+     "sku": "SW-305",
+     "vendor_sku": "PB-S05",
+     "description": "Pinebyte Suite, Workflow designer, 12 months",
+     "quantity": "6",
+     "unit": "ea",
+     "unit_price": "64"
+    },
+    {
+     "line_no": 60,
+     "sku": "SW-306",
+     "vendor_sku": "PB-S06",
+     "description": "Pinebyte Suite, Approval routes, 12 months",
+     "quantity": "30",
+     "unit": "ea",
+     "unit_price": "5.9"
+    },
+    {
+     "line_no": 70,
+     "sku": "SW-307",
+     "vendor_sku": "PB-S07",
+     "description": "Pinebyte Suite, Holiday planner, 12 months",
+     "quantity": "45",
+     "unit": "ea",
+     "unit_price": "4.3"
+    },
+    {
+     "line_no": 80,
+     "sku": "SW-308",
+     "vendor_sku": "PB-S08",
+     "description": "Pinebyte Suite, Expense entry, 12 months",
+     "quantity": "45",
+     "unit": "ea",
+     "unit_price": "4.85"
+    },
+    {
+     "line_no": 90,
+     "sku": "SW-309",
+     "vendor_sku": "PB-S09",
+     "description": "Pinebyte Suite, Time recording, 12 months",
+     "quantity": "38",
+     "unit": "ea",
+     "unit_price": "5.2"
+    },
+    {
+     "line_no": 100,
+     "sku": "SW-310",
+     "vendor_sku": "PB-S10",
+     "description": "Pinebyte Suite, Project board, 12 months",
+     "quantity": "38",
+     "unit": "ea",
+     "unit_price": "7.45"
+    },
+    {
+     "line_no": 110,
+     "sku": "SW-311",
+     "vendor_sku": "PB-S11",
+     "description": "Pinebyte Suite, Resource view, 12 months",
+     "quantity": "12",
+     "unit": "ea",
+     "unit_price": "11.6"
+    },
+    {
+     "line_no": 120,
+     "sku": "SW-312",
+     "vendor_sku": "PB-S12",
+     "description": "Pinebyte Suite, Client portal, 12 months",
+     "quantity": "8",
+     "unit": "ea",
+     "unit_price": "38.5"
+    },
+    {
+     "line_no": 130,
+     "sku": "SW-313",
+     "vendor_sku": "PB-S13",
+     "description": "Pinebyte Suite, E-signature, 12 months",
+     "quantity": "15",
+     "unit": "ea",
+     "unit_price": "12.9"
+    },
+    {
+     "line_no": 140,
+     "sku": "SW-314",
+     "vendor_sku": "PB-S14",
+     "description": "Pinebyte Suite, Form builder, 12 months",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "47"
+    },
+    {
+     "line_no": 150,
+     "sku": "SW-315",
+     "vendor_sku": "PB-S15",
+     "description": "Pinebyte Suite, Report studio, 12 months",
+     "quantity": "5",
+     "unit": "ea",
+     "unit_price": "56.25"
+    },
+    {
+     "line_no": 160,
+     "sku": "SW-316",
+     "vendor_sku": "PB-S16",
+     "description": "Pinebyte Suite, Dashboard viewer, 12 months",
+     "quantity": "20",
+     "unit": "ea",
+     "unit_price": "6.35"
+    },
+    {
+     "line_no": 170,
+     "sku": "SW-317",
+     "vendor_sku": "PB-S17",
+     "description": "Pinebyte Suite, Data export, 12 months",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "29.8"
+    },
+    {
+     "line_no": 180,
+     "sku": "SW-318",
+     "vendor_sku": "PB-S18",
+     "description": "Pinebyte Suite, Archive, 7 years, 12 months",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "245"
+    },
+    {
+     "line_no": 190,
+     "sku": "SW-319",
+     "vendor_sku": "PB-S19",
+     "description": "Pinebyte Suite, Single sign-on, 12 months",
+     "quantity": "45",
+     "unit": "ea",
+     "unit_price": "2.65"
+    },
+    {
+     "line_no": 200,
+     "sku": "SW-320",
+     "vendor_sku": "PB-S20",
+     "description": "Pinebyte Suite, Audit trail, 12 months",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "188"
+    },
+    {
+     "line_no": 210,
+     "sku": "SW-321",
+     "vendor_sku": "PB-S21",
+     "description": "Pinebyte Suite, Mobile access, 12 months",
+     "quantity": "32",
+     "unit": "ea",
+     "unit_price": "3.95"
+    },
+    {
+     "line_no": 220,
+     "sku": "SW-322",
+     "vendor_sku": "PB-S22",
+     "description": "Pinebyte Suite, Translation memory, 12 months",
+     "quantity": "6",
+     "unit": "ea",
+     "unit_price": "18.7"
+    },
+    {
+     "line_no": 230,
+     "sku": "SW-323",
+     "vendor_sku": "PB-S23",
+     "description": "Pinebyte Suite, Survey tool, 12 months",
+     "quantity": "4",
+     "unit": "ea",
+     "unit_price": "31.5"
+    },
+    {
+     "line_no": 240,
+     "sku": "SW-324",
+     "vendor_sku": "PB-S24",
+     "description": "Pinebyte Suite, Knowledge base, 12 months",
+     "quantity": "45",
+     "unit": "ea",
+     "unit_price": "3.1"
+    },
+    {
+     "line_no": 250,
+     "sku": "SW-325",
+     "vendor_sku": "PB-S25",
+     "description": "Pinebyte Suite, Chat, 12 months",
+     "quantity": "45",
+     "unit": "ea",
+     "unit_price": "2.2"
+    },
+    {
+     "line_no": 260,
+     "sku": "SW-326",
+     "vendor_sku": "PB-S26",
+     "description": "Pinebyte Suite, Room booking, 12 months",
+     "quantity": "2",
+     "unit": "ea",
+     "unit_price": "52"
+    },
+    {
+     "line_no": 270,
+     "sku": "SW-327",
+     "vendor_sku": "PB-S27",
+     "description": "Pinebyte Suite, Visitor log, 12 months",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "96"
+    },
+    {
+     "line_no": 280,
+     "sku": "SW-328",
+     "vendor_sku": "PB-S28",
+     "description": "Pinebyte Suite, Asset register, 12 months",
+     "quantity": "3",
+     "unit": "ea",
+     "unit_price": "41.4"
+    },
+    {
+     "line_no": 290,
+     "sku": "SW-329",
+     "vendor_sku": "PB-S29",
+     "description": "Pinebyte Suite, Test environment, 12 months",
+     "quantity": "1",
+     "unit": "ea",
+     "unit_price": "310"
+    }
+   ]
+  }
+ ],
+ "earlier_invoices": [
+  {
+   "vendor_id": "V-7017",
+   "invoice_number": "CLO-24417",
+   "invoice_date": "2026-11-11",
+   "gross_total": "1574.4",
+   "currency": "GBP",
+   "po_number": "BD-0003",
+   "po_line": 10,
+   "quantity": "8"
+  },
+  {
+   "vendor_id": "V-7011",
+   "invoice_number": "LA-1807",
+   "invoice_date": "2026-10-01",
+   "gross_total": "4910.4",
+   "currency": "GBP",
+   "po_number": "BD-0004",
+   "po_line": 10,
+   "quantity": "5.5"
+  },
+  {
+   "vendor_id": "V-7011",
+   "invoice_number": "LA-1829",
+   "invoice_date": "2026-11-04",
+   "gross_total": "3571.2",
+   "currency": "GBP",
+   "po_number": "BD-0004",
+   "po_line": 10,
+   "quantity": "4"
+  },
+  {
+   "vendor_id": "V-7015",
+   "invoice_number": "MF-3120",
+   "invoice_date": "2026-10-01",
+   "gross_total": "2220",
+   "currency": "GBP",
+   "po_number": "BD-0005",
+   "po_line": 10,
+   "quantity": "1"
+  },
+  {
+   "vendor_id": "V-7015",
+   "invoice_number": "MF-3164",
+   "invoice_date": "2026-11-02",
+   "gross_total": "2220",
+   "currency": "GBP",
+   "po_number": "BD-0005",
+   "po_line": 10,
+   "quantity": "1"
+  },
+  {
+   "vendor_id": "V-7011",
+   "invoice_number": "LA-1811",
+   "invoice_date": "2026-10-14",
+   "gross_total": "7348.8",
+   "currency": "GBP",
+   "po_number": "BD-0010",
+   "po_line": 10,
+   "quantity": "30"
+  },
+  {
+   "vendor_id": "V-7011",
+   "invoice_number": "LA-1811",
+   "invoice_date": "2026-10-14",
+   "gross_total": "7348.8",
+   "currency": "GBP",
+   "po_number": "BD-0010",
+   "po_line": 20,
+   "quantity": "34"
+  },
+  {
+   "vendor_id": "V-7011",
+   "invoice_number": "LA-1836",
+   "invoice_date": "2026-11-12",
+   "gross_total": "5486.4",
+   "currency": "GBP",
+   "po_number": "BD-0010",
+   "po_line": 10,
+   "quantity": "22"
+  },
+  {
+   "vendor_id": "V-7011",
+   "invoice_number": "LA-1836",
+   "invoice_date": "2026-11-12",
+   "gross_total": "5486.4",
+   "currency": "GBP",
+   "po_number": "BD-0010",
+   "po_line": 20,
+   "quantity": "26"
+  },
+  {
+   "vendor_id": "V-7015",
+   "invoice_number": "MF-3177",
+   "invoice_date": "2026-11-06",
+   "gross_total": "2676",
+   "currency": "GBP",
+   "po_number": "BD-0015",
+   "po_line": 10,
+   "quantity": "3"
+  },
+  {
+   "vendor_id": "V-7015",
+   "invoice_number": "MF-3177",
+   "invoice_date": "2026-11-06",
+   "gross_total": "2676",
+   "currency": "GBP",
+   "po_number": "BD-0015",
+   "po_line": 20,
+   "quantity": "1"
+  },
+  {
+   "vendor_id": "V-7017",
+   "invoice_number": "CLO-24388",
+   "invoice_date": "2026-10-28",
+   "gross_total": "1219.2",
+   "currency": "GBP",
+   "po_number": "BD-0016",
+   "po_line": 10,
+   "quantity": "8"
+  },
+  {
+   "vendor_id": "V-7017",
+   "invoice_number": "CLO-24431",
+   "invoice_date": "2026-11-16",
+   "gross_total": "914.4",
+   "currency": "GBP",
+   "po_number": "BD-0016",
+   "po_line": 10,
+   "quantity": "6"
+  },
+  {
+   "vendor_id": "V-7018",
+   "invoice_number": "N-60127",
+   "invoice_date": "2026-11-05",
+   "gross_total": "4528.5",
+   "currency": "EUR",
+   "po_number": "BD-0025",
+   "po_line": 20,
+   "quantity": "4"
+  },
+  {
+   "vendor_id": "V-7018",
+   "invoice_number": "N-60127",
+   "invoice_date": "2026-11-05",
+   "gross_total": "4528.5",
+   "currency": "EUR",
+   "po_number": "BD-0025",
+   "po_line": 50,
+   "quantity": "10"
+  },
+  {
+   "vendor_id": "V-7018",
+   "invoice_number": "N-60127",
+   "invoice_date": "2026-11-05",
+   "gross_total": "4528.5",
+   "currency": "EUR",
+   "po_number": "BD-0025",
+   "po_line": 80,
+   "quantity": "6"
+  },
+  {
+   "vendor_id": "V-7018",
+   "invoice_number": "N-60127",
+   "invoice_date": "2026-11-05",
+   "gross_total": "4528.5",
+   "currency": "EUR",
+   "po_number": "BD-0025",
+   "po_line": 110,
+   "quantity": "7"
+  },
+  {
+   "vendor_id": "V-7018",
+   "invoice_number": "N-60127",
+   "invoice_date": "2026-11-05",
+   "gross_total": "4528.5",
+   "currency": "EUR",
+   "po_number": "BD-0025",
+   "po_line": 140,
+   "quantity": "1"
+  },
+  {
+   "vendor_id": "V-7018",
+   "invoice_number": "N-60127",
+   "invoice_date": "2026-11-05",
+   "gross_total": "4528.5",
+   "currency": "EUR",
+   "po_number": "BD-0025",
+   "po_line": 170,
+   "quantity": "2"
+  },
+  {
+   "vendor_id": "V-7018",
+   "invoice_number": "N-60127",
+   "invoice_date": "2026-11-05",
+   "gross_total": "4528.5",
+   "currency": "EUR",
+   "po_number": "BD-0025",
+   "po_line": 180,
+   "quantity": "10"
+  },
+  {
+   "vendor_id": "V-7018",
+   "invoice_number": "N-60127",
+   "invoice_date": "2026-11-05",
+   "gross_total": "4528.5",
+   "currency": "EUR",
+   "po_number": "BD-0025",
+   "po_line": 200,
+   "quantity": "3"
+  },
+  {
+   "vendor_id": "V-7018",
+   "invoice_number": "N-60127",
+   "invoice_date": "2026-11-05",
+   "gross_total": "4528.5",
+   "currency": "EUR",
+   "po_number": "BD-0025",
+   "po_line": 230,
+   "quantity": "4"
+  },
+  {
+   "vendor_id": "V-7018",
+   "invoice_number": "N-60127",
+   "invoice_date": "2026-11-05",
+   "gross_total": "4528.5",
+   "currency": "EUR",
+   "po_number": "BD-0025",
+   "po_line": 260,
+   "quantity": "5"
+  },
+  {
+   "vendor_id": "V-7018",
+   "invoice_number": "N-60127",
+   "invoice_date": "2026-11-05",
+   "gross_total": "4528.5",
+   "currency": "EUR",
+   "po_number": "BD-0025",
+   "po_line": 290,
+   "quantity": "6"
+  },
+  {
+   "vendor_id": "V-7018",
+   "invoice_number": "N-60127",
+   "invoice_date": "2026-11-05",
+   "gross_total": "4528.5",
+   "currency": "EUR",
+   "po_number": "BD-0025",
+   "po_line": 300,
+   "quantity": "5"
+  },
+  {
+   "vendor_id": "V-7018",
+   "invoice_number": "N-60127",
+   "invoice_date": "2026-11-05",
+   "gross_total": "4528.5",
+   "currency": "EUR",
+   "po_number": "BD-0025",
+   "po_line": 320,
+   "quantity": "7"
+  },
+  {
+   "vendor_id": "V-7018",
+   "invoice_number": "N-60127",
+   "invoice_date": "2026-11-05",
+   "gross_total": "4528.5",
+   "currency": "EUR",
+   "po_number": "BD-0025",
+   "po_line": 350,
+   "quantity": "2"
+  },
+  {
+   "vendor_id": "V-7018",
+   "invoice_number": "N-60127",
+   "invoice_date": "2026-11-05",
+   "gross_total": "4528.5",
+   "currency": "EUR",
+   "po_number": "BD-0025",
+   "po_line": 380,
+   "quantity": "3"
+  },
+  {
+   "vendor_id": "V-7018",
+   "invoice_number": "N-60127",
+   "invoice_date": "2026-11-05",
+   "gross_total": "4528.5",
+   "currency": "EUR",
+   "po_number": "BD-0025",
+   "po_line": 410,
+   "quantity": "4"
+  },
+  {
+   "vendor_id": "V-7018",
+   "invoice_number": "N-60127",
+   "invoice_date": "2026-11-05",
+   "gross_total": "4528.5",
+   "currency": "EUR",
+   "po_number": "BD-0025",
+   "po_line": 420,
+   "quantity": "13"
+  },
+  {
+   "vendor_id": "V-7018",
+   "invoice_number": "N-60127",
+   "invoice_date": "2026-11-05",
+   "gross_total": "4528.5",
+   "currency": "EUR",
+   "po_number": "BD-0025",
+   "po_line": 440,
+   "quantity": "5"
+  },
+  {
+   "vendor_id": "V-7018",
+   "invoice_number": "N-60127",
+   "invoice_date": "2026-11-05",
+   "gross_total": "4528.5",
+   "currency": "EUR",
+   "po_number": "BD-0025",
+   "po_line": 470,
+   "quantity": "200"
+  }
+ ]
+}

@@ -1,0 +1,356 @@
+PurchaseOrder,Line,ItemCode,SupplierCode,Details,Qty,Per,UnitCost
+BD-0001,10,OF-101,CL20105,"Copier paper A4, 80 gsm, white",60,ream,4.35
+BD-0001,20,OF-103,CL20145,"Lever arch file A4, 70 mm, black",48,ea,2.15
+BD-0001,30,OF-112,CL20325,"Whiteboard marker, set of 4",12,set,6.90
+BD-0002,10,SW-201,PB-DESK-Q,"Pinebyte Desk, named user, Q4 2026",14,ea,70.50
+BD-0002,20,SW-202,PB-SETUP,Remote setup and onboarding,2,hour,85.00
+BD-0003,10,OF-190,CL29400,"Task chair Bramble, black mesh",8,ea,164.00
+BD-0004,10,CS-410,LA-CUT,"Cutover planning, principal consultant",14,day,744.00
+BD-0005,10,DS-120,MF-RET,"Brand design retainer, monthly",6,month,1850.00
+BD-0006,10,SW-230,QS-BRD-B,"Quillstack Boards, business plan, 12 months, per user",25,ea,210.00
+BD-0007,10,CS-405,LA-FAC,Facilitation of planning workshops,6,day,690.00
+BD-0008,10,CS-431,LA-HWR,"Hardware inventory and lifecycle review, consultant",6,day,815.00
+BD-0008,20,CS-432,LA-TRV,"Travel expenses, flat rate per site visit",4,ea,138.00
+BD-0009,10,DS-141,MF-ICO,"Icon family, 40 icons, final artwork",1,ea,2480.00
+BD-0009,20,DS-142,MF-ILL,Illustration for onboarding screen,6,ea,215.00
+BD-0010,10,CS-441,LA-SEN,"Senior consultant, process design",80,hour,118.00
+BD-0010,20,CS-442,LA-ANA,"Analyst, process design",120,hour,76.00
+BD-0011,10,DS-150,MF-UXD,"UX design, prototyping",20,day,720.00
+BD-0012,10,WP-361,NK-5011,Desk lamp Skagen,12,ea,43.00
+BD-0012,20,WP-362,NK-5012,"Footrest Skagen, beech",10,ea,25.80
+BD-0012,30,WP-363,NK-5013,"Table screen Skagen, felt",8,ea,64.50
+BD-0013,10,SW-215,PB-BKP,"Pinebyte Backup, 1 TB, 12 months",4,ea,295.00
+BD-0014,10,CS-460,TV-310,Review of transfer pricing model,8,day,920.00
+BD-0015,10,DS-161,MF-LAY,Layout of annual review,12,day,640.00
+BD-0015,20,DS-162,MF-PRF,"Proofreading, per round",4,ea,310.00
+BD-0016,10,OF-191,CL29410,"Mobile pedestal, 3 drawers, white",14,ea,127.00
+BD-0017,10,OF-192,CL29425,"Recycled paper A3, 90 gsm",24,case,31.20
+BD-0018,10,OF-143,CL20945,"Paper towels, case of 3,000",15,case,22.30
+BD-0018,20,OF-142,CL20925,"Hand soap, 5 l canister",10,ea,9.65
+BD-0018,30,OF-144,CL20965,"Dishwasher tablets, box of 100",6,box,16.45
+BD-0019,10,CS-448,LA-COA,Coaching for team leads,9,day,705.00
+BD-0020,10,WP-371,NK-5021,"Bicycle rack, 5 places",4,ea,148.00
+BD-0020,20,WP-372,NK-5022,"Helmet hook, steel",20,ea,8.70
+BD-0021,10,WP-373,NK-5023,"Locker, 4 doors, ash grey",3,ea,212.00
+BD-0021,20,WP-374,NK-5024,"Changing room bench, 150 cm",2,ea,96.50
+BD-0022,10,CS-471,TV-402,"Redesign of office network, consultant",5,day,940.00
+BD-0022,20,CS-472,TV-990,"Wireless access point, ceiling mount",6,ea,289.00
+BD-0023,10,DS-108,MF-FAIR,Stand graphics for trade fair,1,ea,1390.00
+BD-0024,10,OF-104,CL20165,"Lever arch file A4, 50 mm, grey",4,ea,1.98
+BD-0024,20,OF-111,CL20305,"Gel pen 0.5 mm, black, box of 12",9,box,9.84
+BD-0024,30,OF-118,CL20445,"Index tabs, pack of 140",14,pack,1.86
+BD-0024,40,OF-125,CL20585,"Parcel tape 50 mm, clear, pack of 6",19,pack,8.64
+BD-0024,50,OF-132,CL20725,"Rubber bands, 500 g bag",7,ea,4.48
+BD-0024,60,OF-139,CL20865,"Letter tray, stackable",12,ea,3.39
+BD-0024,70,OF-146,CL21005,"Surface cleaner, 750 ml",17,ea,2.28
+BD-0024,80,OF-105,CL20185,"Ring binder A4, 2 rings, blue",5,ea,1.74
+BD-0024,90,OF-112,CL20325,"Whiteboard marker, set of 4",10,set,6.90
+BD-0024,100,OF-119,CL20465,"Notebook A5, ruled, hardback",15,ea,3.47
+BD-0024,110,OF-126,CL20605,Desk tape dispenser,20,ea,5.95
+BD-0024,120,OF-133,CL20745,"Correction roller, pack of 10",8,pack,12.60
+BD-0024,130,OF-140,CL20885,"Magazine file, cardboard, pack of 5",13,pack,6.66
+BD-0024,140,OF-147,CL21025,First aid refill kit,18,ea,12.10
+BD-0024,150,OF-106,CL20205,"Punched pockets A4, pack of 100",6,pack,3.62
+BD-0024,160,OF-113,CL20345,"Flipchart marker, set of 4",11,set,7.35
+BD-0024,170,OF-120,CL20485,"Notebook A4, squared, hardback",16,ea,4.92
+BD-0024,180,OF-127,CL20625,"Stapler, 25 sheets",4,ea,9.20
+BD-0024,190,OF-134,CL20765,"Glue stick 40 g, pack of 5",9,pack,6.05
+BD-0024,200,OF-141,CL20905,"Batteries AA, pack of 24",14,pack,10.95
+BD-0024,210,OF-148,CL21045,"Key cabinet, 48 hooks",19,ea,34.50
+BD-0024,220,OF-107,CL20225,"Subject dividers A4, 12 parts",7,set,1.29
+BD-0024,230,OF-114,CL20365,"Highlighter, assorted, pack of 6",12,pack,3.18
+BD-0024,240,OF-121,CL20505,"Flipchart pad, 40 sheets",17,ea,11.30
+BD-0024,250,OF-128,CL20645,"Staples 26/6, box of 5,000",5,box,1.12
+BD-0024,260,OF-135,CL20785,"Label sheets 63 x 38 mm, box of 100",10,box,15.90
+BD-0024,270,OF-142,CL20925,"Hand soap, 5 l canister",15,ea,9.65
+BD-0024,280,OF-101,CL20105,"Copier paper A4, 80 gsm, white",20,ream,4.35
+BD-0025,10,WP-301,NK-4007,"Desk lamp Vig, brass",3,ea,58.40
+BD-0025,20,WP-302,NK-4020,"Desk lamp Vig, black",8,ea,54.90
+BD-0025,30,WP-303,NK-4033,Floor lamp Holm,13,ea,119.00
+BD-0025,40,WP-304,NK-4046,"Pendant shade Holm, linen",5,ea,76.30
+BD-0025,50,WP-305,NK-4059,"Coat stand Fjord, oak",10,ea,88.50
+BD-0025,60,WP-306,NK-4072,"Coat hooks Fjord, set of 5",15,set,23.80
+BD-0025,70,WP-307,NK-4085,"Umbrella stand, steel",7,ea,41.20
+BD-0025,80,WP-308,NK-4098,"Waste bin 15 l, felt",12,ea,19.60
+BD-0025,90,WP-309,NK-4111,"Recycling bin, 3 parts",4,ea,97.40
+BD-0025,100,WP-310,NK-4124,"Plant pot 24 cm, sand",9,ea,16.90
+BD-0025,110,WP-311,NK-4137,"Plant pot 32 cm, sand",14,ea,27.10
+BD-0025,120,WP-312,NK-4150,"Plant trough, 80 cm",6,ea,64.70
+BD-0025,130,WP-313,NK-4163,"Acoustic panel 60 x 60 cm, moss",11,ea,38.20
+BD-0025,140,WP-314,NK-4176,"Acoustic panel 60 x 120 cm, moss",3,ea,69.90
+BD-0025,150,WP-315,NK-4189,"Acoustic panel 60 x 120 cm, clay",8,ea,69.90
+BD-0025,160,WP-316,NK-4202,"Desk divider 140 cm, grey",13,ea,82.60
+BD-0025,170,WP-317,NK-4215,"Desk divider 160 cm, grey",5,ea,91.30
+BD-0025,180,WP-318,NK-4228,Wall clock 30 cm,10,ea,32.40
+BD-0025,190,WP-319,NK-4241,"Pin board 90 x 60 cm, cork",15,ea,28.70
+BD-0025,200,WP-320,NK-4254,"Pin board 120 x 90 cm, cork",7,ea,46.50
+BD-0025,210,WP-321,NK-4267,"Glass board 120 x 90 cm, white",12,ea,134.00
+BD-0025,220,WP-322,NK-4280,"Magnets for glass boards, set of 8",4,set,12.40
+BD-0025,230,WP-323,NK-4293,"Seat cushion, wool, blue",9,ea,24.80
+BD-0025,240,WP-324,NK-4306,"Seat cushion, wool, ochre",14,ea,24.80
+BD-0025,250,WP-325,NK-4319,"Footrest, tilting",6,ea,36.10
+BD-0025,260,WP-326,NK-4332,Entrance mat 90 x 150 cm,11,ea,78.90
+BD-0025,270,WP-327,NK-4345,Entrance mat 60 x 90 cm,3,ea,37.60
+BD-0025,280,WP-328,NK-4358,"Side table Lund, 45 cm",8,ea,104.00
+BD-0025,290,WP-329,NK-4371,"Side table Lund, 60 cm",13,ea,126.50
+BD-0025,300,WP-330,NK-4384,"Stool Lund, stackable",5,ea,59.70
+BD-0025,310,WP-331,NK-4397,"Bench cushion, 120 cm",10,ea,48.30
+BD-0025,320,WP-332,NK-4410,"Magazine rack, wall",15,ea,43.90
+BD-0025,330,WP-333,NK-4423,"Shelf board Rand, 80 cm",7,ea,29.40
+BD-0025,340,WP-334,NK-4436,"Shelf board Rand, 120 cm",12,ea,39.80
+BD-0025,350,WP-335,NK-4449,"Shelf bracket Rand, pair",4,ea,14.20
+BD-0025,360,WP-336,NK-4462,"Drawer insert, bamboo",9,ea,17.50
+BD-0025,370,WP-337,NK-4475,"Pen tray, bamboo",14,ea,11.10
+BD-0025,380,WP-338,NK-4488,"Blanket, recycled wool",6,ea,42.70
+BD-0025,390,WP-339,NK-4501,"Water carafe, 1 l",11,ea,15.30
+BD-0025,400,WP-340,NK-4514,"Tumbler 30 cl, set of 6",3,set,21.90
+BD-0025,410,WP-341,NK-4527,"Coffee mug, stoneware, set of 4",8,set,26.40
+BD-0025,420,WP-342,NK-4540,"Serving tray, birch",13,ea,18.60
+BD-0025,430,WP-343,NK-4553,"Tea towel, linen, pack of 3",5,pack,13.70
+BD-0025,440,WP-344,NK-4566,"Doorstop, rubber",10,ea,6.20
+BD-0025,450,WP-345,NK-4579,Door sign holder A5,15,ea,9.90
+BD-0025,460,WP-346,NK-4592,"Cable cover, 1.8 m",7,ea,12.80
+BD-0025,470,WP-347,NK-4605,"Felt pad for chair legs, 22 mm",500,ea,0.036
+BD-0025,480,WP-348,NK-4618,"Hanging rail, 2 m",4,ea,22.20
+BD-0026,10,CS-481,LA-LEAD,"Lead consultant, warehouse system selection",30,day,784.00
+BD-0026,20,CS-482,LA-JUN,"Consultant, warehouse system selection",25,day,560.00
+BD-0027,10,PR-101,MF-P11,"Leaflet A5, Open House",250,ea,0.084
+BD-0027,20,PR-201,MF-P21,"Leaflet DL, folded, Open House",450,ea,0.112
+BD-0027,30,PR-301,MF-P31,"Brochure A4, 16 pages, Open House",90,ea,1.37
+BD-0027,40,PR-401,MF-P41,"Booklet A5, 8 pages, Open House",75,ea,0.58
+BD-0027,50,PR-501,MF-P51,"Poster A2, Open House",22,ea,2.43
+BD-0027,60,PR-601,MF-P61,"Sticker, round, 60 mm, Open House",275,ea,0.093
+BD-0027,70,PR-701,MF-P71,"Roll-up banner, 85 x 200 cm, Open House",1,ea,68.35
+BD-0027,80,PR-801,MF-P81,"Postcard A6, Open House",210,ea,0.131
+BD-0027,90,PR-102,MF-P12,"Leaflet A5, Autumn Range",750,ea,0.087
+BD-0027,100,PR-202,MF-P22,"Leaflet DL, folded, Autumn Range",300,ea,0.116
+BD-0027,110,PR-302,MF-P32,"Brochure A4, 16 pages, Autumn Range",65,ea,1.43
+BD-0027,120,PR-402,MF-P42,"Booklet A5, 8 pages, Autumn Range",150,ea,0.61
+BD-0027,130,PR-502,MF-P52,"Poster A2, Autumn Range",15,ea,2.54
+BD-0027,140,PR-602,MF-P62,"Sticker, round, 60 mm, Autumn Range",180,ea,0.095
+BD-0027,150,PR-702,MF-P72,"Roll-up banner, 85 x 200 cm, Autumn Range",3,ea,69.80
+BD-0027,160,PR-802,MF-P82,"Postcard A6, Autumn Range",130,ea,0.136
+BD-0027,170,PR-103,MF-P13,"Leaflet A5, Careers",500,ea,0.090
+BD-0027,180,PR-203,MF-P23,"Leaflet DL, folded, Careers",600,ea,0.120
+BD-0027,190,PR-303,MF-P33,"Brochure A4, 16 pages, Careers",40,ea,1.49
+BD-0027,200,PR-403,MF-P43,"Booklet A5, 8 pages, Careers",120,ea,0.64
+BD-0027,210,PR-503,MF-P53,"Poster A2, Careers",35,ea,2.65
+BD-0027,220,PR-603,MF-P63,"Sticker, round, 60 mm, Careers",120,ea,0.097
+BD-0027,230,PR-703,MF-P73,"Roll-up banner, 85 x 200 cm, Careers",2,ea,71.25
+BD-0027,240,PR-803,MF-P83,"Postcard A6, Careers",325,ea,0.141
+BD-0027,250,PR-104,MF-P14,"Leaflet A5, Partner Day",250,ea,0.093
+BD-0027,260,PR-204,MF-P24,"Leaflet DL, folded, Partner Day",450,ea,0.124
+BD-0027,270,PR-304,MF-P34,"Brochure A4, 16 pages, Partner Day",90,ea,1.55
+BD-0027,280,PR-404,MF-P44,"Booklet A5, 8 pages, Partner Day",75,ea,0.67
+BD-0027,290,PR-504,MF-P54,"Poster A2, Partner Day",22,ea,2.76
+BD-0027,300,PR-604,MF-P64,"Sticker, round, 60 mm, Partner Day",275,ea,0.099
+BD-0027,310,PR-704,MF-P74,"Roll-up banner, 85 x 200 cm, Partner Day",1,ea,72.70
+BD-0027,320,PR-804,MF-P84,"Postcard A6, Partner Day",210,ea,0.146
+BD-0027,330,PR-105,MF-P15,"Leaflet A5, Quick Start",750,ea,0.096
+BD-0027,340,PR-205,MF-P25,"Leaflet DL, folded, Quick Start",300,ea,0.128
+BD-0027,350,PR-305,MF-P35,"Brochure A4, 16 pages, Quick Start",65,ea,1.61
+BD-0027,360,PR-405,MF-P45,"Booklet A5, 8 pages, Quick Start",150,ea,0.70
+BD-0027,370,PR-505,MF-P55,"Poster A2, Quick Start",15,ea,2.87
+BD-0027,380,PR-605,MF-P65,"Sticker, round, 60 mm, Quick Start",180,ea,0.101
+BD-0027,390,PR-705,MF-P75,"Roll-up banner, 85 x 200 cm, Quick Start",3,ea,74.15
+BD-0027,400,PR-805,MF-P85,"Postcard A6, Quick Start",130,ea,0.151
+BD-0027,410,PR-106,MF-P16,"Leaflet A5, Service Plan",500,ea,0.099
+BD-0027,420,PR-206,MF-P26,"Leaflet DL, folded, Service Plan",600,ea,0.132
+BD-0027,430,PR-306,MF-P36,"Brochure A4, 16 pages, Service Plan",40,ea,1.67
+BD-0027,440,PR-406,MF-P46,"Booklet A5, 8 pages, Service Plan",120,ea,0.73
+BD-0027,450,PR-506,MF-P56,"Poster A2, Service Plan",35,ea,2.98
+BD-0027,460,PR-606,MF-P66,"Sticker, round, 60 mm, Service Plan",120,ea,0.103
+BD-0027,470,PR-706,MF-P76,"Roll-up banner, 85 x 200 cm, Service Plan",2,ea,75.60
+BD-0027,480,PR-806,MF-P86,"Postcard A6, Service Plan",325,ea,0.156
+BD-0027,490,PR-107,MF-P17,"Leaflet A5, Winter Fair",250,ea,0.102
+BD-0027,500,PR-207,MF-P27,"Leaflet DL, folded, Winter Fair",450,ea,0.136
+BD-0027,510,PR-307,MF-P37,"Brochure A4, 16 pages, Winter Fair",90,ea,1.73
+BD-0027,520,PR-407,MF-P47,"Booklet A5, 8 pages, Winter Fair",75,ea,0.76
+BD-0027,530,PR-507,MF-P57,"Poster A2, Winter Fair",22,ea,3.09
+BD-0027,540,PR-607,MF-P67,"Sticker, round, 60 mm, Winter Fair",275,ea,0.105
+BD-0027,550,PR-707,MF-P77,"Roll-up banner, 85 x 200 cm, Winter Fair",1,ea,77.05
+BD-0027,560,PR-807,MF-P87,"Postcard A6, Winter Fair",210,ea,0.161
+BD-0028,10,OF-101,CL20105,"Copier paper A4, 80 gsm, white",5,ream,4.35
+BD-0028,20,OF-106,CL20205,"Punched pockets A4, pack of 100",12,pack,3.62
+BD-0028,30,OF-111,CL20305,"Gel pen 0.5 mm, black, box of 12",19,box,9.84
+BD-0028,40,OF-116,CL20405,"Pencil HB, box of 12",7,box,2.40
+BD-0028,50,OF-121,CL20505,"Flipchart pad, 40 sheets",14,ea,11.30
+BD-0028,60,OF-126,CL20605,Desk tape dispenser,21,ea,5.95
+BD-0028,70,OF-131,CL20705,"Paper clips 32 mm, box of 1,000",9,box,3.06
+BD-0028,80,OF-136,CL20805,Thermal labels 100 x 150 mm,16,roll,7.72
+BD-0028,90,OF-141,CL20905,"Batteries AA, pack of 24",23,pack,10.95
+BD-0028,100,OF-146,CL21005,"Surface cleaner, 750 ml",11,ea,2.28
+BD-0028,110,OF-103,CL20145,"Lever arch file A4, 70 mm, black",18,ea,2.15
+BD-0028,120,OF-108,CL20245,"Suspension files A4, box of 50",6,box,21.40
+BD-0028,130,OF-113,CL20345,"Flipchart marker, set of 4",13,set,7.35
+BD-0028,140,OF-118,CL20445,"Index tabs, pack of 140",20,pack,1.86
+BD-0028,150,OF-123,CL20545,"Envelopes C4, board backed, box of 125",8,box,26.70
+BD-0028,160,OF-128,CL20645,"Staples 26/6, box of 5,000",15,box,1.12
+BD-0028,170,OF-133,CL20745,"Correction roller, pack of 10",22,pack,12.60
+BD-0028,180,OF-138,CL20845,"Desk pad, felt, grey",10,ea,13.80
+BD-0028,190,OF-143,CL20945,"Paper towels, case of 3,000",17,case,22.30
+BD-0028,200,OF-148,CL21045,"Key cabinet, 48 hooks",5,ea,34.50
+BD-0028,210,OF-105,CL20185,"Ring binder A4, 2 rings, blue",12,ea,1.74
+BD-0028,220,OF-110,CL20285,"Ballpoint pen, medium, blue, box of 50",19,box,7.46
+BD-0028,230,OF-115,CL20385,"Permanent marker, black, box of 10",7,box,8.25
+BD-0028,240,OF-120,CL20485,"Notebook A4, squared, hardback",14,ea,4.92
+BD-0028,250,OF-125,CL20585,"Parcel tape 50 mm, clear, pack of 6",21,pack,8.64
+BD-0028,260,OF-130,CL20685,"Scissors, 21 cm",9,ea,2.95
+BD-0028,270,OF-135,CL20785,"Label sheets 63 x 38 mm, box of 100",16,box,15.90
+BD-0028,280,OF-140,CL20885,"Magazine file, cardboard, pack of 5",23,pack,6.66
+BD-0028,290,OF-145,CL20985,"Bin liners 60 l, roll of 50",11,roll,4.15
+BD-0028,300,OF-102,CL20125,"Copier paper A3, 80 gsm, white",18,ream,8.90
+BD-0028,310,OF-107,CL20225,"Subject dividers A4, 12 parts",6,set,1.29
+BD-0029,10,WP-303,NK-4033,Floor lamp Holm,2,ea,119.00
+BD-0029,20,WP-308,NK-4098,"Waste bin 15 l, felt",7,ea,19.60
+BD-0029,30,WP-313,NK-4163,"Acoustic panel 60 x 60 cm, moss",12,ea,38.20
+BD-0029,40,WP-318,NK-4228,Wall clock 30 cm,6,ea,32.40
+BD-0029,50,WP-323,NK-4293,"Seat cushion, wool, blue",11,ea,24.80
+BD-0029,60,WP-328,NK-4358,"Side table Lund, 45 cm",5,ea,104.00
+BD-0029,70,WP-333,NK-4423,"Shelf board Rand, 80 cm",10,ea,29.40
+BD-0029,80,WP-338,NK-4488,"Blanket, recycled wool",4,ea,42.70
+BD-0029,90,WP-343,NK-4553,"Tea towel, linen, pack of 3",9,pack,13.70
+BD-0029,100,WP-348,NK-4618,"Hanging rail, 2 m",3,ea,22.20
+BD-0029,110,WP-305,NK-4059,"Coat stand Fjord, oak",8,ea,88.50
+BD-0029,120,WP-310,NK-4124,"Plant pot 24 cm, sand",2,ea,16.90
+BD-0029,130,WP-315,NK-4189,"Acoustic panel 60 x 120 cm, clay",7,ea,69.90
+BD-0029,140,WP-320,NK-4254,"Pin board 120 x 90 cm, cork",12,ea,46.50
+BD-0029,150,WP-325,NK-4319,"Footrest, tilting",6,ea,36.10
+BD-0029,160,WP-330,NK-4384,"Stool Lund, stackable",11,ea,59.70
+BD-0029,170,WP-335,NK-4449,"Shelf bracket Rand, pair",5,ea,14.20
+BD-0029,180,WP-340,NK-4514,"Tumbler 30 cl, set of 6",10,set,21.90
+BD-0029,190,WP-345,NK-4579,Door sign holder A5,4,ea,9.90
+BD-0029,200,WP-302,NK-4020,"Desk lamp Vig, black",9,ea,54.90
+BD-0029,210,WP-307,NK-4085,"Umbrella stand, steel",3,ea,41.20
+BD-0029,220,WP-312,NK-4150,"Plant trough, 80 cm",8,ea,64.70
+BD-0029,230,WP-317,NK-4215,"Desk divider 160 cm, grey",2,ea,91.30
+BD-0029,240,WP-322,NK-4280,"Magnets for glass boards, set of 8",7,set,12.40
+BD-0029,250,WP-327,NK-4345,Entrance mat 60 x 90 cm,4,ea,37.60
+BD-0029,260,WP-332,NK-4410,"Magazine rack, wall",6,ea,43.90
+BD-0029,270,WP-337,NK-4475,"Pen tray, bamboo",11,ea,11.10
+BD-0029,280,WP-342,NK-4540,"Serving tray, birch",5,ea,18.60
+BD-0029,290,WP-304,NK-4046,"Pendant shade Holm, linen",4,ea,76.30
+BD-0029,300,WP-309,NK-4111,"Recycling bin, 3 parts",9,ea,97.40
+BD-0029,310,WP-314,NK-4176,"Acoustic panel 60 x 120 cm, moss",3,ea,69.90
+BD-0029,320,WP-319,NK-4241,"Pin board 90 x 60 cm, cork",8,ea,28.70
+BD-0029,330,WP-324,NK-4306,"Seat cushion, wool, ochre",2,ea,24.80
+BD-0029,340,WP-329,NK-4371,"Side table Lund, 60 cm",7,ea,126.50
+BD-0029,350,WP-334,NK-4436,"Shelf board Rand, 120 cm",12,ea,39.80
+BD-0029,360,WP-339,NK-4501,"Water carafe, 1 l",6,ea,15.30
+BD-0029,370,WP-344,NK-4566,"Doorstop, rubber",11,ea,6.20
+BD-0029,380,WP-301,NK-4007,"Desk lamp Vig, brass",5,ea,58.40
+BD-0029,390,WP-306,NK-4072,"Coat hooks Fjord, set of 5",10,set,23.80
+BD-0029,400,WP-311,NK-4137,"Plant pot 32 cm, sand",4,ea,27.10
+BD-0029,410,WP-316,NK-4202,"Desk divider 140 cm, grey",9,ea,82.60
+BD-0030,10,CS-490,TV-515,"Data migration, consultant",240,hour,118.00
+BD-0031,10,DS-101S,MF-S101,"Door sign, room 1.01, kitchen",2,ea,33.60
+BD-0031,20,DS-102S,MF-S102,"Door sign, room 1.02, meeting room",3,ea,52.80
+BD-0031,30,DS-103S,MF-S103,"Door sign, room 1.03, single office",1,ea,38.50
+BD-0031,40,DS-104S,MF-S104,"Door sign, room 1.04, store room",2,ea,29.90
+BD-0031,50,DS-105S,MF-S105,"Door sign, room 1.05, team office",3,ea,44.20
+BD-0031,60,DS-106S,MF-S106,"Door sign, room 1.06, kitchen",1,ea,33.60
+BD-0031,70,DS-107S,MF-S107,"Door sign, room 1.07, meeting room",2,ea,52.80
+BD-0031,80,DS-108S,MF-S108,"Door sign, room 1.08, single office",3,ea,38.50
+BD-0031,90,DS-109S,MF-S109,"Door sign, room 1.09, store room",1,ea,29.90
+BD-0031,100,DS-110S,MF-S110,"Door sign, room 1.10, team office",2,ea,44.20
+BD-0031,110,DS-111S,MF-S111,"Door sign, room 1.11, kitchen",3,ea,33.60
+BD-0031,120,DS-112S,MF-S112,"Door sign, room 1.12, meeting room",1,ea,52.80
+BD-0031,130,DS-113S,MF-S113,"Door sign, room 1.13, single office",2,ea,38.50
+BD-0031,140,DS-114S,MF-S114,"Door sign, room 1.14, store room",3,ea,29.90
+BD-0031,150,DS-115S,MF-S115,"Door sign, room 1.15, team office",1,ea,44.20
+BD-0031,160,DS-116S,MF-S116,"Door sign, room 1.16, kitchen",2,ea,33.60
+BD-0031,170,DS-117S,MF-S117,"Door sign, room 1.17, meeting room",3,ea,52.80
+BD-0031,180,DS-201S,MF-S201,"Door sign, room 2.01, single office",3,ea,38.50
+BD-0031,190,DS-202S,MF-S202,"Door sign, room 2.02, store room",2,ea,29.90
+BD-0031,200,DS-203S,MF-S203,"Door sign, room 2.03, team office",1,ea,44.20
+BD-0031,210,DS-204S,MF-S204,"Door sign, room 2.04, kitchen",3,ea,33.60
+BD-0031,220,DS-205S,MF-S205,"Door sign, room 2.05, meeting room",2,ea,52.80
+BD-0031,230,DS-206S,MF-S206,"Door sign, room 2.06, single office",1,ea,38.50
+BD-0031,240,DS-207S,MF-S207,"Door sign, room 2.07, store room",3,ea,29.90
+BD-0031,250,DS-208S,MF-S208,"Door sign, room 2.08, team office",2,ea,44.20
+BD-0031,260,DS-209S,MF-S209,"Door sign, room 2.09, kitchen",1,ea,33.60
+BD-0031,270,DS-210S,MF-S210,"Door sign, room 2.10, meeting room",3,ea,52.80
+BD-0031,280,DS-211S,MF-S211,"Door sign, room 2.11, single office",2,ea,38.50
+BD-0031,290,DS-212S,MF-S212,"Door sign, room 2.12, store room",1,ea,29.90
+BD-0031,300,DS-213S,MF-S213,"Door sign, room 2.13, team office",3,ea,44.20
+BD-0031,310,DS-214S,MF-S214,"Door sign, room 2.14, kitchen",2,ea,33.60
+BD-0031,320,DS-215S,MF-S215,"Door sign, room 2.15, meeting room",1,ea,52.80
+BD-0031,330,DS-216S,MF-S216,"Door sign, room 2.16, single office",3,ea,38.50
+BD-0031,340,DS-217S,MF-S217,"Door sign, room 2.17, store room",2,ea,29.90
+BD-0031,350,DS-301S,MF-S301,"Door sign, room 3.01, team office",1,ea,44.20
+BD-0031,360,DS-302S,MF-S302,"Door sign, room 3.02, kitchen",1,ea,33.60
+BD-0031,370,DS-303S,MF-S303,"Door sign, room 3.03, meeting room",1,ea,52.80
+BD-0031,380,DS-304S,MF-S304,"Door sign, room 3.04, single office",1,ea,38.50
+BD-0031,390,DS-305S,MF-S305,"Door sign, room 3.05, store room",1,ea,29.90
+BD-0031,400,DS-306S,MF-S306,"Door sign, room 3.06, team office",1,ea,44.20
+BD-0031,410,DS-307S,MF-S307,"Door sign, room 3.07, kitchen",1,ea,33.60
+BD-0031,420,DS-308S,MF-S308,"Door sign, room 3.08, meeting room",1,ea,52.80
+BD-0031,430,DS-309S,MF-S309,"Door sign, room 3.09, single office",1,ea,38.50
+BD-0031,440,DS-310S,MF-S310,"Door sign, room 3.10, store room",1,ea,29.90
+BD-0031,450,DS-311S,MF-S311,"Door sign, room 3.11, team office",1,ea,44.20
+BD-0031,460,DS-312S,MF-S312,"Door sign, room 3.12, kitchen",1,ea,33.60
+BD-0031,470,DS-313S,MF-S313,"Door sign, room 3.13, meeting room",1,ea,52.80
+BD-0032,10,OF-106,CL20205,"Punched pockets A4, pack of 100",3,pack,3.62
+BD-0032,20,OF-117,CL20425,"Sticky notes 76 x 76 mm, pack of 12",12,pack,5.64
+BD-0032,30,BK-501,CL88010,Book: Plain English for Reports,9,ea,12.99
+BD-0032,40,OF-139,CL20865,"Letter tray, stackable",14,ea,3.39
+BD-0032,50,OF-102,CL20125,"Copier paper A3, 80 gsm, white",7,ream,8.90
+BD-0032,60,OF-113,CL20345,"Flipchart marker, set of 4",16,set,7.35
+BD-0032,70,BK-502,CL88017,Book: The Small Meeting Handbook,5,ea,14.50
+BD-0032,80,OF-135,CL20785,"Label sheets 63 x 38 mm, box of 100",18,box,15.90
+BD-0032,90,OF-146,CL21005,"Surface cleaner, 750 ml",11,ea,2.28
+BD-0032,100,OF-109,CL20265,"Document wallets A4, pack of 10",4,pack,2.86
+BD-0032,110,BK-503,CL88024,"Book: Workplace First Aid, 6th edition",9,ea,9.75
+BD-0032,120,OF-131,CL20705,"Paper clips 32 mm, box of 1,000",6,box,3.06
+BD-0032,130,OF-142,CL20925,"Hand soap, 5 l canister",15,ea,9.65
+BD-0032,140,OF-105,CL20185,"Ring binder A4, 2 rings, blue",8,ea,1.74
+BD-0032,150,BK-504,CL88031,Book: Style Guide for Busy Teams,5,ea,18.20
+BD-0032,160,OF-127,CL20625,"Stapler, 25 sheets",10,ea,9.20
+BD-0032,170,OF-138,CL20845,"Desk pad, felt, grey",3,ea,13.80
+BD-0032,180,OF-101,CL20105,"Copier paper A4, 80 gsm, white",12,ream,4.35
+BD-0032,190,BK-505,CL88038,Book: Charts That Explain,9,ea,24.60
+BD-0032,200,OF-123,CL20545,"Envelopes C4, board backed, box of 125",14,box,26.70
+BD-0032,210,OF-134,CL20765,"Glue stick 40 g, pack of 5",7,pack,6.05
+BD-0032,220,OF-145,CL20985,"Bin liners 60 l, roll of 50",16,roll,4.15
+BD-0032,230,BK-506,CL88045,Book: Bookkeeping Basics 2026,5,ea,21.35
+BD-0032,240,OF-119,CL20465,"Notebook A5, ruled, hardback",18,ea,3.47
+BD-0032,250,OF-130,CL20685,"Scissors, 21 cm",11,ea,2.95
+BD-0032,260,OF-141,CL20905,"Batteries AA, pack of 24",4,pack,10.95
+BD-0032,270,BK-507,CL88052,Book: Fire Safety at Work,9,ea,8.40
+BD-0032,280,OF-115,CL20385,"Permanent marker, black, box of 10",6,box,8.25
+BD-0032,290,OF-126,CL20605,Desk tape dispenser,15,ea,5.95
+BD-0032,300,OF-137,CL20825,"Laminating pouches A4, box of 100",8,box,10.55
+BD-0032,310,BK-508,CL88059,Book: Interviewing Fairly,5,ea,16.80
+BD-0032,320,OF-111,CL20305,"Gel pen 0.5 mm, black, box of 12",10,box,9.84
+BD-0032,330,OF-122,CL20525,"Envelopes C5, window, box of 500",3,box,17.85
+BD-0032,340,OF-133,CL20745,"Correction roller, pack of 10",12,pack,12.60
+BD-0032,350,BK-509,CL88066,Book: The Remote Team Manual,9,ea,19.45
+BD-0033,10,SW-301,PB-S01,"Pinebyte Suite, Core platform, 12 months",45,ea,22.40
+BD-0033,20,SW-302,PB-S02,"Pinebyte Suite, Contacts, 12 months",45,ea,6.10
+BD-0033,30,SW-303,PB-S03,"Pinebyte Suite, Calendar sync, 12 months",45,ea,3.75
+BD-0033,40,SW-304,PB-S04,"Pinebyte Suite, Document store, 12 months",45,ea,8.20
+BD-0033,50,SW-305,PB-S05,"Pinebyte Suite, Workflow designer, 12 months",6,ea,64.00
+BD-0033,60,SW-306,PB-S06,"Pinebyte Suite, Approval routes, 12 months",30,ea,5.90
+BD-0033,70,SW-307,PB-S07,"Pinebyte Suite, Holiday planner, 12 months",45,ea,4.30
+BD-0033,80,SW-308,PB-S08,"Pinebyte Suite, Expense entry, 12 months",45,ea,4.85
+BD-0033,90,SW-309,PB-S09,"Pinebyte Suite, Time recording, 12 months",38,ea,5.20
+BD-0033,100,SW-310,PB-S10,"Pinebyte Suite, Project board, 12 months",38,ea,7.45
+BD-0033,110,SW-311,PB-S11,"Pinebyte Suite, Resource view, 12 months",12,ea,11.60
+BD-0033,120,SW-312,PB-S12,"Pinebyte Suite, Client portal, 12 months",8,ea,38.50
+BD-0033,130,SW-313,PB-S13,"Pinebyte Suite, E-signature, 12 months",15,ea,12.90
+BD-0033,140,SW-314,PB-S14,"Pinebyte Suite, Form builder, 12 months",4,ea,47.00
+BD-0033,150,SW-315,PB-S15,"Pinebyte Suite, Report studio, 12 months",5,ea,56.25
+BD-0033,160,SW-316,PB-S16,"Pinebyte Suite, Dashboard viewer, 12 months",20,ea,6.35
+BD-0033,170,SW-317,PB-S17,"Pinebyte Suite, Data export, 12 months",3,ea,29.80
+BD-0033,180,SW-318,PB-S18,"Pinebyte Suite, Archive, 7 years, 12 months",1,ea,245.00
+BD-0033,190,SW-319,PB-S19,"Pinebyte Suite, Single sign-on, 12 months",45,ea,2.65
+BD-0033,200,SW-320,PB-S20,"Pinebyte Suite, Audit trail, 12 months",1,ea,188.00
+BD-0033,210,SW-321,PB-S21,"Pinebyte Suite, Mobile access, 12 months",32,ea,3.95
+BD-0033,220,SW-322,PB-S22,"Pinebyte Suite, Translation memory, 12 months",6,ea,18.70
+BD-0033,230,SW-323,PB-S23,"Pinebyte Suite, Survey tool, 12 months",4,ea,31.50
+BD-0033,240,SW-324,PB-S24,"Pinebyte Suite, Knowledge base, 12 months",45,ea,3.10
+BD-0033,250,SW-325,PB-S25,"Pinebyte Suite, Chat, 12 months",45,ea,2.20
+BD-0033,260,SW-326,PB-S26,"Pinebyte Suite, Room booking, 12 months",2,ea,52.00
+BD-0033,270,SW-327,PB-S27,"Pinebyte Suite, Visitor log, 12 months",1,ea,96.00
+BD-0033,280,SW-328,PB-S28,"Pinebyte Suite, Asset register, 12 months",3,ea,41.40
+BD-0033,290,SW-329,PB-S29,"Pinebyte Suite, Test environment, 12 months",1,ea,310.00
